@@ -1,0 +1,26 @@
+id_cargo,nome,nivel,id_departamento,salario_base
+1,Desenvolvedor Jr,Júnior,1,4500
+2,Desenvolvedor Pleno,Pleno,1,7000
+3,Desenvolvedor Senior,Sênior,1,12000
+4,Tech Lead,Especialista,1,15000
+5,Gerente de TI,Gestão,1,18000
+6,Analista de RH Jr,Júnior,2,3500
+7,Analista de RH Pleno,Pleno,2,5500
+8,Coordenador de RH,Coordenação,2,8000
+9,Gerente de RH,Gestão,2,12000
+10,Vendedor Jr,Júnior,3,3000
+11,Vendedor Pleno,Pleno,3,4500
+12,Vendedor Senior,Sênior,3,6500
+13,Coordenador de Vendas,Coordenação,3,9000
+14,Gerente de Vendas,Gestão,3,15000
+15,Analista de Marketing Jr,Júnior,4,3800
+16,Analista de Marketing Pleno,Pleno,4,6000
+17,Especialista em Marketing,Especialista,4,9000
+18,Gerente de Marketing,Gestão,4,13000
+19,Analista Financeiro Jr,Júnior,5,4000
+20,Analista Financeiro Pleno,Pleno,5,6500
+21,Controller,Especialista,5,12000
+22,Gerente Financeiro,Gestão,5,16000
+23,Analista de Operações,Pleno,6,5000
+24,Advogado,Especialista,7,10000
+25,Diretor,Diretoria,8,25000

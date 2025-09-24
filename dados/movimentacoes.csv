@@ -1,0 +1,577 @@
+id_movimentacao,id_funcionario,tipo_movimentacao,data_movimentacao,motivo,observacoes
+1,1,Admissão,2025-07-24,Contratação,Novo funcionário
+2,1,Demissão,2025-08-16,Pedido de demissão,Desligamento - Pedido de demissão
+3,2,Admissão,2024-06-14,Contratação,Novo funcionário
+4,2,Demissão,2025-08-31,Pedido de demissão,Desligamento - Pedido de demissão
+5,3,Admissão,2025-07-31,Contratação,Novo funcionário
+6,4,Admissão,2024-11-01,Contratação,Novo funcionário
+7,5,Admissão,2025-08-18,Contratação,Novo funcionário
+8,6,Admissão,2025-06-07,Contratação,Novo funcionário
+9,7,Admissão,2023-03-09,Contratação,Novo funcionário
+10,8,Admissão,2023-12-20,Contratação,Novo funcionário
+11,9,Admissão,2024-06-05,Contratação,Novo funcionário
+12,9,Demissão,2025-01-21,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+13,10,Admissão,2025-08-19,Contratação,Novo funcionário
+14,11,Admissão,2023-11-04,Contratação,Novo funcionário
+15,12,Admissão,2025-02-25,Contratação,Novo funcionário
+16,13,Admissão,2025-07-03,Contratação,Novo funcionário
+17,14,Admissão,2025-08-15,Contratação,Novo funcionário
+18,15,Admissão,2025-05-31,Contratação,Novo funcionário
+19,15,Demissão,2025-08-15,Pedido de demissão,Desligamento - Pedido de demissão
+20,16,Admissão,2025-06-25,Contratação,Novo funcionário
+21,17,Admissão,2022-06-14,Contratação,Novo funcionário
+22,18,Admissão,2025-01-12,Contratação,Novo funcionário
+23,19,Admissão,2025-06-17,Contratação,Novo funcionário
+24,20,Admissão,2023-12-06,Contratação,Novo funcionário
+25,21,Admissão,2024-09-11,Contratação,Novo funcionário
+26,22,Admissão,2025-08-11,Contratação,Novo funcionário
+27,23,Admissão,2025-08-20,Contratação,Novo funcionário
+28,24,Admissão,2023-06-17,Contratação,Novo funcionário
+29,25,Admissão,2025-09-22,Contratação,Novo funcionário
+30,26,Admissão,2025-06-17,Contratação,Novo funcionário
+31,27,Admissão,2025-06-04,Contratação,Novo funcionário
+32,28,Admissão,2025-01-12,Contratação,Novo funcionário
+33,29,Admissão,2022-11-30,Contratação,Novo funcionário
+34,30,Admissão,2022-05-02,Contratação,Novo funcionário
+35,31,Admissão,2022-12-25,Contratação,Novo funcionário
+36,32,Admissão,2025-01-01,Contratação,Novo funcionário
+37,33,Admissão,2023-09-19,Contratação,Novo funcionário
+38,34,Admissão,2024-02-22,Contratação,Novo funcionário
+39,35,Admissão,2025-05-24,Contratação,Novo funcionário
+40,35,Demissão,2025-07-14,Pedido de demissão,Desligamento - Pedido de demissão
+41,36,Admissão,2023-12-22,Contratação,Novo funcionário
+42,37,Admissão,2025-08-03,Contratação,Novo funcionário
+43,38,Admissão,2025-06-11,Contratação,Novo funcionário
+44,38,Demissão,2025-06-19,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+45,39,Admissão,2025-07-13,Contratação,Novo funcionário
+46,40,Admissão,2025-09-06,Contratação,Novo funcionário
+47,41,Admissão,2025-04-22,Contratação,Novo funcionário
+48,42,Admissão,2025-09-19,Contratação,Novo funcionário
+49,43,Admissão,2024-08-08,Contratação,Novo funcionário
+50,43,Demissão,2025-02-02,Término de contrato,Desligamento - Término de contrato
+51,44,Admissão,2025-07-02,Contratação,Novo funcionário
+52,45,Admissão,2024-08-03,Contratação,Novo funcionário
+53,46,Admissão,2025-09-10,Contratação,Novo funcionário
+54,47,Admissão,2025-06-11,Contratação,Novo funcionário
+55,48,Admissão,2025-06-17,Contratação,Novo funcionário
+56,49,Admissão,2022-08-04,Contratação,Novo funcionário
+57,50,Admissão,2024-12-04,Contratação,Novo funcionário
+58,51,Admissão,2024-07-05,Contratação,Novo funcionário
+59,52,Admissão,2025-06-24,Contratação,Novo funcionário
+60,53,Admissão,2024-11-01,Contratação,Novo funcionário
+61,54,Admissão,2025-05-01,Contratação,Novo funcionário
+62,55,Admissão,2024-08-03,Contratação,Novo funcionário
+63,56,Admissão,2024-02-11,Contratação,Novo funcionário
+64,57,Admissão,2025-08-27,Contratação,Novo funcionário
+65,58,Admissão,2024-05-25,Contratação,Novo funcionário
+66,59,Admissão,2025-03-29,Contratação,Novo funcionário
+67,60,Admissão,2025-05-27,Contratação,Novo funcionário
+68,61,Admissão,2023-03-21,Contratação,Novo funcionário
+69,62,Admissão,2025-01-28,Contratação,Novo funcionário
+70,63,Admissão,2024-12-19,Contratação,Novo funcionário
+71,64,Admissão,2025-06-16,Contratação,Novo funcionário
+72,65,Admissão,2025-01-31,Contratação,Novo funcionário
+73,66,Admissão,2024-11-03,Contratação,Novo funcionário
+74,67,Admissão,2024-10-17,Contratação,Novo funcionário
+75,68,Admissão,2023-04-27,Contratação,Novo funcionário
+76,69,Admissão,2025-04-21,Contratação,Novo funcionário
+77,70,Admissão,2025-03-22,Contratação,Novo funcionário
+78,71,Admissão,2025-06-24,Contratação,Novo funcionário
+79,72,Admissão,2025-04-17,Contratação,Novo funcionário
+80,72,Demissão,2025-05-31,Pedido de demissão,Desligamento - Pedido de demissão
+81,73,Admissão,2025-04-04,Contratação,Novo funcionário
+82,74,Admissão,2023-02-26,Contratação,Novo funcionário
+83,75,Admissão,2023-11-15,Contratação,Novo funcionário
+84,75,Demissão,2024-08-14,Pedido de demissão,Desligamento - Pedido de demissão
+85,76,Admissão,2025-04-04,Contratação,Novo funcionário
+86,77,Admissão,2024-03-05,Contratação,Novo funcionário
+87,77,Demissão,2024-06-23,Pedido de demissão,Desligamento - Pedido de demissão
+88,78,Admissão,2025-04-03,Contratação,Novo funcionário
+89,79,Admissão,2025-01-23,Contratação,Novo funcionário
+90,79,Demissão,2025-04-26,Pedido de demissão,Desligamento - Pedido de demissão
+91,80,Admissão,2025-03-15,Contratação,Novo funcionário
+92,80,Demissão,2025-05-19,Pedido de demissão,Desligamento - Pedido de demissão
+93,81,Admissão,2024-01-06,Contratação,Novo funcionário
+94,82,Admissão,2024-06-28,Contratação,Novo funcionário
+95,83,Admissão,2025-05-06,Contratação,Novo funcionário
+96,84,Admissão,2024-07-30,Contratação,Novo funcionário
+97,84,Demissão,2025-06-23,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+98,85,Admissão,2023-12-16,Contratação,Novo funcionário
+99,85,Demissão,2024-12-25,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+100,86,Admissão,2024-06-15,Contratação,Novo funcionário
+101,87,Admissão,2024-09-23,Contratação,Novo funcionário
+102,88,Admissão,2023-06-08,Contratação,Novo funcionário
+103,89,Admissão,2025-06-21,Contratação,Novo funcionário
+104,90,Admissão,2023-08-16,Contratação,Novo funcionário
+105,91,Admissão,2025-07-03,Contratação,Novo funcionário
+106,92,Admissão,2025-02-13,Contratação,Novo funcionário
+107,93,Admissão,2024-11-24,Contratação,Novo funcionário
+108,94,Admissão,2025-03-07,Contratação,Novo funcionário
+109,95,Admissão,2025-08-16,Contratação,Novo funcionário
+110,96,Admissão,2025-08-29,Contratação,Novo funcionário
+111,96,Demissão,2025-09-06,Demissão por justa causa,Desligamento - Demissão por justa causa
+112,97,Admissão,2025-03-22,Contratação,Novo funcionário
+113,98,Admissão,2024-12-17,Contratação,Novo funcionário
+114,99,Admissão,2025-07-15,Contratação,Novo funcionário
+115,100,Admissão,2025-09-19,Contratação,Novo funcionário
+116,101,Admissão,2024-10-29,Contratação,Novo funcionário
+117,102,Admissão,2025-09-11,Contratação,Novo funcionário
+118,103,Admissão,2024-11-29,Contratação,Novo funcionário
+119,104,Admissão,2024-09-12,Contratação,Novo funcionário
+120,104,Demissão,2025-06-26,Pedido de demissão,Desligamento - Pedido de demissão
+121,105,Admissão,2025-09-17,Contratação,Novo funcionário
+122,106,Admissão,2025-06-15,Contratação,Novo funcionário
+123,107,Admissão,2025-09-19,Contratação,Novo funcionário
+124,108,Admissão,2023-07-03,Contratação,Novo funcionário
+125,109,Admissão,2024-12-05,Contratação,Novo funcionário
+126,110,Admissão,2025-01-23,Contratação,Novo funcionário
+127,111,Admissão,2025-07-31,Contratação,Novo funcionário
+128,112,Admissão,2023-04-11,Contratação,Novo funcionário
+129,113,Admissão,2024-10-24,Contratação,Novo funcionário
+130,114,Admissão,2025-09-07,Contratação,Novo funcionário
+131,115,Admissão,2024-06-18,Contratação,Novo funcionário
+132,116,Admissão,2025-06-28,Contratação,Novo funcionário
+133,117,Admissão,2025-08-14,Contratação,Novo funcionário
+134,118,Admissão,2024-01-09,Contratação,Novo funcionário
+135,119,Admissão,2025-07-12,Contratação,Novo funcionário
+136,120,Admissão,2023-11-04,Contratação,Novo funcionário
+137,121,Admissão,2025-07-14,Contratação,Novo funcionário
+138,122,Admissão,2022-03-11,Contratação,Novo funcionário
+139,123,Admissão,2025-06-21,Contratação,Novo funcionário
+140,123,Demissão,2025-07-27,Término de contrato,Desligamento - Término de contrato
+141,124,Admissão,2024-02-07,Contratação,Novo funcionário
+142,125,Admissão,2021-02-04,Contratação,Novo funcionário
+143,126,Admissão,2025-09-04,Contratação,Novo funcionário
+144,126,Demissão,2025-09-15,Pedido de demissão,Desligamento - Pedido de demissão
+145,127,Admissão,2024-05-24,Contratação,Novo funcionário
+146,127,Demissão,2024-10-12,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+147,128,Admissão,2025-05-29,Contratação,Novo funcionário
+148,128,Demissão,2025-06-12,Término de contrato,Desligamento - Término de contrato
+149,129,Admissão,2022-11-02,Contratação,Novo funcionário
+150,130,Admissão,2024-09-06,Contratação,Novo funcionário
+151,131,Admissão,2025-09-02,Contratação,Novo funcionário
+152,132,Admissão,2024-04-24,Contratação,Novo funcionário
+153,133,Admissão,2025-08-20,Contratação,Novo funcionário
+154,134,Admissão,2024-01-28,Contratação,Novo funcionário
+155,135,Admissão,2025-08-24,Contratação,Novo funcionário
+156,136,Admissão,2024-11-01,Contratação,Novo funcionário
+157,137,Admissão,2023-10-31,Contratação,Novo funcionário
+158,138,Admissão,2024-05-02,Contratação,Novo funcionário
+159,139,Admissão,2025-07-22,Contratação,Novo funcionário
+160,140,Admissão,2021-10-05,Contratação,Novo funcionário
+161,141,Admissão,2022-06-09,Contratação,Novo funcionário
+162,142,Admissão,2025-08-30,Contratação,Novo funcionário
+163,143,Admissão,2024-04-24,Contratação,Novo funcionário
+164,143,Demissão,2024-07-11,Pedido de demissão,Desligamento - Pedido de demissão
+165,144,Admissão,2025-02-06,Contratação,Novo funcionário
+166,144,Demissão,2025-03-16,Pedido de demissão,Desligamento - Pedido de demissão
+167,145,Admissão,2025-08-04,Contratação,Novo funcionário
+168,146,Admissão,2022-05-25,Contratação,Novo funcionário
+169,147,Admissão,2024-06-23,Contratação,Novo funcionário
+170,148,Admissão,2025-07-25,Contratação,Novo funcionário
+171,149,Admissão,2025-06-12,Contratação,Novo funcionário
+172,150,Admissão,2025-03-01,Contratação,Novo funcionário
+173,150,Demissão,2025-03-21,Aposentadoria,Desligamento - Aposentadoria
+174,151,Admissão,2023-10-07,Contratação,Novo funcionário
+175,151,Demissão,2024-05-07,Pedido de demissão,Desligamento - Pedido de demissão
+176,152,Admissão,2025-09-17,Contratação,Novo funcionário
+177,153,Admissão,2025-08-24,Contratação,Novo funcionário
+178,154,Admissão,2024-01-04,Contratação,Novo funcionário
+179,155,Admissão,2025-05-18,Contratação,Novo funcionário
+180,156,Admissão,2024-08-26,Contratação,Novo funcionário
+181,157,Admissão,2024-10-31,Contratação,Novo funcionário
+182,158,Admissão,2023-09-05,Contratação,Novo funcionário
+183,158,Demissão,2025-04-20,Demissão por justa causa,Desligamento - Demissão por justa causa
+184,159,Admissão,2025-03-20,Contratação,Novo funcionário
+185,160,Admissão,2025-03-12,Contratação,Novo funcionário
+186,161,Admissão,2025-09-13,Contratação,Novo funcionário
+187,162,Admissão,2025-05-25,Contratação,Novo funcionário
+188,163,Admissão,2024-09-24,Contratação,Novo funcionário
+189,164,Admissão,2025-03-19,Contratação,Novo funcionário
+190,165,Admissão,2025-09-21,Contratação,Novo funcionário
+191,166,Admissão,2025-02-23,Contratação,Novo funcionário
+192,167,Admissão,2024-10-20,Contratação,Novo funcionário
+193,168,Admissão,2024-11-30,Contratação,Novo funcionário
+194,168,Demissão,2025-04-08,Pedido de demissão,Desligamento - Pedido de demissão
+195,169,Admissão,2025-08-21,Contratação,Novo funcionário
+196,170,Admissão,2025-09-18,Contratação,Novo funcionário
+197,171,Admissão,2025-08-03,Contratação,Novo funcionário
+198,172,Admissão,2025-07-24,Contratação,Novo funcionário
+199,173,Admissão,2024-04-08,Contratação,Novo funcionário
+200,174,Admissão,2024-08-19,Contratação,Novo funcionário
+201,175,Admissão,2025-08-13,Contratação,Novo funcionário
+202,176,Admissão,2025-05-08,Contratação,Novo funcionário
+203,177,Admissão,2025-04-03,Contratação,Novo funcionário
+204,178,Admissão,2025-07-19,Contratação,Novo funcionário
+205,179,Admissão,2025-01-31,Contratação,Novo funcionário
+206,180,Admissão,2025-03-03,Contratação,Novo funcionário
+207,180,Demissão,2025-07-23,Demissão por justa causa,Desligamento - Demissão por justa causa
+208,181,Admissão,2025-01-24,Contratação,Novo funcionário
+209,182,Admissão,2024-10-15,Contratação,Novo funcionário
+210,183,Admissão,2024-07-01,Contratação,Novo funcionário
+211,184,Admissão,2024-12-07,Contratação,Novo funcionário
+212,185,Admissão,2024-10-15,Contratação,Novo funcionário
+213,186,Admissão,2025-05-30,Contratação,Novo funcionário
+214,187,Admissão,2024-05-25,Contratação,Novo funcionário
+215,188,Admissão,2024-12-09,Contratação,Novo funcionário
+216,189,Admissão,2025-03-04,Contratação,Novo funcionário
+217,190,Admissão,2024-11-13,Contratação,Novo funcionário
+218,190,Demissão,2025-07-02,Pedido de demissão,Desligamento - Pedido de demissão
+219,191,Admissão,2025-02-23,Contratação,Novo funcionário
+220,192,Admissão,2024-08-04,Contratação,Novo funcionário
+221,193,Admissão,2025-04-29,Contratação,Novo funcionário
+222,193,Demissão,2025-07-14,Pedido de demissão,Desligamento - Pedido de demissão
+223,194,Admissão,2025-03-08,Contratação,Novo funcionário
+224,194,Demissão,2025-07-29,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+225,195,Admissão,2020-11-04,Contratação,Novo funcionário
+226,196,Admissão,2024-04-28,Contratação,Novo funcionário
+227,197,Admissão,2025-08-22,Contratação,Novo funcionário
+228,198,Admissão,2025-01-03,Contratação,Novo funcionário
+229,199,Admissão,2025-04-02,Contratação,Novo funcionário
+230,200,Admissão,2025-03-20,Contratação,Novo funcionário
+231,201,Admissão,2024-10-19,Contratação,Novo funcionário
+232,202,Admissão,2025-08-29,Contratação,Novo funcionário
+233,202,Demissão,2025-09-01,Pedido de demissão,Desligamento - Pedido de demissão
+234,203,Admissão,2025-09-24,Contratação,Novo funcionário
+235,204,Admissão,2025-06-29,Contratação,Novo funcionário
+236,205,Admissão,2024-07-22,Contratação,Novo funcionário
+237,206,Admissão,2024-08-31,Contratação,Novo funcionário
+238,207,Admissão,2025-07-15,Contratação,Novo funcionário
+239,208,Admissão,2024-11-10,Contratação,Novo funcionário
+240,209,Admissão,2025-06-03,Contratação,Novo funcionário
+241,210,Admissão,2025-06-14,Contratação,Novo funcionário
+242,211,Admissão,2024-01-29,Contratação,Novo funcionário
+243,212,Admissão,2025-01-18,Contratação,Novo funcionário
+244,213,Admissão,2025-09-10,Contratação,Novo funcionário
+245,214,Admissão,2025-03-29,Contratação,Novo funcionário
+246,215,Admissão,2023-12-16,Contratação,Novo funcionário
+247,216,Admissão,2025-06-22,Contratação,Novo funcionário
+248,217,Admissão,2023-06-22,Contratação,Novo funcionário
+249,217,Demissão,2024-10-21,Pedido de demissão,Desligamento - Pedido de demissão
+250,218,Admissão,2024-10-09,Contratação,Novo funcionário
+251,218,Demissão,2025-07-08,Pedido de demissão,Desligamento - Pedido de demissão
+252,219,Admissão,2022-11-13,Contratação,Novo funcionário
+253,219,Demissão,2024-09-28,Pedido de demissão,Desligamento - Pedido de demissão
+254,220,Admissão,2023-08-15,Contratação,Novo funcionário
+255,221,Admissão,2025-09-04,Contratação,Novo funcionário
+256,222,Admissão,2024-07-29,Contratação,Novo funcionário
+257,223,Admissão,2024-10-14,Contratação,Novo funcionário
+258,224,Admissão,2025-07-22,Contratação,Novo funcionário
+259,225,Admissão,2025-05-11,Contratação,Novo funcionário
+260,226,Admissão,2024-12-27,Contratação,Novo funcionário
+261,227,Admissão,2023-11-21,Contratação,Novo funcionário
+262,228,Admissão,2025-06-27,Contratação,Novo funcionário
+263,229,Admissão,2025-03-20,Contratação,Novo funcionário
+264,230,Admissão,2025-09-04,Contratação,Novo funcionário
+265,231,Admissão,2024-05-12,Contratação,Novo funcionário
+266,232,Admissão,2024-05-27,Contratação,Novo funcionário
+267,233,Admissão,2024-09-19,Contratação,Novo funcionário
+268,234,Admissão,2022-09-25,Contratação,Novo funcionário
+269,235,Admissão,2023-01-30,Contratação,Novo funcionário
+270,235,Demissão,2024-07-29,Pedido de demissão,Desligamento - Pedido de demissão
+271,236,Admissão,2024-02-10,Contratação,Novo funcionário
+272,237,Admissão,2024-04-13,Contratação,Novo funcionário
+273,238,Admissão,2025-08-29,Contratação,Novo funcionário
+274,239,Admissão,2025-02-18,Contratação,Novo funcionário
+275,239,Demissão,2025-04-03,Pedido de demissão,Desligamento - Pedido de demissão
+276,240,Admissão,2025-04-22,Contratação,Novo funcionário
+277,241,Admissão,2024-03-08,Contratação,Novo funcionário
+278,242,Admissão,2025-04-27,Contratação,Novo funcionário
+279,243,Admissão,2024-07-31,Contratação,Novo funcionário
+280,244,Admissão,2024-12-08,Contratação,Novo funcionário
+281,245,Admissão,2023-10-02,Contratação,Novo funcionário
+282,246,Admissão,2021-11-30,Contratação,Novo funcionário
+283,247,Admissão,2025-07-22,Contratação,Novo funcionário
+284,248,Admissão,2025-08-19,Contratação,Novo funcionário
+285,249,Admissão,2025-02-24,Contratação,Novo funcionário
+286,250,Admissão,2025-05-11,Contratação,Novo funcionário
+287,251,Admissão,2025-04-13,Contratação,Novo funcionário
+288,252,Admissão,2024-05-31,Contratação,Novo funcionário
+289,253,Admissão,2021-04-11,Contratação,Novo funcionário
+290,253,Demissão,2023-02-09,Fim do período de experiência,Desligamento - Fim do período de experiência
+291,254,Admissão,2025-07-22,Contratação,Novo funcionário
+292,255,Admissão,2023-10-12,Contratação,Novo funcionário
+293,256,Admissão,2025-02-12,Contratação,Novo funcionário
+294,257,Admissão,2025-04-21,Contratação,Novo funcionário
+295,258,Admissão,2025-02-04,Contratação,Novo funcionário
+296,259,Admissão,2023-12-02,Contratação,Novo funcionário
+297,260,Admissão,2025-09-12,Contratação,Novo funcionário
+298,261,Admissão,2023-05-11,Contratação,Novo funcionário
+299,262,Admissão,2024-12-10,Contratação,Novo funcionário
+300,263,Admissão,2023-10-12,Contratação,Novo funcionário
+301,264,Admissão,2024-06-08,Contratação,Novo funcionário
+302,265,Admissão,2025-06-15,Contratação,Novo funcionário
+303,266,Admissão,2024-05-16,Contratação,Novo funcionário
+304,267,Admissão,2025-09-11,Contratação,Novo funcionário
+305,268,Admissão,2024-10-26,Contratação,Novo funcionário
+306,268,Demissão,2025-09-14,Pedido de demissão,Desligamento - Pedido de demissão
+307,269,Admissão,2023-04-27,Contratação,Novo funcionário
+308,269,Demissão,2025-02-13,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+309,270,Admissão,2024-11-01,Contratação,Novo funcionário
+310,271,Admissão,2024-10-24,Contratação,Novo funcionário
+311,272,Admissão,2025-02-03,Contratação,Novo funcionário
+312,272,Demissão,2025-06-06,Pedido de demissão,Desligamento - Pedido de demissão
+313,273,Admissão,2025-02-02,Contratação,Novo funcionário
+314,274,Admissão,2025-05-25,Contratação,Novo funcionário
+315,275,Admissão,2024-01-11,Contratação,Novo funcionário
+316,276,Admissão,2025-02-18,Contratação,Novo funcionário
+317,277,Admissão,2025-05-19,Contratação,Novo funcionário
+318,278,Admissão,2023-12-18,Contratação,Novo funcionário
+319,279,Admissão,2024-12-07,Contratação,Novo funcionário
+320,280,Admissão,2024-09-10,Contratação,Novo funcionário
+321,281,Admissão,2024-05-19,Contratação,Novo funcionário
+322,282,Admissão,2025-02-19,Contratação,Novo funcionário
+323,283,Admissão,2025-03-19,Contratação,Novo funcionário
+324,284,Admissão,2025-02-18,Contratação,Novo funcionário
+325,285,Admissão,2024-12-26,Contratação,Novo funcionário
+326,286,Admissão,2025-04-26,Contratação,Novo funcionário
+327,287,Admissão,2024-11-11,Contratação,Novo funcionário
+328,287,Demissão,2025-03-03,Pedido de demissão,Desligamento - Pedido de demissão
+329,288,Admissão,2022-05-30,Contratação,Novo funcionário
+330,288,Demissão,2023-05-27,Fim do período de experiência,Desligamento - Fim do período de experiência
+331,289,Admissão,2023-06-06,Contratação,Novo funcionário
+332,290,Admissão,2021-08-07,Contratação,Novo funcionário
+333,291,Admissão,2024-12-13,Contratação,Novo funcionário
+334,292,Admissão,2025-09-03,Contratação,Novo funcionário
+335,293,Admissão,2024-09-30,Contratação,Novo funcionário
+336,294,Admissão,2024-10-05,Contratação,Novo funcionário
+337,295,Admissão,2023-09-11,Contratação,Novo funcionário
+338,296,Admissão,2022-11-07,Contratação,Novo funcionário
+339,297,Admissão,2025-07-03,Contratação,Novo funcionário
+340,298,Admissão,2021-10-14,Contratação,Novo funcionário
+341,299,Admissão,2023-07-01,Contratação,Novo funcionário
+342,300,Admissão,2025-09-17,Contratação,Novo funcionário
+343,301,Admissão,2025-05-28,Contratação,Novo funcionário
+344,302,Admissão,2025-05-20,Contratação,Novo funcionário
+345,303,Admissão,2024-04-12,Contratação,Novo funcionário
+346,304,Admissão,2025-03-17,Contratação,Novo funcionário
+347,305,Admissão,2025-05-17,Contratação,Novo funcionário
+348,306,Admissão,2025-03-20,Contratação,Novo funcionário
+349,307,Admissão,2025-01-31,Contratação,Novo funcionário
+350,308,Admissão,2025-08-07,Contratação,Novo funcionário
+351,309,Admissão,2024-06-24,Contratação,Novo funcionário
+352,310,Admissão,2025-06-01,Contratação,Novo funcionário
+353,311,Admissão,2025-05-29,Contratação,Novo funcionário
+354,311,Demissão,2025-07-17,Pedido de demissão,Desligamento - Pedido de demissão
+355,312,Admissão,2023-01-23,Contratação,Novo funcionário
+356,312,Demissão,2023-06-08,Fim do período de experiência,Desligamento - Fim do período de experiência
+357,313,Admissão,2025-04-04,Contratação,Novo funcionário
+358,313,Demissão,2025-09-07,Pedido de demissão,Desligamento - Pedido de demissão
+359,314,Admissão,2025-07-20,Contratação,Novo funcionário
+360,315,Admissão,2024-03-18,Contratação,Novo funcionário
+361,315,Demissão,2024-06-26,Término de contrato,Desligamento - Término de contrato
+362,316,Admissão,2025-08-12,Contratação,Novo funcionário
+363,317,Admissão,2025-04-08,Contratação,Novo funcionário
+364,318,Admissão,2025-03-25,Contratação,Novo funcionário
+365,318,Demissão,2025-03-27,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+366,319,Admissão,2025-05-24,Contratação,Novo funcionário
+367,319,Demissão,2025-09-18,Aposentadoria,Desligamento - Aposentadoria
+368,320,Admissão,2025-06-15,Contratação,Novo funcionário
+369,321,Admissão,2025-06-03,Contratação,Novo funcionário
+370,322,Admissão,2025-06-03,Contratação,Novo funcionário
+371,322,Demissão,2025-08-17,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+372,323,Admissão,2025-09-18,Contratação,Novo funcionário
+373,324,Admissão,2025-05-17,Contratação,Novo funcionário
+374,325,Admissão,2025-03-23,Contratação,Novo funcionário
+375,325,Demissão,2025-08-26,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+376,326,Admissão,2025-09-02,Contratação,Novo funcionário
+377,327,Admissão,2025-06-23,Contratação,Novo funcionário
+378,327,Demissão,2025-07-18,Pedido de demissão,Desligamento - Pedido de demissão
+379,328,Admissão,2024-12-25,Contratação,Novo funcionário
+380,329,Admissão,2025-09-01,Contratação,Novo funcionário
+381,330,Admissão,2025-03-12,Contratação,Novo funcionário
+382,331,Admissão,2025-02-12,Contratação,Novo funcionário
+383,332,Admissão,2025-06-09,Contratação,Novo funcionário
+384,333,Admissão,2024-12-28,Contratação,Novo funcionário
+385,334,Admissão,2025-09-19,Contratação,Novo funcionário
+386,335,Admissão,2023-10-22,Contratação,Novo funcionário
+387,336,Admissão,2024-04-16,Contratação,Novo funcionário
+388,337,Admissão,2025-01-03,Contratação,Novo funcionário
+389,338,Admissão,2023-06-02,Contratação,Novo funcionário
+390,339,Admissão,2025-09-12,Contratação,Novo funcionário
+391,340,Admissão,2024-11-17,Contratação,Novo funcionário
+392,341,Admissão,2025-06-21,Contratação,Novo funcionário
+393,341,Demissão,2025-07-31,Pedido de demissão,Desligamento - Pedido de demissão
+394,342,Admissão,2025-01-02,Contratação,Novo funcionário
+395,343,Admissão,2025-01-31,Contratação,Novo funcionário
+396,344,Admissão,2025-07-02,Contratação,Novo funcionário
+397,344,Demissão,2025-07-16,Fim do período de experiência,Desligamento - Fim do período de experiência
+398,345,Admissão,2023-12-29,Contratação,Novo funcionário
+399,346,Admissão,2024-12-09,Contratação,Novo funcionário
+400,347,Admissão,2025-09-05,Contratação,Novo funcionário
+401,348,Admissão,2024-10-16,Contratação,Novo funcionário
+402,349,Admissão,2024-12-13,Contratação,Novo funcionário
+403,350,Admissão,2025-01-01,Contratação,Novo funcionário
+404,351,Admissão,2024-03-19,Contratação,Novo funcionário
+405,352,Admissão,2025-08-18,Contratação,Novo funcionário
+406,352,Demissão,2025-09-03,Pedido de demissão,Desligamento - Pedido de demissão
+407,353,Admissão,2025-08-09,Contratação,Novo funcionário
+408,354,Admissão,2025-01-09,Contratação,Novo funcionário
+409,355,Admissão,2025-08-18,Contratação,Novo funcionário
+410,356,Admissão,2025-05-12,Contratação,Novo funcionário
+411,356,Demissão,2025-07-14,Pedido de demissão,Desligamento - Pedido de demissão
+412,357,Admissão,2024-10-01,Contratação,Novo funcionário
+413,358,Admissão,2023-10-31,Contratação,Novo funcionário
+414,359,Admissão,2025-03-15,Contratação,Novo funcionário
+415,360,Admissão,2025-08-23,Contratação,Novo funcionário
+416,361,Admissão,2025-08-10,Contratação,Novo funcionário
+417,362,Admissão,2023-04-10,Contratação,Novo funcionário
+418,363,Admissão,2024-11-10,Contratação,Novo funcionário
+419,364,Admissão,2024-09-26,Contratação,Novo funcionário
+420,365,Admissão,2024-07-17,Contratação,Novo funcionário
+421,365,Demissão,2025-06-03,Término de contrato,Desligamento - Término de contrato
+422,366,Admissão,2024-08-09,Contratação,Novo funcionário
+423,367,Admissão,2025-07-04,Contratação,Novo funcionário
+424,368,Admissão,2025-06-10,Contratação,Novo funcionário
+425,369,Admissão,2025-08-20,Contratação,Novo funcionário
+426,370,Admissão,2025-09-21,Contratação,Novo funcionário
+427,371,Admissão,2024-05-22,Contratação,Novo funcionário
+428,372,Admissão,2025-02-12,Contratação,Novo funcionário
+429,373,Admissão,2023-01-13,Contratação,Novo funcionário
+430,374,Admissão,2025-08-29,Contratação,Novo funcionário
+431,375,Admissão,2024-03-08,Contratação,Novo funcionário
+432,376,Admissão,2024-09-07,Contratação,Novo funcionário
+433,376,Demissão,2025-08-26,Pedido de demissão,Desligamento - Pedido de demissão
+434,377,Admissão,2025-02-05,Contratação,Novo funcionário
+435,378,Admissão,2023-02-27,Contratação,Novo funcionário
+436,379,Admissão,2024-02-04,Contratação,Novo funcionário
+437,380,Admissão,2025-08-26,Contratação,Novo funcionário
+438,381,Admissão,2025-06-20,Contratação,Novo funcionário
+439,382,Admissão,2024-02-25,Contratação,Novo funcionário
+440,383,Admissão,2024-06-14,Contratação,Novo funcionário
+441,384,Admissão,2024-03-05,Contratação,Novo funcionário
+442,385,Admissão,2024-11-10,Contratação,Novo funcionário
+443,386,Admissão,2025-04-28,Contratação,Novo funcionário
+444,387,Admissão,2024-05-01,Contratação,Novo funcionário
+445,388,Admissão,2024-07-16,Contratação,Novo funcionário
+446,389,Admissão,2024-04-01,Contratação,Novo funcionário
+447,390,Admissão,2023-07-26,Contratação,Novo funcionário
+448,391,Admissão,2025-07-03,Contratação,Novo funcionário
+449,392,Admissão,2025-01-26,Contratação,Novo funcionário
+450,393,Admissão,2025-07-13,Contratação,Novo funcionário
+451,394,Admissão,2021-03-16,Contratação,Novo funcionário
+452,395,Admissão,2025-04-06,Contratação,Novo funcionário
+453,395,Demissão,2025-07-21,Fim do período de experiência,Desligamento - Fim do período de experiência
+454,396,Admissão,2025-04-07,Contratação,Novo funcionário
+455,396,Demissão,2025-05-24,Término de contrato,Desligamento - Término de contrato
+456,397,Admissão,2025-01-01,Contratação,Novo funcionário
+457,398,Admissão,2023-07-10,Contratação,Novo funcionário
+458,399,Admissão,2025-07-24,Contratação,Novo funcionário
+459,400,Admissão,2025-06-28,Contratação,Novo funcionário
+460,401,Admissão,2024-08-27,Contratação,Novo funcionário
+461,402,Admissão,2025-05-04,Contratação,Novo funcionário
+462,403,Admissão,2024-03-24,Contratação,Novo funcionário
+463,404,Admissão,2025-09-13,Contratação,Novo funcionário
+464,404,Demissão,2025-09-17,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+465,405,Admissão,2025-07-04,Contratação,Novo funcionário
+466,406,Admissão,2024-01-22,Contratação,Novo funcionário
+467,407,Admissão,2025-05-15,Contratação,Novo funcionário
+468,408,Admissão,2025-08-25,Contratação,Novo funcionário
+469,408,Demissão,2025-09-07,Aposentadoria,Desligamento - Aposentadoria
+470,409,Admissão,2022-12-12,Contratação,Novo funcionário
+471,410,Admissão,2024-08-09,Contratação,Novo funcionário
+472,411,Admissão,2025-02-05,Contratação,Novo funcionário
+473,412,Admissão,2022-10-03,Contratação,Novo funcionário
+474,413,Admissão,2022-01-28,Contratação,Novo funcionário
+475,414,Admissão,2025-09-08,Contratação,Novo funcionário
+476,415,Admissão,2025-02-15,Contratação,Novo funcionário
+477,416,Admissão,2023-12-09,Contratação,Novo funcionário
+478,416,Demissão,2025-07-17,Pedido de demissão,Desligamento - Pedido de demissão
+479,417,Admissão,2024-10-18,Contratação,Novo funcionário
+480,418,Admissão,2025-07-06,Contratação,Novo funcionário
+481,419,Admissão,2025-02-08,Contratação,Novo funcionário
+482,419,Demissão,2025-02-27,Pedido de demissão,Desligamento - Pedido de demissão
+483,420,Admissão,2023-07-05,Contratação,Novo funcionário
+484,421,Admissão,2024-12-23,Contratação,Novo funcionário
+485,422,Admissão,2024-09-26,Contratação,Novo funcionário
+486,422,Demissão,2025-02-10,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+487,423,Admissão,2025-07-28,Contratação,Novo funcionário
+488,424,Admissão,2024-11-26,Contratação,Novo funcionário
+489,424,Demissão,2025-08-18,Pedido de demissão,Desligamento - Pedido de demissão
+490,425,Admissão,2025-02-12,Contratação,Novo funcionário
+491,426,Admissão,2024-11-17,Contratação,Novo funcionário
+492,427,Admissão,2025-01-22,Contratação,Novo funcionário
+493,428,Admissão,2025-03-18,Contratação,Novo funcionário
+494,429,Admissão,2024-11-12,Contratação,Novo funcionário
+495,430,Admissão,2025-07-31,Contratação,Novo funcionário
+496,431,Admissão,2022-03-25,Contratação,Novo funcionário
+497,431,Demissão,2025-08-05,Término de contrato,Desligamento - Término de contrato
+498,432,Admissão,2024-06-04,Contratação,Novo funcionário
+499,433,Admissão,2024-05-04,Contratação,Novo funcionário
+500,434,Admissão,2024-12-03,Contratação,Novo funcionário
+501,435,Admissão,2024-10-11,Contratação,Novo funcionário
+502,436,Admissão,2025-02-01,Contratação,Novo funcionário
+503,437,Admissão,2025-08-07,Contratação,Novo funcionário
+504,438,Admissão,2024-05-01,Contratação,Novo funcionário
+505,439,Admissão,2024-10-15,Contratação,Novo funcionário
+506,439,Demissão,2025-01-25,Fim do período de experiência,Desligamento - Fim do período de experiência
+507,440,Admissão,2024-11-24,Contratação,Novo funcionário
+508,441,Admissão,2025-04-23,Contratação,Novo funcionário
+509,442,Admissão,2024-08-06,Contratação,Novo funcionário
+510,443,Admissão,2021-02-12,Contratação,Novo funcionário
+511,444,Admissão,2023-12-08,Contratação,Novo funcionário
+512,445,Admissão,2025-07-27,Contratação,Novo funcionário
+513,446,Admissão,2024-05-05,Contratação,Novo funcionário
+514,447,Admissão,2025-03-20,Contratação,Novo funcionário
+515,448,Admissão,2025-07-09,Contratação,Novo funcionário
+516,449,Admissão,2025-01-19,Contratação,Novo funcionário
+517,450,Admissão,2023-05-29,Contratação,Novo funcionário
+518,451,Admissão,2025-03-22,Contratação,Novo funcionário
+519,451,Demissão,2025-05-21,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+520,452,Admissão,2025-08-20,Contratação,Novo funcionário
+521,453,Admissão,2023-09-02,Contratação,Novo funcionário
+522,454,Admissão,2025-09-12,Contratação,Novo funcionário
+523,455,Admissão,2024-07-25,Contratação,Novo funcionário
+524,456,Admissão,2025-09-05,Contratação,Novo funcionário
+525,457,Admissão,2024-11-15,Contratação,Novo funcionário
+526,458,Admissão,2025-08-26,Contratação,Novo funcionário
+527,459,Admissão,2023-02-06,Contratação,Novo funcionário
+528,460,Admissão,2024-07-20,Contratação,Novo funcionário
+529,461,Admissão,2022-06-16,Contratação,Novo funcionário
+530,462,Admissão,2025-05-23,Contratação,Novo funcionário
+531,462,Demissão,2025-06-07,Pedido de demissão,Desligamento - Pedido de demissão
+532,463,Admissão,2025-01-12,Contratação,Novo funcionário
+533,464,Admissão,2024-09-21,Contratação,Novo funcionário
+534,465,Admissão,2025-07-28,Contratação,Novo funcionário
+535,466,Admissão,2025-06-11,Contratação,Novo funcionário
+536,467,Admissão,2024-06-06,Contratação,Novo funcionário
+537,468,Admissão,2025-06-03,Contratação,Novo funcionário
+538,468,Demissão,2025-08-01,Fim do período de experiência,Desligamento - Fim do período de experiência
+539,469,Admissão,2025-01-17,Contratação,Novo funcionário
+540,470,Admissão,2024-06-11,Contratação,Novo funcionário
+541,471,Admissão,2023-12-17,Contratação,Novo funcionário
+542,472,Admissão,2023-02-12,Contratação,Novo funcionário
+543,473,Admissão,2025-06-12,Contratação,Novo funcionário
+544,474,Admissão,2024-11-24,Contratação,Novo funcionário
+545,474,Demissão,2025-01-25,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+546,475,Admissão,2024-01-13,Contratação,Novo funcionário
+547,475,Demissão,2024-07-05,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+548,476,Admissão,2025-09-05,Contratação,Novo funcionário
+549,477,Admissão,2024-04-21,Contratação,Novo funcionário
+550,477,Demissão,2024-10-01,Pedido de demissão,Desligamento - Pedido de demissão
+551,478,Admissão,2024-11-07,Contratação,Novo funcionário
+552,479,Admissão,2025-08-12,Contratação,Novo funcionário
+553,480,Admissão,2025-09-07,Contratação,Novo funcionário
+554,481,Admissão,2025-08-10,Contratação,Novo funcionário
+555,482,Admissão,2024-04-09,Contratação,Novo funcionário
+556,483,Admissão,2025-05-28,Contratação,Novo funcionário
+557,483,Demissão,2025-08-06,Fim do período de experiência,Desligamento - Fim do período de experiência
+558,484,Admissão,2020-11-29,Contratação,Novo funcionário
+559,485,Admissão,2025-05-04,Contratação,Novo funcionário
+560,486,Admissão,2025-05-29,Contratação,Novo funcionário
+561,487,Admissão,2023-11-03,Contratação,Novo funcionário
+562,488,Admissão,2025-02-08,Contratação,Novo funcionário
+563,488,Demissão,2025-09-21,Demissão sem justa causa,Desligamento - Demissão sem justa causa
+564,489,Admissão,2024-09-23,Contratação,Novo funcionário
+565,490,Admissão,2025-04-13,Contratação,Novo funcionário
+566,491,Admissão,2025-07-18,Contratação,Novo funcionário
+567,492,Admissão,2024-04-27,Contratação,Novo funcionário
+568,493,Admissão,2023-12-02,Contratação,Novo funcionário
+569,493,Demissão,2025-05-11,Término de contrato,Desligamento - Término de contrato
+570,494,Admissão,2025-08-15,Contratação,Novo funcionário
+571,495,Admissão,2025-09-20,Contratação,Novo funcionário
+572,496,Admissão,2024-12-08,Contratação,Novo funcionário
+573,497,Admissão,2024-12-21,Contratação,Novo funcionário
+574,498,Admissão,2025-03-20,Contratação,Novo funcionário
+575,499,Admissão,2024-07-11,Contratação,Novo funcionário
+576,500,Admissão,2025-09-15,Contratação,Novo funcionário

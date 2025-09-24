@@ -1,0 +1,663 @@
+id_avaliacao,id_funcionario,data_avaliacao,score_performance,comentario,periodo
+1,2,2024-12-11,3,Atende as expectativas do cargo.,2024-2º Sem
+2,2,2025-06-09,2,Atende parcialmente as expectativas.,2025-1º Sem
+3,4,2025-04-30,5,Excepcional. Performance acima da média.,2025-1º Sem
+4,7,2023-09-05,2,Atende parcialmente as expectativas.,2023-2º Sem
+5,7,2024-03-03,3,Atende as expectativas do cargo.,2024-1º Sem
+6,7,2024-08-30,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+7,7,2025-02-26,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+8,7,2025-08-25,2,Atende parcialmente as expectativas.,2025-2º Sem
+9,8,2024-06-17,2,Atende parcialmente as expectativas.,2024-1º Sem
+10,8,2024-12-14,2,Atende parcialmente as expectativas.,2024-2º Sem
+11,8,2025-06-12,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+12,9,2024-12-02,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+13,11,2024-05-02,3,Atende as expectativas do cargo.,2024-1º Sem
+14,11,2024-10-29,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+15,11,2025-04-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+16,12,2025-08-24,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-2º Sem
+17,17,2022-12-11,3,Atende as expectativas do cargo.,2022-2º Sem
+18,17,2023-06-09,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+19,17,2023-12-06,3,Atende as expectativas do cargo.,2023-2º Sem
+20,17,2024-06-03,3,Atende as expectativas do cargo.,2024-1º Sem
+21,17,2024-11-30,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+22,17,2025-05-29,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+23,18,2025-07-11,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+24,20,2024-06-03,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+25,20,2024-11-30,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+26,20,2025-05-29,3,Atende as expectativas do cargo.,2025-1º Sem
+27,21,2025-03-10,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+28,21,2025-09-06,3,Atende as expectativas do cargo.,2025-2º Sem
+29,24,2023-12-14,3,Atende as expectativas do cargo.,2023-2º Sem
+30,24,2024-06-11,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+31,24,2024-12-08,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+32,24,2025-06-06,3,Atende as expectativas do cargo.,2025-1º Sem
+33,28,2025-07-11,5,Excepcional. Performance acima da média.,2025-2º Sem
+34,29,2023-05-29,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-1º Sem
+35,29,2023-11-25,3,Atende as expectativas do cargo.,2023-2º Sem
+36,29,2024-05-23,2,Atende parcialmente as expectativas.,2024-1º Sem
+37,29,2024-11-19,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+38,29,2025-05-18,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+39,30,2022-10-29,3,Atende as expectativas do cargo.,2022-2º Sem
+40,30,2023-04-27,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+41,30,2023-10-24,3,Atende as expectativas do cargo.,2023-2º Sem
+42,30,2024-04-21,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+43,30,2024-10-18,3,Atende as expectativas do cargo.,2024-2º Sem
+44,30,2025-04-16,3,Atende as expectativas do cargo.,2025-1º Sem
+45,31,2023-06-23,5,Excepcional. Performance acima da média.,2023-1º Sem
+46,31,2023-12-20,3,Atende as expectativas do cargo.,2023-2º Sem
+47,31,2024-06-17,2,Atende parcialmente as expectativas.,2024-1º Sem
+48,31,2024-12-14,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+49,31,2025-06-12,5,Excepcional. Performance acima da média.,2025-1º Sem
+50,32,2025-06-30,3,Atende as expectativas do cargo.,2025-1º Sem
+51,33,2024-03-17,2,Atende parcialmente as expectativas.,2024-1º Sem
+52,33,2024-09-13,3,Atende as expectativas do cargo.,2024-2º Sem
+53,33,2025-03-12,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+54,33,2025-09-08,3,Atende as expectativas do cargo.,2025-2º Sem
+55,34,2024-08-20,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+56,34,2025-02-16,5,Excepcional. Performance acima da média.,2025-1º Sem
+57,34,2025-08-15,3,Atende as expectativas do cargo.,2025-2º Sem
+58,36,2024-06-19,3,Atende as expectativas do cargo.,2024-1º Sem
+59,36,2024-12-16,3,Atende as expectativas do cargo.,2024-2º Sem
+60,36,2025-06-14,2,Atende parcialmente as expectativas.,2025-1º Sem
+61,45,2025-01-30,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+62,45,2025-07-29,3,Atende as expectativas do cargo.,2025-2º Sem
+63,49,2023-01-31,3,Atende as expectativas do cargo.,2023-1º Sem
+64,49,2023-07-30,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+65,49,2024-01-26,3,Atende as expectativas do cargo.,2024-1º Sem
+66,49,2024-07-24,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+67,49,2025-01-20,2,Atende parcialmente as expectativas.,2025-1º Sem
+68,49,2025-07-19,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+69,50,2025-06-02,5,Excepcional. Performance acima da média.,2025-1º Sem
+70,51,2025-01-01,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+71,51,2025-06-30,5,Excepcional. Performance acima da média.,2025-1º Sem
+72,53,2025-04-30,3,Atende as expectativas do cargo.,2025-1º Sem
+73,55,2025-01-30,3,Atende as expectativas do cargo.,2025-1º Sem
+74,55,2025-07-29,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+75,56,2024-08-09,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+76,56,2025-02-05,3,Atende as expectativas do cargo.,2025-1º Sem
+77,56,2025-08-04,3,Atende as expectativas do cargo.,2025-2º Sem
+78,58,2024-11-21,2,Atende parcialmente as expectativas.,2024-2º Sem
+79,58,2025-05-20,3,Atende as expectativas do cargo.,2025-1º Sem
+80,61,2023-09-17,3,Atende as expectativas do cargo.,2023-2º Sem
+81,61,2024-03-15,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+82,61,2024-09-11,3,Atende as expectativas do cargo.,2024-2º Sem
+83,61,2025-03-10,2,Atende parcialmente as expectativas.,2025-1º Sem
+84,61,2025-09-06,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+85,62,2025-07-27,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+86,63,2025-06-17,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+87,65,2025-07-30,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+88,66,2025-05-02,3,Atende as expectativas do cargo.,2025-1º Sem
+89,67,2025-04-15,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+90,68,2023-10-24,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+91,68,2024-04-21,2,Atende parcialmente as expectativas.,2024-1º Sem
+92,68,2024-10-18,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+93,68,2025-04-16,5,Excepcional. Performance acima da média.,2025-1º Sem
+94,70,2025-09-18,3,Atende as expectativas do cargo.,2025-2º Sem
+95,74,2023-08-25,3,Atende as expectativas do cargo.,2023-2º Sem
+96,74,2024-02-21,2,Atende parcialmente as expectativas.,2024-1º Sem
+97,74,2024-08-19,3,Atende as expectativas do cargo.,2024-2º Sem
+98,74,2025-02-15,3,Atende as expectativas do cargo.,2025-1º Sem
+99,74,2025-08-14,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+100,75,2024-05-13,2,Atende parcialmente as expectativas.,2024-1º Sem
+101,81,2024-07-04,5,Excepcional. Performance acima da média.,2024-2º Sem
+102,81,2024-12-31,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+103,81,2025-06-29,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+104,82,2024-12-25,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+105,82,2025-06-23,2,Atende parcialmente as expectativas.,2025-1º Sem
+106,84,2025-01-26,3,Atende as expectativas do cargo.,2025-1º Sem
+107,85,2024-06-13,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+108,85,2024-12-10,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+109,86,2024-12-12,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+110,86,2025-06-10,3,Atende as expectativas do cargo.,2025-1º Sem
+111,87,2025-03-22,5,Excepcional. Performance acima da média.,2025-1º Sem
+112,87,2025-09-18,2,Atende parcialmente as expectativas.,2025-2º Sem
+113,88,2023-12-05,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+114,88,2024-06-02,5,Excepcional. Performance acima da média.,2024-1º Sem
+115,88,2024-11-29,3,Atende as expectativas do cargo.,2024-2º Sem
+116,88,2025-05-28,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+117,90,2024-02-12,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-1º Sem
+118,90,2024-08-10,3,Atende as expectativas do cargo.,2024-2º Sem
+119,90,2025-02-06,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+120,90,2025-08-05,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+121,92,2025-08-12,5,Excepcional. Performance acima da média.,2025-2º Sem
+122,93,2025-05-23,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+123,94,2025-09-03,3,Atende as expectativas do cargo.,2025-2º Sem
+124,97,2025-09-18,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+125,98,2025-06-15,5,Excepcional. Performance acima da média.,2025-1º Sem
+126,101,2025-04-27,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+127,103,2025-05-28,5,Excepcional. Performance acima da média.,2025-1º Sem
+128,104,2025-03-11,2,Atende parcialmente as expectativas.,2025-1º Sem
+129,108,2023-12-30,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+130,108,2024-06-27,3,Atende as expectativas do cargo.,2024-1º Sem
+131,108,2024-12-24,2,Atende parcialmente as expectativas.,2024-2º Sem
+132,108,2025-06-22,3,Atende as expectativas do cargo.,2025-1º Sem
+133,109,2025-06-03,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+134,110,2025-07-22,3,Atende as expectativas do cargo.,2025-2º Sem
+135,112,2023-10-08,2,Atende parcialmente as expectativas.,2023-2º Sem
+136,112,2024-04-05,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+137,112,2024-10-02,5,Excepcional. Performance acima da média.,2024-2º Sem
+138,112,2025-03-31,3,Atende as expectativas do cargo.,2025-1º Sem
+139,113,2025-04-22,3,Atende as expectativas do cargo.,2025-1º Sem
+140,115,2024-12-15,3,Atende as expectativas do cargo.,2024-2º Sem
+141,115,2025-06-13,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+142,118,2024-07-07,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+143,118,2025-01-03,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+144,118,2025-07-02,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+145,120,2024-05-02,3,Atende as expectativas do cargo.,2024-1º Sem
+146,120,2024-10-29,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+147,120,2025-04-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+148,122,2022-09-07,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+149,122,2023-03-06,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+150,122,2023-09-02,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+151,122,2024-02-29,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+152,122,2024-08-27,3,Atende as expectativas do cargo.,2024-2º Sem
+153,122,2025-02-23,5,Excepcional. Performance acima da média.,2025-1º Sem
+154,122,2025-08-22,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+155,124,2024-08-05,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+156,124,2025-02-01,3,Atende as expectativas do cargo.,2025-1º Sem
+157,124,2025-07-31,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+158,125,2021-08-03,4,Supera as expectativas. Bom desempenho.,2021-2º Sem
+159,125,2022-01-30,3,Atende as expectativas do cargo.,2022-1º Sem
+160,125,2022-07-29,2,Atende parcialmente as expectativas.,2022-2º Sem
+161,125,2023-01-25,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+162,125,2023-07-24,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+163,125,2024-01-20,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+164,125,2024-07-18,3,Atende as expectativas do cargo.,2024-2º Sem
+165,125,2025-01-14,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+166,125,2025-07-13,2,Atende parcialmente as expectativas.,2025-2º Sem
+167,129,2023-05-01,3,Atende as expectativas do cargo.,2023-1º Sem
+168,129,2023-10-28,3,Atende as expectativas do cargo.,2023-2º Sem
+169,129,2024-04-25,3,Atende as expectativas do cargo.,2024-1º Sem
+170,129,2024-10-22,3,Atende as expectativas do cargo.,2024-2º Sem
+171,129,2025-04-20,3,Atende as expectativas do cargo.,2025-1º Sem
+172,130,2025-03-05,2,Atende parcialmente as expectativas.,2025-1º Sem
+173,130,2025-09-01,3,Atende as expectativas do cargo.,2025-2º Sem
+174,132,2024-10-21,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+175,132,2025-04-19,3,Atende as expectativas do cargo.,2025-1º Sem
+176,134,2024-07-26,3,Atende as expectativas do cargo.,2024-2º Sem
+177,134,2025-01-22,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+178,134,2025-07-21,2,Atende parcialmente as expectativas.,2025-2º Sem
+179,136,2025-04-30,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+180,137,2024-04-28,2,Atende parcialmente as expectativas.,2024-1º Sem
+181,137,2024-10-25,2,Atende parcialmente as expectativas.,2024-2º Sem
+182,137,2025-04-23,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+183,138,2024-10-29,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+184,138,2025-04-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+185,140,2022-04-03,4,Supera as expectativas. Bom desempenho.,2022-1º Sem
+186,140,2022-09-30,5,Excepcional. Performance acima da média.,2022-2º Sem
+187,140,2023-03-29,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-1º Sem
+188,140,2023-09-25,2,Atende parcialmente as expectativas.,2023-2º Sem
+189,140,2024-03-23,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-1º Sem
+190,140,2024-09-19,3,Atende as expectativas do cargo.,2024-2º Sem
+191,140,2025-03-18,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+192,140,2025-09-14,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+193,141,2022-12-06,1,Abaixo das expectativas. Necessita desenvolvimento.,2022-2º Sem
+194,141,2023-06-04,5,Excepcional. Performance acima da média.,2023-1º Sem
+195,141,2023-12-01,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+196,141,2024-05-29,3,Atende as expectativas do cargo.,2024-1º Sem
+197,141,2024-11-25,2,Atende parcialmente as expectativas.,2024-2º Sem
+198,141,2025-05-24,3,Atende as expectativas do cargo.,2025-1º Sem
+199,146,2022-11-21,2,Atende parcialmente as expectativas.,2022-2º Sem
+200,146,2023-05-20,2,Atende parcialmente as expectativas.,2023-1º Sem
+201,146,2023-11-16,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+202,146,2024-05-14,3,Atende as expectativas do cargo.,2024-1º Sem
+203,146,2024-11-10,3,Atende as expectativas do cargo.,2024-2º Sem
+204,146,2025-05-09,5,Excepcional. Performance acima da média.,2025-1º Sem
+205,147,2024-12-20,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+206,147,2025-06-18,5,Excepcional. Performance acima da média.,2025-1º Sem
+207,151,2024-04-04,2,Atende parcialmente as expectativas.,2024-1º Sem
+208,154,2024-07-02,3,Atende as expectativas do cargo.,2024-2º Sem
+209,154,2024-12-29,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+210,154,2025-06-27,2,Atende parcialmente as expectativas.,2025-1º Sem
+211,156,2025-02-22,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+212,156,2025-08-21,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+213,157,2025-04-29,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+214,158,2024-03-03,3,Atende as expectativas do cargo.,2024-1º Sem
+215,158,2024-08-30,3,Atende as expectativas do cargo.,2024-2º Sem
+216,158,2025-02-26,3,Atende as expectativas do cargo.,2025-1º Sem
+217,159,2025-09-16,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-2º Sem
+218,160,2025-09-08,3,Atende as expectativas do cargo.,2025-2º Sem
+219,163,2025-03-23,3,Atende as expectativas do cargo.,2025-1º Sem
+220,163,2025-09-19,2,Atende parcialmente as expectativas.,2025-2º Sem
+221,164,2025-09-15,5,Excepcional. Performance acima da média.,2025-2º Sem
+222,166,2025-08-22,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+223,167,2025-04-18,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+224,173,2024-10-05,3,Atende as expectativas do cargo.,2024-2º Sem
+225,173,2025-04-03,3,Atende as expectativas do cargo.,2025-1º Sem
+226,174,2025-02-15,3,Atende as expectativas do cargo.,2025-1º Sem
+227,174,2025-08-14,2,Atende parcialmente as expectativas.,2025-2º Sem
+228,179,2025-07-30,3,Atende as expectativas do cargo.,2025-2º Sem
+229,181,2025-07-23,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+230,182,2025-04-13,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+231,183,2024-12-28,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+232,183,2025-06-26,3,Atende as expectativas do cargo.,2025-1º Sem
+233,184,2025-06-05,5,Excepcional. Performance acima da média.,2025-1º Sem
+234,185,2025-04-13,2,Atende parcialmente as expectativas.,2025-1º Sem
+235,187,2024-11-21,3,Atende as expectativas do cargo.,2024-2º Sem
+236,187,2025-05-20,3,Atende as expectativas do cargo.,2025-1º Sem
+237,188,2025-06-07,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+238,189,2025-08-31,5,Excepcional. Performance acima da média.,2025-2º Sem
+239,190,2025-05-12,3,Atende as expectativas do cargo.,2025-1º Sem
+240,191,2025-08-22,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+241,192,2025-01-31,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+242,192,2025-07-30,3,Atende as expectativas do cargo.,2025-2º Sem
+243,195,2021-05-03,3,Atende as expectativas do cargo.,2021-1º Sem
+244,195,2021-10-30,3,Atende as expectativas do cargo.,2021-2º Sem
+245,195,2022-04-28,5,Excepcional. Performance acima da média.,2022-1º Sem
+246,195,2022-10-25,3,Atende as expectativas do cargo.,2022-2º Sem
+247,195,2023-04-23,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+248,195,2023-10-20,3,Atende as expectativas do cargo.,2023-2º Sem
+249,195,2024-04-17,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+250,195,2024-10-14,3,Atende as expectativas do cargo.,2024-2º Sem
+251,195,2025-04-12,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+252,196,2024-10-25,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+253,196,2025-04-23,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+254,198,2025-07-02,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+255,200,2025-09-16,2,Atende parcialmente as expectativas.,2025-2º Sem
+256,201,2025-04-17,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+257,205,2025-01-18,2,Atende parcialmente as expectativas.,2025-1º Sem
+258,205,2025-07-17,3,Atende as expectativas do cargo.,2025-2º Sem
+259,206,2025-02-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+260,206,2025-08-26,3,Atende as expectativas do cargo.,2025-2º Sem
+261,208,2025-05-09,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+262,211,2024-07-27,5,Excepcional. Performance acima da média.,2024-2º Sem
+263,211,2025-01-23,2,Atende parcialmente as expectativas.,2025-1º Sem
+264,211,2025-07-22,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+265,212,2025-07-17,3,Atende as expectativas do cargo.,2025-2º Sem
+266,215,2024-06-13,2,Atende parcialmente as expectativas.,2024-1º Sem
+267,215,2024-12-10,3,Atende as expectativas do cargo.,2024-2º Sem
+268,215,2025-06-08,5,Excepcional. Performance acima da média.,2025-1º Sem
+269,217,2023-12-19,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+270,217,2024-06-16,5,Excepcional. Performance acima da média.,2024-1º Sem
+271,218,2025-04-07,5,Excepcional. Performance acima da média.,2025-1º Sem
+272,219,2023-05-12,3,Atende as expectativas do cargo.,2023-1º Sem
+273,219,2023-11-08,3,Atende as expectativas do cargo.,2023-2º Sem
+274,219,2024-05-06,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+275,220,2024-02-11,3,Atende as expectativas do cargo.,2024-1º Sem
+276,220,2024-08-09,3,Atende as expectativas do cargo.,2024-2º Sem
+277,220,2025-02-05,3,Atende as expectativas do cargo.,2025-1º Sem
+278,220,2025-08-04,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+279,222,2025-01-25,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+280,222,2025-07-24,3,Atende as expectativas do cargo.,2025-2º Sem
+281,223,2025-04-12,3,Atende as expectativas do cargo.,2025-1º Sem
+282,226,2025-06-25,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+283,227,2024-05-19,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+284,227,2024-11-15,3,Atende as expectativas do cargo.,2024-2º Sem
+285,227,2025-05-14,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+286,229,2025-09-16,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-2º Sem
+287,231,2024-11-08,3,Atende as expectativas do cargo.,2024-2º Sem
+288,231,2025-05-07,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+289,232,2024-11-23,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+290,232,2025-05-22,3,Atende as expectativas do cargo.,2025-1º Sem
+291,233,2025-03-18,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+292,233,2025-09-14,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+293,234,2023-03-24,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+294,234,2023-09-20,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+295,234,2024-03-18,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+296,234,2024-09-14,3,Atende as expectativas do cargo.,2024-2º Sem
+297,234,2025-03-13,2,Atende parcialmente as expectativas.,2025-1º Sem
+298,234,2025-09-09,3,Atende as expectativas do cargo.,2025-2º Sem
+299,235,2023-07-29,3,Atende as expectativas do cargo.,2023-2º Sem
+300,235,2024-01-25,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+301,235,2024-07-23,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+302,236,2024-08-08,3,Atende as expectativas do cargo.,2024-2º Sem
+303,236,2025-02-04,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+304,236,2025-08-03,3,Atende as expectativas do cargo.,2025-2º Sem
+305,237,2024-10-10,3,Atende as expectativas do cargo.,2024-2º Sem
+306,237,2025-04-08,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+307,241,2024-09-04,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-2º Sem
+308,241,2025-03-03,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+309,241,2025-08-30,5,Excepcional. Performance acima da média.,2025-2º Sem
+310,243,2025-01-27,3,Atende as expectativas do cargo.,2025-1º Sem
+311,243,2025-07-26,3,Atende as expectativas do cargo.,2025-2º Sem
+312,244,2025-06-06,2,Atende parcialmente as expectativas.,2025-1º Sem
+313,245,2024-03-30,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+314,245,2024-09-26,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+315,245,2025-03-25,3,Atende as expectativas do cargo.,2025-1º Sem
+316,245,2025-09-21,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+317,246,2022-05-29,4,Supera as expectativas. Bom desempenho.,2022-1º Sem
+318,246,2022-11-25,3,Atende as expectativas do cargo.,2022-2º Sem
+319,246,2023-05-24,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-1º Sem
+320,246,2023-11-20,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+321,246,2024-05-18,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+322,246,2024-11-14,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+323,246,2025-05-13,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+324,249,2025-08-23,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+325,252,2024-11-27,3,Atende as expectativas do cargo.,2024-2º Sem
+326,252,2025-05-26,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+327,253,2021-10-08,5,Excepcional. Performance acima da média.,2021-2º Sem
+328,253,2022-04-06,4,Supera as expectativas. Bom desempenho.,2022-1º Sem
+329,253,2022-10-03,3,Atende as expectativas do cargo.,2022-2º Sem
+330,255,2024-04-09,3,Atende as expectativas do cargo.,2024-1º Sem
+331,255,2024-10-06,3,Atende as expectativas do cargo.,2024-2º Sem
+332,255,2025-04-04,3,Atende as expectativas do cargo.,2025-1º Sem
+333,256,2025-08-11,3,Atende as expectativas do cargo.,2025-2º Sem
+334,258,2025-08-03,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+335,259,2024-05-30,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+336,259,2024-11-26,3,Atende as expectativas do cargo.,2024-2º Sem
+337,259,2025-05-25,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+338,261,2023-11-07,2,Atende parcialmente as expectativas.,2023-2º Sem
+339,261,2024-05-05,2,Atende parcialmente as expectativas.,2024-1º Sem
+340,261,2024-11-01,3,Atende as expectativas do cargo.,2024-2º Sem
+341,261,2025-04-30,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+342,262,2025-06-08,3,Atende as expectativas do cargo.,2025-1º Sem
+343,263,2024-04-09,3,Atende as expectativas do cargo.,2024-1º Sem
+344,263,2024-10-06,3,Atende as expectativas do cargo.,2024-2º Sem
+345,263,2025-04-04,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+346,264,2024-12-05,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-2º Sem
+347,264,2025-06-03,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+348,266,2024-11-12,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+349,266,2025-05-11,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+350,268,2025-04-24,5,Excepcional. Performance acima da média.,2025-1º Sem
+351,269,2023-10-24,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-2º Sem
+352,269,2024-04-21,3,Atende as expectativas do cargo.,2024-1º Sem
+353,269,2024-10-18,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+354,270,2025-04-30,3,Atende as expectativas do cargo.,2025-1º Sem
+355,271,2025-04-22,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+356,273,2025-08-01,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+357,275,2024-07-09,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+358,275,2025-01-05,5,Excepcional. Performance acima da média.,2025-1º Sem
+359,275,2025-07-04,5,Excepcional. Performance acima da média.,2025-2º Sem
+360,276,2025-08-17,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+361,278,2024-06-15,3,Atende as expectativas do cargo.,2024-1º Sem
+362,278,2024-12-12,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+363,278,2025-06-10,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+364,279,2025-06-05,3,Atende as expectativas do cargo.,2025-1º Sem
+365,280,2025-03-09,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+366,280,2025-09-05,3,Atende as expectativas do cargo.,2025-2º Sem
+367,281,2024-11-15,3,Atende as expectativas do cargo.,2024-2º Sem
+368,281,2025-05-14,2,Atende parcialmente as expectativas.,2025-1º Sem
+369,282,2025-08-18,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+370,283,2025-09-15,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+371,284,2025-08-17,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+372,285,2025-06-24,3,Atende as expectativas do cargo.,2025-1º Sem
+373,288,2022-11-26,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+374,288,2023-05-25,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+375,289,2023-12-03,3,Atende as expectativas do cargo.,2023-2º Sem
+376,289,2024-05-31,3,Atende as expectativas do cargo.,2024-1º Sem
+377,289,2024-11-27,3,Atende as expectativas do cargo.,2024-2º Sem
+378,289,2025-05-26,5,Excepcional. Performance acima da média.,2025-1º Sem
+379,290,2022-02-03,4,Supera as expectativas. Bom desempenho.,2022-1º Sem
+380,290,2022-08-02,5,Excepcional. Performance acima da média.,2022-2º Sem
+381,290,2023-01-29,3,Atende as expectativas do cargo.,2023-1º Sem
+382,290,2023-07-28,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+383,290,2024-01-24,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+384,290,2024-07-22,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+385,290,2025-01-18,5,Excepcional. Performance acima da média.,2025-1º Sem
+386,290,2025-07-17,3,Atende as expectativas do cargo.,2025-2º Sem
+387,291,2025-06-11,2,Atende parcialmente as expectativas.,2025-1º Sem
+388,293,2025-03-29,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+389,294,2025-04-03,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+390,295,2024-03-09,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+391,295,2024-09-05,3,Atende as expectativas do cargo.,2024-2º Sem
+392,295,2025-03-04,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+393,295,2025-08-31,3,Atende as expectativas do cargo.,2025-2º Sem
+394,296,2023-05-06,3,Atende as expectativas do cargo.,2023-1º Sem
+395,296,2023-11-02,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+396,296,2024-04-30,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+397,296,2024-10-27,3,Atende as expectativas do cargo.,2024-2º Sem
+398,296,2025-04-25,3,Atende as expectativas do cargo.,2025-1º Sem
+399,298,2022-04-12,3,Atende as expectativas do cargo.,2022-1º Sem
+400,298,2022-10-09,3,Atende as expectativas do cargo.,2022-2º Sem
+401,298,2023-04-07,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+402,298,2023-10-04,5,Excepcional. Performance acima da média.,2023-2º Sem
+403,298,2024-04-01,3,Atende as expectativas do cargo.,2024-1º Sem
+404,298,2024-09-28,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+405,298,2025-03-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+406,298,2025-09-23,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+407,299,2023-12-28,3,Atende as expectativas do cargo.,2023-2º Sem
+408,299,2024-06-25,5,Excepcional. Performance acima da média.,2024-1º Sem
+409,299,2024-12-22,3,Atende as expectativas do cargo.,2024-2º Sem
+410,299,2025-06-20,3,Atende as expectativas do cargo.,2025-1º Sem
+411,303,2024-10-09,2,Atende parcialmente as expectativas.,2024-2º Sem
+412,303,2025-04-07,3,Atende as expectativas do cargo.,2025-1º Sem
+413,304,2025-09-13,2,Atende parcialmente as expectativas.,2025-2º Sem
+414,306,2025-09-16,3,Atende as expectativas do cargo.,2025-2º Sem
+415,307,2025-07-30,3,Atende as expectativas do cargo.,2025-2º Sem
+416,309,2024-12-21,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+417,309,2025-06-19,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+418,328,2025-06-23,3,Atende as expectativas do cargo.,2025-1º Sem
+419,330,2025-09-08,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+420,331,2025-08-11,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+421,333,2025-06-26,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+422,335,2024-04-19,2,Atende parcialmente as expectativas.,2024-1º Sem
+423,335,2024-10-16,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+424,335,2025-04-14,5,Excepcional. Performance acima da média.,2025-1º Sem
+425,336,2024-10-13,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+426,336,2025-04-11,3,Atende as expectativas do cargo.,2025-1º Sem
+427,337,2025-07-02,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+428,338,2023-11-29,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+429,338,2024-05-27,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+430,338,2024-11-23,2,Atende parcialmente as expectativas.,2024-2º Sem
+431,338,2025-05-22,3,Atende as expectativas do cargo.,2025-1º Sem
+432,340,2025-05-16,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+433,342,2025-07-01,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+434,343,2025-07-30,2,Atende parcialmente as expectativas.,2025-2º Sem
+435,345,2024-06-26,5,Excepcional. Performance acima da média.,2024-1º Sem
+436,345,2024-12-23,3,Atende as expectativas do cargo.,2024-2º Sem
+437,345,2025-06-21,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+438,346,2025-06-07,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+439,348,2025-04-14,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+440,349,2025-06-11,5,Excepcional. Performance acima da média.,2025-1º Sem
+441,350,2025-06-30,3,Atende as expectativas do cargo.,2025-1º Sem
+442,351,2024-09-15,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+443,351,2025-03-14,2,Atende parcialmente as expectativas.,2025-1º Sem
+444,351,2025-09-10,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+445,354,2025-07-08,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+446,357,2025-03-30,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+447,358,2024-04-28,3,Atende as expectativas do cargo.,2024-1º Sem
+448,358,2024-10-25,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+449,358,2025-04-23,3,Atende as expectativas do cargo.,2025-1º Sem
+450,359,2025-09-11,2,Atende parcialmente as expectativas.,2025-2º Sem
+451,362,2023-10-07,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+452,362,2024-04-04,3,Atende as expectativas do cargo.,2024-1º Sem
+453,362,2024-10-01,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+454,362,2025-03-30,3,Atende as expectativas do cargo.,2025-1º Sem
+455,363,2025-05-09,3,Atende as expectativas do cargo.,2025-1º Sem
+456,364,2025-03-25,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+457,364,2025-09-21,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+458,365,2025-01-13,3,Atende as expectativas do cargo.,2025-1º Sem
+459,366,2025-02-05,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+460,366,2025-08-04,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+461,371,2024-11-18,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+462,371,2025-05-17,3,Atende as expectativas do cargo.,2025-1º Sem
+463,372,2025-08-11,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+464,373,2023-07-12,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+465,373,2024-01-08,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+466,373,2024-07-06,2,Atende parcialmente as expectativas.,2024-2º Sem
+467,373,2025-01-02,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+468,373,2025-07-01,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+469,375,2024-09-04,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+470,375,2025-03-03,3,Atende as expectativas do cargo.,2025-1º Sem
+471,375,2025-08-30,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+472,376,2025-03-06,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+473,377,2025-08-04,2,Atende parcialmente as expectativas.,2025-2º Sem
+474,378,2023-08-26,3,Atende as expectativas do cargo.,2023-2º Sem
+475,378,2024-02-22,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+476,378,2024-08-20,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-2º Sem
+477,378,2025-02-16,5,Excepcional. Performance acima da média.,2025-1º Sem
+478,378,2025-08-15,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+479,379,2024-08-02,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+480,379,2025-01-29,3,Atende as expectativas do cargo.,2025-1º Sem
+481,379,2025-07-28,3,Atende as expectativas do cargo.,2025-2º Sem
+482,382,2024-08-23,5,Excepcional. Performance acima da média.,2024-2º Sem
+483,382,2025-02-19,3,Atende as expectativas do cargo.,2025-1º Sem
+484,382,2025-08-18,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+485,383,2024-12-11,3,Atende as expectativas do cargo.,2024-2º Sem
+486,383,2025-06-09,2,Atende parcialmente as expectativas.,2025-1º Sem
+487,384,2024-09-01,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-2º Sem
+488,384,2025-02-28,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+489,384,2025-08-27,5,Excepcional. Performance acima da média.,2025-2º Sem
+490,385,2025-05-09,3,Atende as expectativas do cargo.,2025-1º Sem
+491,387,2024-10-28,3,Atende as expectativas do cargo.,2024-2º Sem
+492,387,2025-04-26,3,Atende as expectativas do cargo.,2025-1º Sem
+493,388,2025-01-12,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+494,388,2025-07-11,3,Atende as expectativas do cargo.,2025-2º Sem
+495,389,2024-09-28,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+496,389,2025-03-27,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+497,389,2025-09-23,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+498,390,2024-01-22,2,Atende parcialmente as expectativas.,2024-1º Sem
+499,390,2024-07-20,5,Excepcional. Performance acima da média.,2024-2º Sem
+500,390,2025-01-16,3,Atende as expectativas do cargo.,2025-1º Sem
+501,390,2025-07-15,2,Atende parcialmente as expectativas.,2025-2º Sem
+502,392,2025-07-25,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+503,394,2021-09-12,4,Supera as expectativas. Bom desempenho.,2021-2º Sem
+504,394,2022-03-11,3,Atende as expectativas do cargo.,2022-1º Sem
+505,394,2022-09-07,3,Atende as expectativas do cargo.,2022-2º Sem
+506,394,2023-03-06,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+507,394,2023-09-02,3,Atende as expectativas do cargo.,2023-2º Sem
+508,394,2024-02-29,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+509,394,2024-08-27,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+510,394,2025-02-23,3,Atende as expectativas do cargo.,2025-1º Sem
+511,394,2025-08-22,3,Atende as expectativas do cargo.,2025-2º Sem
+512,397,2025-06-30,3,Atende as expectativas do cargo.,2025-1º Sem
+513,398,2024-01-06,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+514,398,2024-07-04,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+515,398,2024-12-31,3,Atende as expectativas do cargo.,2024-2º Sem
+516,398,2025-06-29,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+517,401,2025-02-23,5,Excepcional. Performance acima da média.,2025-1º Sem
+518,401,2025-08-22,3,Atende as expectativas do cargo.,2025-2º Sem
+519,403,2024-09-20,5,Excepcional. Performance acima da média.,2024-2º Sem
+520,403,2025-03-19,3,Atende as expectativas do cargo.,2025-1º Sem
+521,403,2025-09-15,2,Atende parcialmente as expectativas.,2025-2º Sem
+522,406,2024-07-20,3,Atende as expectativas do cargo.,2024-2º Sem
+523,406,2025-01-16,3,Atende as expectativas do cargo.,2025-1º Sem
+524,406,2025-07-15,3,Atende as expectativas do cargo.,2025-2º Sem
+525,409,2023-06-10,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-1º Sem
+526,409,2023-12-07,5,Excepcional. Performance acima da média.,2023-2º Sem
+527,409,2024-06-04,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+528,409,2024-12-01,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+529,409,2025-05-30,3,Atende as expectativas do cargo.,2025-1º Sem
+530,410,2025-02-05,2,Atende parcialmente as expectativas.,2025-1º Sem
+531,410,2025-08-04,2,Atende parcialmente as expectativas.,2025-2º Sem
+532,411,2025-08-04,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+533,412,2023-04-01,5,Excepcional. Performance acima da média.,2023-1º Sem
+534,412,2023-09-28,3,Atende as expectativas do cargo.,2023-2º Sem
+535,412,2024-03-26,2,Atende parcialmente as expectativas.,2024-1º Sem
+536,412,2024-09-22,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+537,412,2025-03-21,3,Atende as expectativas do cargo.,2025-1º Sem
+538,412,2025-09-17,3,Atende as expectativas do cargo.,2025-2º Sem
+539,413,2022-07-27,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+540,413,2023-01-23,4,Supera as expectativas. Bom desempenho.,2023-1º Sem
+541,413,2023-07-22,2,Atende parcialmente as expectativas.,2023-2º Sem
+542,413,2024-01-18,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-1º Sem
+543,413,2024-07-16,5,Excepcional. Performance acima da média.,2024-2º Sem
+544,413,2025-01-12,3,Atende as expectativas do cargo.,2025-1º Sem
+545,413,2025-07-11,2,Atende parcialmente as expectativas.,2025-2º Sem
+546,415,2025-08-14,3,Atende as expectativas do cargo.,2025-2º Sem
+547,416,2024-06-06,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-1º Sem
+548,416,2024-12-03,3,Atende as expectativas do cargo.,2024-2º Sem
+549,416,2025-06-01,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+550,417,2025-04-16,3,Atende as expectativas do cargo.,2025-1º Sem
+551,420,2024-01-01,3,Atende as expectativas do cargo.,2024-1º Sem
+552,420,2024-06-29,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+553,420,2024-12-26,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+554,420,2025-06-24,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+555,421,2025-06-21,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+556,424,2025-05-25,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+557,425,2025-08-11,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+558,426,2025-05-16,3,Atende as expectativas do cargo.,2025-1º Sem
+559,427,2025-07-21,5,Excepcional. Performance acima da média.,2025-2º Sem
+560,428,2025-09-14,3,Atende as expectativas do cargo.,2025-2º Sem
+561,429,2025-05-11,5,Excepcional. Performance acima da média.,2025-1º Sem
+562,431,2022-09-21,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+563,431,2023-03-20,3,Atende as expectativas do cargo.,2023-1º Sem
+564,431,2023-09-16,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+565,431,2024-03-14,5,Excepcional. Performance acima da média.,2024-1º Sem
+566,431,2024-09-10,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+567,431,2025-03-09,2,Atende parcialmente as expectativas.,2025-1º Sem
+568,432,2024-12-01,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+569,432,2025-05-30,3,Atende as expectativas do cargo.,2025-1º Sem
+570,433,2024-10-31,1,Abaixo das expectativas. Necessita desenvolvimento.,2024-2º Sem
+571,433,2025-04-29,3,Atende as expectativas do cargo.,2025-1º Sem
+572,434,2025-06-01,3,Atende as expectativas do cargo.,2025-1º Sem
+573,435,2025-04-09,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+574,436,2025-07-31,3,Atende as expectativas do cargo.,2025-2º Sem
+575,438,2024-10-28,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+576,438,2025-04-26,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+577,440,2025-05-23,3,Atende as expectativas do cargo.,2025-1º Sem
+578,442,2025-02-02,3,Atende as expectativas do cargo.,2025-1º Sem
+579,442,2025-08-01,3,Atende as expectativas do cargo.,2025-2º Sem
+580,443,2021-08-11,2,Atende parcialmente as expectativas.,2021-2º Sem
+581,443,2022-02-07,3,Atende as expectativas do cargo.,2022-1º Sem
+582,443,2022-08-06,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+583,443,2023-02-02,3,Atende as expectativas do cargo.,2023-1º Sem
+584,443,2023-08-01,3,Atende as expectativas do cargo.,2023-2º Sem
+585,443,2024-01-28,3,Atende as expectativas do cargo.,2024-1º Sem
+586,443,2024-07-26,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+587,443,2025-01-22,5,Excepcional. Performance acima da média.,2025-1º Sem
+588,443,2025-07-21,3,Atende as expectativas do cargo.,2025-2º Sem
+589,444,2024-06-05,3,Atende as expectativas do cargo.,2024-1º Sem
+590,444,2024-12-02,2,Atende parcialmente as expectativas.,2024-2º Sem
+591,444,2025-05-31,5,Excepcional. Performance acima da média.,2025-1º Sem
+592,446,2024-11-01,2,Atende parcialmente as expectativas.,2024-2º Sem
+593,446,2025-04-30,3,Atende as expectativas do cargo.,2025-1º Sem
+594,447,2025-09-16,3,Atende as expectativas do cargo.,2025-2º Sem
+595,449,2025-07-18,3,Atende as expectativas do cargo.,2025-2º Sem
+596,450,2023-11-25,3,Atende as expectativas do cargo.,2023-2º Sem
+597,450,2024-05-23,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+598,450,2024-11-19,2,Atende parcialmente as expectativas.,2024-2º Sem
+599,450,2025-05-18,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+600,453,2024-02-29,2,Atende parcialmente as expectativas.,2024-1º Sem
+601,453,2024-08-27,2,Atende parcialmente as expectativas.,2024-2º Sem
+602,453,2025-02-23,5,Excepcional. Performance acima da média.,2025-1º Sem
+603,453,2025-08-22,3,Atende as expectativas do cargo.,2025-2º Sem
+604,455,2025-01-21,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+605,455,2025-07-20,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+606,457,2025-05-14,2,Atende parcialmente as expectativas.,2025-1º Sem
+607,459,2023-08-05,5,Excepcional. Performance acima da média.,2023-2º Sem
+608,459,2024-02-01,3,Atende as expectativas do cargo.,2024-1º Sem
+609,459,2024-07-30,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+610,459,2025-01-26,3,Atende as expectativas do cargo.,2025-1º Sem
+611,459,2025-07-25,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+612,460,2025-01-16,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+613,460,2025-07-15,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+614,461,2022-12-13,4,Supera as expectativas. Bom desempenho.,2022-2º Sem
+615,461,2023-06-11,5,Excepcional. Performance acima da média.,2023-1º Sem
+616,461,2023-12-08,5,Excepcional. Performance acima da média.,2023-2º Sem
+617,461,2024-06-05,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+618,461,2024-12-02,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+619,461,2025-05-31,3,Atende as expectativas do cargo.,2025-1º Sem
+620,463,2025-07-11,3,Atende as expectativas do cargo.,2025-2º Sem
+621,464,2025-03-20,3,Atende as expectativas do cargo.,2025-1º Sem
+622,464,2025-09-16,3,Atende as expectativas do cargo.,2025-2º Sem
+623,467,2024-12-03,3,Atende as expectativas do cargo.,2024-2º Sem
+624,467,2025-06-01,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+625,469,2025-07-16,3,Atende as expectativas do cargo.,2025-2º Sem
+626,470,2024-12-08,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+627,470,2025-06-06,3,Atende as expectativas do cargo.,2025-1º Sem
+628,471,2024-06-14,3,Atende as expectativas do cargo.,2024-1º Sem
+629,471,2024-12-11,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+630,471,2025-06-09,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+631,472,2023-08-11,4,Supera as expectativas. Bom desempenho.,2023-2º Sem
+632,472,2024-02-07,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+633,472,2024-08-05,3,Atende as expectativas do cargo.,2024-2º Sem
+634,472,2025-02-01,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+635,472,2025-07-31,2,Atende parcialmente as expectativas.,2025-2º Sem
+636,478,2025-05-06,3,Atende as expectativas do cargo.,2025-1º Sem
+637,482,2024-10-06,3,Atende as expectativas do cargo.,2024-2º Sem
+638,482,2025-04-04,1,Abaixo das expectativas. Necessita desenvolvimento.,2025-1º Sem
+639,484,2021-05-28,3,Atende as expectativas do cargo.,2021-1º Sem
+640,484,2021-11-24,5,Excepcional. Performance acima da média.,2021-2º Sem
+641,484,2022-05-23,5,Excepcional. Performance acima da média.,2022-1º Sem
+642,484,2022-11-19,3,Atende as expectativas do cargo.,2022-2º Sem
+643,484,2023-05-18,1,Abaixo das expectativas. Necessita desenvolvimento.,2023-1º Sem
+644,484,2023-11-14,3,Atende as expectativas do cargo.,2023-2º Sem
+645,484,2024-05-12,3,Atende as expectativas do cargo.,2024-1º Sem
+646,484,2024-11-08,5,Excepcional. Performance acima da média.,2024-2º Sem
+647,484,2025-05-07,2,Atende parcialmente as expectativas.,2025-1º Sem
+648,487,2024-05-01,4,Supera as expectativas. Bom desempenho.,2024-1º Sem
+649,487,2024-10-28,2,Atende parcialmente as expectativas.,2024-2º Sem
+650,487,2025-04-26,5,Excepcional. Performance acima da média.,2025-1º Sem
+651,488,2025-08-07,3,Atende as expectativas do cargo.,2025-2º Sem
+652,489,2025-03-22,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+653,489,2025-09-18,3,Atende as expectativas do cargo.,2025-2º Sem
+654,492,2024-10-24,4,Supera as expectativas. Bom desempenho.,2024-2º Sem
+655,492,2025-04-22,3,Atende as expectativas do cargo.,2025-1º Sem
+656,493,2024-05-30,2,Atende parcialmente as expectativas.,2024-1º Sem
+657,493,2024-11-26,5,Excepcional. Performance acima da média.,2024-2º Sem
+658,496,2025-06-06,5,Excepcional. Performance acima da média.,2025-1º Sem
+659,497,2025-06-19,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+660,498,2025-09-16,4,Supera as expectativas. Bom desempenho.,2025-2º Sem
+661,499,2025-01-07,4,Supera as expectativas. Bom desempenho.,2025-1º Sem
+662,499,2025-07-06,2,Atende parcialmente as expectativas.,2025-2º Sem

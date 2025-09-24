@@ -1,0 +1,501 @@
+id_funcionario,nome_completo,nome,sobrenome,genero,idade,data_nascimento,etnia,escolaridade,data_admissao,data_demissao,status,id_cargo,salario,email,telefone
+1,Brenda Alves,Brenda,Alves,Feminino,26.94306561430208,1998-10-15,Branco,Ensino Médio,2025-07-24,2025-08-16,Inativo,10,2587.19,brenda.alves@empresa.com,+55 84 3321-8196
+2,Arthur Gabriel Alves,Arthur Gabriel,Alves,Masculino,29.569089569224076,1996-02-29,Branco,Superior Incompleto,2024-06-14,2025-08-31,Inativo,15,4466.6,arthur gabriel.alves@empresa.com,+55 31 3389 0838
+3,Otto Câmara,Otto,Câmara,Masculino,33.26578032380531,1992-06-19,Pardo,Superior Completo,2025-07-31,,Ativo,11,4125.86,otto.câmara@empresa.com,(041) 9402-6542
+4,Henrique Teixeira,Henrique,Teixeira,Masculino,27.380620011920698,1998-05-08,Branco,Superior Completo,2024-11-01,,Ativo,3,9822.96,henrique.teixeira@empresa.com,(081) 1161 5594
+5,Ana Clara Siqueira,Ana Clara,Siqueira,Feminino,27.598984599576355,1998-02-18,Branco,Superior Incompleto,2025-08-18,,Ativo,23,5368.47,ana clara.siqueira@empresa.com,(051) 8161-8495
+6,Evelyn Santos,Evelyn,Santos,Feminino,27.842319463139916,1997-11-21,Pardo,Superior Completo,2025-06-07,,Ativo,1,4792.54,evelyn.santos@empresa.com,+55 (084) 0341 3164
+7,Mirella Porto,Mirella,Porto,Feminino,36.09319158026931,1989-08-21,Branco,Pós-graduação,2023-03-09,,Ativo,3,10024.76,mirella.porto@empresa.com,21 2553 4192
+8,Vitor Siqueira,Vitor,Siqueira,Masculino,27.64528311684583,1998-02-01,Pardo,Ensino Médio,2023-12-20,,Ativo,10,2828.1,vitor.siqueira@empresa.com,+55 51 2764 8350
+9,Ian Andrade,Ian,Andrade,Masculino,32.328491178852154,1993-05-27,Pardo,Superior Completo,2024-06-05,2025-01-21,Inativo,20,7205.3,ian.andrade@empresa.com,(051) 6413 9537
+10,Miguel Ramos,Miguel,Ramos,Masculino,33.55099383837343,1992-03-07,Pardo,Superior Completo,2025-08-19,,Ativo,23,4741.64,miguel.ramos@empresa.com,(051) 2423-8849
+11,Mariane Pacheco,Mariane,Pacheco,Feminino,25.98053567191004,1999-10-02,Branco,Ensino Médio,2023-11-04,,Ativo,6,3810.42,mariane.pacheco@empresa.com,71 5328 7101
+12,Eduardo Pires,Eduardo,Pires,Masculino,37.513286275047875,1988-03-21,Pardo,Pós-graduação,2025-02-25,,Ativo,17,7926.19,eduardo.pires@empresa.com,+55 (031) 6916-6978
+13,José Novaes,José,Novaes,Masculino,33.49082039196207,1992-03-29,Pardo,Superior Completo,2025-07-03,,Ativo,16,7062.85,josé.novaes@empresa.com,+55 (021) 1845 1462
+14,Rafael Abreu,Rafael,Abreu,Masculino,58.72335589774375,1967-01-04,Branco,Mestrado,2025-08-15,,Ativo,14,14739.21,rafael.abreu@empresa.com,+55 71 8281-4893
+15,Eduardo Freitas,Eduardo,Freitas,Masculino,49.34449950915526,1976-05-21,Pardo,Superior Completo,2025-05-31,2025-08-15,Inativo,9,12708.91,eduardo.freitas@empresa.com,+55 (031) 8809-5701
+16,Luiz Miguel das Neves,Luiz Miguel,das Neves,Masculino,28.97694145216423,1996-10-02,Negro,Superior Incompleto,2025-06-25,,Ativo,11,3815.76,luiz miguel.das neves@empresa.com,+55 41 0391-1718
+17,Carolina Cardoso,Carolina,Cardoso,Feminino,31.030201562891058,1994-09-13,Branco,Superior Incompleto,2022-06-14,,Ativo,11,4053.21,carolina.cardoso@empresa.com,(071) 8248-9638
+18,Gabriela Silva,Gabriela,Silva,Feminino,24.7766622527015,2000-12-15,Negro,Superior Incompleto,2025-01-12,,Ativo,1,3692.66,gabriela.silva@empresa.com,(041) 6578 7133
+19,Benício Fernandes,Benício,Fernandes,Masculino,34.571291258060086,1991-02-28,Pardo,Superior Completo,2025-06-17,,Ativo,2,7639.01,benício.fernandes@empresa.com,+55 (031) 9839 3010
+20,Ian Azevedo,Ian,Azevedo,Masculino,33.007732130747094,1992-09-21,Branco,Superior Completo,2023-12-06,,Ativo,11,4177.4,ian.azevedo@empresa.com,+55 (051) 5183 4738
+21,Davi Lucca Silveira,Davi Lucca,Silveira,Masculino,23.79734627573547,2001-12-07,Branco,Superior Completo,2024-09-11,,Ativo,16,5218.48,davi lucca.silveira@empresa.com,0500 973 7631
+22,Calebe Ribeiro,Calebe,Ribeiro,Masculino,30.274251899224108,1995-06-17,Branco,Superior Completo,2025-08-11,,Ativo,2,8189.14,calebe.ribeiro@empresa.com,(021) 5667-0106
+23,Maitê Caldeira,Maitê,Caldeira,Feminino,23.57006706175509,2002-02-28,Pardo,Superior Incompleto,2025-08-20,,Ativo,20,7532.76,maitê.caldeira@empresa.com,+55 51 3387 2624
+24,Nicole da Cruz,Nicole,da Cruz,Feminino,25.553901575596914,2000-03-06,Pardo,Ensino Médio,2023-06-17,,Ativo,10,3464.5,nicole.da cruz@empresa.com,+55 11 7810 8013
+25,Eloah Jesus,Eloah,Jesus,Feminino,36.46536236649341,1989-04-07,Pardo,Pós-graduação,2025-09-22,,Ativo,3,10371.88,eloah.jesus@empresa.com,(084) 7360-2606
+26,Julia Viana,Julia,Viana,Feminino,33.71389149184179,1992-01-07,Pardo,Pós-graduação,2025-06-17,,Ativo,4,13952.4,julia.viana@empresa.com,(051) 4687-2343
+27,Ana Laura Pacheco,Ana Laura,Pacheco,Feminino,24.26383565199139,2001-06-20,Branco,Superior Completo,2025-06-04,,Ativo,15,3410.86,ana laura.pacheco@empresa.com,71 0500-9788
+28,Eduarda Araújo,Eduarda,Araújo,Feminino,22.73879150692753,2002-12-29,Branco,Superior Completo,2025-01-12,,Ativo,15,3916.89,eduarda.araújo@empresa.com,31 1219-1361
+29,Josué Pacheco,Josué,Pacheco,Masculino,25.71643000775555,2000-01-06,Branco,Ensino Médio,2022-11-30,,Ativo,7,6498.64,josué.pacheco@empresa.com,0300-091-6998
+30,Levi da Luz,Levi,da Luz,Masculino,31.92988966097274,1993-10-20,Branco,Superior Incompleto,2022-05-02,,Ativo,23,5927.24,levi.da luz@empresa.com,+55 (084) 5346-2475
+31,Brayan Albuquerque,Brayan,Albuquerque,Masculino,30.856374976520815,1994-11-16,Branco,Superior Completo,2022-12-25,,Ativo,23,5392.06,brayan.albuquerque@empresa.com,(051) 9911-8384
+32,Davi Lucca Ferreira,Davi Lucca,Ferreira,Masculino,40.03408977030409,1985-09-12,Pardo,Mestrado,2025-01-01,,Ativo,25,28773.73,davi lucca.ferreira@empresa.com,+55 (084) 3542 7849
+33,Vinícius Albuquerque,Vinícius,Albuquerque,Masculino,26.54510580162598,1999-03-10,Pardo,Superior Completo,2023-09-19,,Ativo,10,3495.89,vinícius.albuquerque@empresa.com,81 4124-1182
+34,Júlia da Paz,Júlia,da Paz,Feminino,26.541357852736628,1999-03-11,Branco,Ensino Médio,2024-02-22,,Ativo,15,4392.81,júlia.da paz@empresa.com,0500-353-4874
+35,Benjamim Borges,Benjamim,Borges,Masculino,46.573292833367546,1979-02-27,Branco,Pós-graduação,2025-05-24,2025-07-14,Inativo,12,6736.17,benjamim.borges@empresa.com,(011) 4005-2427
+36,Yuri Santos,Yuri,Santos,Masculino,22.530939229633006,2003-03-15,Pardo,Superior Completo,2023-12-22,,Ativo,11,4088.78,yuri.santos@empresa.com,(011) 8011-2805
+37,Yuri Casa Grande,Yuri,Casa Grande,Masculino,31.17245317096331,1994-07-24,Branco,Pós-graduação,2025-08-03,,Ativo,3,14253.78,yuri.casa grande@empresa.com,(021) 2045-0533
+38,Bella Fogaça,Bella,Fogaça,Feminino,26.266941284992193,1999-06-19,Pardo,Ensino Médio,2025-06-11,2025-06-19,Inativo,10,2621.2,bella.fogaça@empresa.com,84 6923-2260
+39,Felipe Sousa,Felipe,Sousa,Masculino,28.722579688740886,1997-01-03,Pardo,Superior Completo,2025-07-13,,Ativo,23,5869.23,felipe.sousa@empresa.com,(071) 6342 1607
+40,Hellena Costa,Hellena,Costa,Feminino,24.386150483567235,2001-05-06,Branco,Superior Incompleto,2025-09-06,,Ativo,10,3079.24,hellena.costa@empresa.com,(051) 5433-0365
+41,João Lucas Azevedo,João Lucas,Azevedo,Masculino,32.79636952743996,1992-12-07,Branco,Superior Completo,2025-04-22,,Ativo,2,6901.09,joão lucas.azevedo@empresa.com,+55 84 5868-5014
+42,Felipe Pacheco,Felipe,Pacheco,Masculino,32.399586534844026,1993-05-01,Pardo,Superior Completo,2025-09-19,,Ativo,23,5866.87,felipe.pacheco@empresa.com,+55 71 0196-5569
+43,Sophia Camargo,Sophia,Camargo,Feminino,45.86217891196121,1979-11-14,Pardo,Pós-graduação,2024-08-08,2025-02-02,Inativo,13,9264.12,sophia.camargo@empresa.com,51 9340 6088
+44,Fernanda Fonseca,Fernanda,Fonseca,Feminino,41.188400065761975,1984-07-17,Branco,Superior Completo,2025-07-02,,Ativo,21,10915.01,fernanda.fonseca@empresa.com,(021) 1595-1484
+45,Nicolas Duarte,Nicolas,Duarte,Masculino,34.22242044955258,1991-07-06,Pardo,Pós-graduação,2024-08-03,,Ativo,13,8426.25,nicolas.duarte@empresa.com,71 4823 6629
+46,Liz Guerra,Liz,Guerra,Feminino,29.71033186611656,1996-01-09,Pardo,Superior Incompleto,2025-09-10,,Ativo,10,2901.54,liz.guerra@empresa.com,81 0443-6995
+47,Nina Macedo,Nina,Macedo,Feminino,31.92377392115255,1993-10-22,Pardo,Superior Completo,2025-06-11,,Ativo,12,6709.41,nina.macedo@empresa.com,(031) 3872-1489
+48,Lívia Borges,Lívia,Borges,Feminino,31.531197868603144,1994-03-14,Pardo,Superior Incompleto,2025-06-17,,Ativo,16,5706.55,lívia.borges@empresa.com,+55 41 4332-0037
+49,Brayan Marques,Brayan,Marques,Masculino,28.354837637360742,1997-05-18,Pardo,Ensino Médio,2022-08-04,,Ativo,7,5888.89,brayan.marques@empresa.com,84 9367 6320
+50,Bianca Vasconcelos,Bianca,Vasconcelos,Feminino,33.93609417825236,1991-10-18,Pardo,Ensino Médio,2024-12-04,,Ativo,2,6195.64,bianca.vasconcelos@empresa.com,(011) 3287-0831
+51,Mirella Carvalho,Mirella,Carvalho,Feminino,31.29807326549822,1994-06-08,Pardo,Superior Completo,2024-07-05,,Ativo,23,5937.3,mirella.carvalho@empresa.com,(061) 8895-7986
+52,Yan Machado,Yan,Machado,Masculino,48.05175949800932,1977-09-05,Branco,Pós-graduação,2025-06-24,,Ativo,21,11503.93,yan.machado@empresa.com,+55 (031) 7743-4873
+53,Kamilly Macedo,Kamilly,Macedo,Feminino,46.739296869222756,1978-12-29,Pardo,Pós-graduação,2024-11-01,,Ativo,5,16921.57,kamilly.macedo@empresa.com,+55 11 4345 5812
+54,Dom da Conceição,Dom,da Conceição,Masculino,29.251100174604744,1996-06-24,Branco,Superior Completo,2025-05-01,,Ativo,16,5842.68,dom.da conceição@empresa.com,51 2316 6587
+55,Maria Vitória Araújo,Maria Vitória,Araújo,Feminino,48.328156765341774,1977-05-27,Pardo,Superior Completo,2024-08-03,,Ativo,18,11635.03,maria vitória.araújo@empresa.com,+55 (084) 6690-9670
+56,Luiz Gustavo da Rosa,Luiz Gustavo,da Rosa,Masculino,32.93269345897741,1992-10-19,Branco,Ensino Médio,2024-02-11,,Ativo,11,5360.22,luiz gustavo.da rosa@empresa.com,51 6889 3734
+57,Maya Mendonça,Maya,Mendonça,Feminino,33.37429609112138,1992-05-10,Branco,Superior Completo,2025-08-27,,Ativo,23,4332.43,maya.mendonça@empresa.com,+55 (041) 6562 7298
+58,Apollo Gonçalves,Apollo,Gonçalves,Masculino,25.734714087040125,1999-12-31,Branco,Superior Incompleto,2024-05-25,,Ativo,16,6996.61,apollo.gonçalves@empresa.com,0900 901 6272
+59,Benicio da Luz,Benicio,da Luz,Masculino,31.850897254564476,1993-11-18,Branco,Superior Incompleto,2025-03-29,,Ativo,2,6242.31,benicio.da luz@empresa.com,41 5375 5646
+60,José Barros,José,Barros,Masculino,25.836599386880415,1999-11-23,Branco,Ensino Médio,2025-05-27,,Ativo,11,4340.17,josé.barros@empresa.com,(071) 0805-3100
+61,Isadora Costa,Isadora,Costa,Feminino,30.054054893816865,1995-09-05,Pardo,Ensino Médio,2023-03-21,,Ativo,1,3748.95,isadora.costa@empresa.com,+55 (031) 9232 7193
+62,Nina Sampaio,Nina,Sampaio,Feminino,19.809054068727466,2005-12-03,Pardo,Superior Incompleto,2025-01-28,,Ativo,10,3582.34,nina.sampaio@empresa.com,+55 61 5299-1241
+63,Amanda das Neves,Amanda,das Neves,Feminino,39.312098553656845,1986-06-03,Pardo,Pós-graduação,2024-12-19,,Ativo,21,13199.57,amanda.das neves@empresa.com,0500 663 1931
+64,Kevin Rodrigues,Kevin,Rodrigues,Masculino,23.54687292409209,2002-03-09,Branco,Superior Incompleto,2025-06-16,,Ativo,19,3528.07,kevin.rodrigues@empresa.com,0300-190-5865
+65,Ana Lívia Montenegro,Ana Lívia,Montenegro,Feminino,29.99345613342361,1995-09-27,Pardo,Superior Completo,2025-01-31,,Ativo,23,5662.74,ana lívia.montenegro@empresa.com,(081) 0671 6572
+66,Maya Cavalcanti,Maya,Cavalcanti,Feminino,28.295870645742323,1997-06-08,Pardo,Superior Completo,2024-11-03,,Ativo,2,6944.13,maya.cavalcanti@empresa.com,41 4987-7694
+67,Luna da Cruz,Luna,da Cruz,Feminino,30.812454191786024,1994-12-02,Branco,Superior Completo,2024-10-17,,Ativo,20,6855.28,luna.da cruz@empresa.com,+55 31 4737 9965
+68,Arthur Monteiro,Arthur,Monteiro,Masculino,30.198290917197617,1995-07-14,Pardo,Superior Completo,2023-04-27,,Ativo,11,4136.33,arthur.monteiro@empresa.com,(061) 2735 4549
+69,Kamilly Novais,Kamilly,Novais,Feminino,30.512164274233843,1995-03-22,Branco,Superior Completo,2025-04-21,,Ativo,11,3976.44,kamilly.novais@empresa.com,+55 (021) 8313 6783
+70,Olívia Ramos,Olívia,Ramos,Feminino,28.0746466028811,1997-08-28,Pardo,Superior Incompleto,2025-03-22,,Ativo,11,4855.8,olívia.ramos@empresa.com,(084) 7014-3634
+71,Léo Melo,Léo,Melo,Masculino,30.30419215958554,1995-06-06,Branco,Ensino Médio,2025-06-24,,Ativo,23,5643.58,léo.melo@empresa.com,81 8568-5574
+72,Leandro da Cunha,Leandro,da Cunha,Masculino,31.411839902155606,1994-04-27,Branco,Ensino Médio,2025-04-17,2025-05-31,Inativo,11,5209.59,leandro.da cunha@empresa.com,+55 31 1351-8233
+73,Rafaela da Mota,Rafaela,da Mota,Feminino,25.09578798320759,2000-08-20,Branco,Superior Completo,2025-04-04,,Ativo,11,3604.67,rafaela.da mota@empresa.com,0900 894 1343
+74,Luiz Miguel Cavalcanti,Luiz Miguel,Cavalcanti,Masculino,38.249991602752296,1987-06-25,Pardo,Pós-graduação,2023-02-26,,Ativo,24,8944.47,luiz miguel.cavalcanti@empresa.com,(031) 0824 0084
+75,Davi Lucas Porto,Davi Lucas,Porto,Masculino,26.200656911221113,1999-07-13,Pardo,Superior Completo,2023-11-15,2024-08-14,Inativo,1,4949.31,davi lucas.porto@empresa.com,(084) 1094-7775
+76,Francisco Aragão,Francisco,Aragão,Masculino,40.292928637120184,1985-06-09,Branco,Pós-graduação,2025-04-04,,Ativo,5,14544.51,francisco.aragão@empresa.com,+55 61 7116-7190
+77,Clarice Cassiano,Clarice,Cassiano,Feminino,36.748566540290255,1988-12-25,Pardo,Superior Completo,2024-03-05,2024-06-23,Inativo,2,6995.64,clarice.cassiano@empresa.com,0300 413 1869
+78,Heloisa Vasconcelos,Heloisa,Vasconcelos,Feminino,39.408198784747256,1986-04-28,Pardo,Superior Completo,2025-04-03,,Ativo,12,6077.36,heloisa.vasconcelos@empresa.com,41 6774-9649
+79,Bento Pimenta,Bento,Pimenta,Masculino,27.531638366852498,1998-03-14,Branco,Superior Completo,2025-01-23,2025-04-26,Inativo,11,5131.47,bento.pimenta@empresa.com,+55 41 3341 2328
+80,Breno Castro,Breno,Castro,Masculino,24.96463183379122,2000-10-07,Pardo,Superior Completo,2025-03-15,2025-05-19,Inativo,2,8350.66,breno.castro@empresa.com,+55 (011) 6797 4034
+81,Larissa Sampaio,Larissa,Sampaio,Feminino,30.38549366991689,1995-05-07,Pardo,Superior Completo,2024-01-06,,Ativo,1,4893.22,larissa.sampaio@empresa.com,(051) 1349-3618
+82,Heloisa Ramos,Heloisa,Ramos,Feminino,37.55295412081296,1988-03-06,Pardo,Pós-graduação,2024-06-28,,Ativo,4,13197.04,heloisa.ramos@empresa.com,+55 (021) 4210-2499
+83,João Pedro Macedo,João Pedro,Macedo,Masculino,27.29275659582707,1998-06-10,Pardo,Superior Completo,2025-05-06,,Ativo,19,4150.21,joão pedro.macedo@empresa.com,+55 71 7464 8877
+84,Bruno Peixoto,Bruno,Peixoto,Masculino,30.043192659238798,1995-09-09,Pardo,Superior Completo,2024-07-30,2025-06-23,Inativo,11,3758.16,bruno.peixoto@empresa.com,+55 (061) 6594 0139
+85,Antônio Teixeira,Antônio,Teixeira,Masculino,32.30828850872216,1993-06-04,Indígena,Superior Incompleto,2023-12-16,2024-12-25,Inativo,11,5337.05,antônio.teixeira@empresa.com,+55 81 9027-8742
+86,Maya Porto,Maya,Porto,Feminino,24.39086384187102,2001-05-04,Pardo,Superior Completo,2024-06-15,,Ativo,10,2457.71,maya.porto@empresa.com,(084) 1756-5512
+87,Luísa Jesus,Luísa,Jesus,Feminino,27.70498479876734,1998-01-10,Pardo,Superior Completo,2024-09-23,,Ativo,20,7560.45,luísa.jesus@empresa.com,11 4680-7154
+88,Luna Camargo,Luna,Camargo,Feminino,27.277022901717785,1998-06-15,Pardo,Superior Completo,2023-06-08,,Ativo,11,4723.38,luna.camargo@empresa.com,71 8087 6038
+89,Luiz Miguel Pinto,Luiz Miguel,Pinto,Masculino,22.75867633317921,2002-12-22,Branco,Superior Completo,2025-06-21,,Ativo,10,3051.42,luiz miguel.pinto@empresa.com,11 7034-8247
+90,Ryan Campos,Ryan,Campos,Masculino,30.219677194609027,1995-07-07,Pardo,Superior Completo,2023-08-16,,Ativo,16,5989.02,ryan.campos@empresa.com,+55 (041) 9324 8086
+91,Ayla Câmara,Ayla,Câmara,Feminino,23.509422901982134,2002-03-22,Pardo,Ensino Médio,2025-07-03,,Ativo,19,4342.5,ayla.câmara@empresa.com,+55 61 7127 4846
+92,Rodrigo Melo,Rodrigo,Melo,Masculino,31.551379526121863,1994-03-07,Pardo,Superior Incompleto,2025-02-13,,Ativo,11,4687.12,rodrigo.melo@empresa.com,+55 51 7826 3982
+93,Ana Lívia da Mota,Ana Lívia,da Mota,Feminino,25.081794114456635,2000-08-25,Pardo,Superior Completo,2024-11-24,,Ativo,10,3259.41,ana lívia.da mota@empresa.com,84 5840 4499
+94,Samuel Cassiano,Samuel,Cassiano,Masculino,24.59469907625519,2001-02-19,Negro,Ensino Médio,2025-03-07,,Ativo,10,2745.52,samuel.cassiano@empresa.com,(041) 8755-8867
+95,Lorenzo Correia,Lorenzo,Correia,Masculino,32.57341572421628,1993-02-27,Branco,Superior Completo,2025-08-16,,Ativo,2,8172.5,lorenzo.correia@empresa.com,+55 41 9636-0576
+96,Matheus Ribeiro,Matheus,Ribeiro,Masculino,29.694113754800586,1996-01-14,Negro,Superior Incompleto,2025-08-29,2025-09-06,Inativo,19,3323.71,matheus.ribeiro@empresa.com,+55 (021) 7028-9517
+97,Beatriz Moura,Beatriz,Moura,Feminino,40.154764406949944,1985-07-30,Pardo,Ensino Médio,2025-03-22,,Ativo,2,5753.33,beatriz.moura@empresa.com,(051) 0262-1745
+98,Miguel Rezende,Miguel,Rezende,Masculino,26.57185800132338,1999-02-28,Branco,Superior Completo,2024-12-17,,Ativo,10,3503.83,miguel.rezende@empresa.com,+55 21 5865 7809
+99,Bernardo da Costa,Bernardo,da Costa,Masculino,25.498323969012446,2000-03-26,Negro,Superior Incompleto,2025-07-15,,Ativo,11,4497.06,bernardo.da costa@empresa.com,(011) 3161 1724
+100,Ana Aparecida,Ana,Aparecida,Feminino,34.25481666635235,1991-06-24,Negro,Superior Completo,2025-09-19,,Ativo,12,6925.2,ana.aparecida@empresa.com,(061) 0455 6238
+101,Noah Nunes,Noah,Nunes,Masculino,25.002097352671523,2000-09-23,Branco,Superior Completo,2024-10-29,,Ativo,10,2480.49,noah.nunes@empresa.com,+55 (061) 2219-6937
+102,Diego da Conceição,Diego,da Conceição,Masculino,38.9495358857202,1986-10-13,Branco,Pós-graduação,2025-09-11,,Ativo,4,14832.4,diego.da conceição@empresa.com,(061) 4740-7482
+103,Brayan Macedo,Brayan,Macedo,Masculino,21.68649338032423,2004-01-17,Pardo,Superior Completo,2024-11-29,,Ativo,11,3879.43,brayan.macedo@empresa.com,(084) 9464 7436
+104,Rodrigo Caldeira,Rodrigo,Caldeira,Masculino,21.27807976693729,2004-06-14,Pardo,Superior Completo,2024-09-12,2025-06-26,Inativo,10,2890.48,rodrigo.caldeira@empresa.com,+55 41 6959-4406
+105,João Guilherme Albuquerque,João Guilherme,Albuquerque,Masculino,27.165016192129706,1998-07-26,Branco,Superior Completo,2025-09-17,,Ativo,1,3787.4,joão guilherme.albuquerque@empresa.com,0300 097 4395
+106,Henry Porto,Henry,Porto,Masculino,38.22568937269662,1987-07-04,Pardo,Pós-graduação,2025-06-15,,Ativo,5,19600.32,henry.porto@empresa.com,+55 (071) 9421-0470
+107,Luiz Otávio Siqueira,Luiz Otávio,Siqueira,Masculino,26.779303773905152,1998-12-14,Branco,Ensino Médio,2025-09-19,,Ativo,15,3169.97,luiz otávio.siqueira@empresa.com,+55 81 1456 2328
+108,Luiz Otávio Moura,Luiz Otávio,Moura,Masculino,33.45226780343005,1992-04-12,Branco,Pós-graduação,2023-07-03,,Ativo,12,7325.35,luiz otávio.moura@empresa.com,21 4247-4517
+109,Breno Casa Grande,Breno,Casa Grande,Masculino,28.597853237518585,1997-02-18,Negro,Pós-graduação,2024-12-05,,Ativo,12,6333.93,breno.casa grande@empresa.com,+55 21 6851-6048
+110,Camila Marques,Camila,Marques,Feminino,37.019176727937456,1988-09-17,Branco,Ensino Médio,2025-01-23,,Ativo,2,8104.75,camila.marques@empresa.com,31 4965 1370
+111,Luan Pimenta,Luan,Pimenta,Masculino,20.955443733682863,2004-10-10,Pardo,Ensino Médio,2025-07-31,,Ativo,6,3968.9,luan.pimenta@empresa.com,+55 21 1746-1200
+112,Kevin Monteiro,Kevin,Monteiro,Masculino,27.229792282068146,1998-07-03,Branco,Superior Completo,2023-04-11,,Ativo,6,2964.85,kevin.monteiro@empresa.com,+55 61 1382 6758
+113,Mariah Pastor,Mariah,Pastor,Feminino,25.768089202941628,1999-12-18,Negro,Superior Incompleto,2024-10-24,,Ativo,15,4050.86,mariah.pastor@empresa.com,+55 (021) 6179-6405
+114,Henrique Macedo,Henrique,Macedo,Masculino,27.948072951836544,1997-10-13,Branco,Superior Completo,2025-09-07,,Ativo,10,2599.54,henrique.macedo@empresa.com,(031) 3515-8506
+115,João Guilherme Correia,João Guilherme,Correia,Masculino,39.46060052333458,1986-04-09,Pardo,Pós-graduação,2024-06-18,,Ativo,5,16539.28,joão guilherme.correia@empresa.com,+55 71 7139 0053
+116,Carolina Viana,Carolina,Viana,Feminino,24.593261577534665,2001-02-20,Pardo,Ensino Médio,2025-06-28,,Ativo,23,4062.37,carolina.viana@empresa.com,0300 318 3933
+117,Luísa Vasconcelos,Luísa,Vasconcelos,Feminino,34.59709330514271,1991-02-19,Pardo,Superior Completo,2025-08-14,,Ativo,11,3735.25,luísa.vasconcelos@empresa.com,+55 (011) 9042-2842
+118,Daniel Ribeiro,Daniel,Ribeiro,Masculino,22.89047072462234,2002-11-04,Branco,Superior Completo,2024-01-09,,Ativo,10,3359.3,daniel.ribeiro@empresa.com,+55 (041) 2053 9502
+119,João Aragão,João,Aragão,Masculino,24.776699712699862,2000-12-15,Pardo,Superior Completo,2025-07-12,,Ativo,10,3050.28,joão.aragão@empresa.com,+55 81 6811 7758
+120,Bianca Machado,Bianca,Machado,Feminino,26.862016292652033,1998-11-14,Branco,Superior Completo,2023-11-04,,Ativo,15,3419.5,bianca.machado@empresa.com,21 3908-4700
+121,Rhavi Guerra,Rhavi,Guerra,Masculino,31.718472876530342,1994-01-05,Branco,Superior Completo,2025-07-14,,Ativo,23,5135.89,rhavi.guerra@empresa.com,(011) 1771-1592
+122,Ana Luiza Cardoso,Ana Luiza,Cardoso,Feminino,30.830750748652445,1994-11-25,Pardo,Superior Completo,2022-03-11,,Ativo,7,6477.39,ana luiza.cardoso@empresa.com,+55 84 9985-6984
+123,Mirella Montenegro,Mirella,Montenegro,Feminino,40.48060388470492,1985-04-02,Pardo,Pós-graduação,2025-06-21,2025-07-27,Inativo,8,6785.81,mirella.montenegro@empresa.com,0500-611-8367
+124,Heloísa Jesus,Heloísa,Jesus,Feminino,23.613174133884872,2002-02-13,Pardo,Superior Completo,2024-02-07,,Ativo,10,3046.08,heloísa.jesus@empresa.com,(081) 7661 5654
+125,Maria Fernanda Cassiano,Maria Fernanda,Cassiano,Feminino,21.71768769850466,2004-01-06,Branco,Superior Completo,2021-02-04,,Ativo,10,2400.29,maria fernanda.cassiano@empresa.com,(071) 1111-6152
+126,Bento Pastor,Bento,Pastor,Masculino,17.88515300570352,2007-11-06,Pardo,Superior Completo,2025-09-04,2025-09-15,Inativo,1,3759.38,bento.pastor@empresa.com,84 8516-5604
+127,Luana Fogaça,Luana,Fogaça,Feminino,27.909078049200623,1997-10-27,Branco,Pós-graduação,2024-05-24,2024-10-12,Inativo,24,8955.11,luana.fogaça@empresa.com,+55 51 9832 7315
+128,Maria Eduarda Camargo,Maria Eduarda,Camargo,Feminino,27.448406000035114,1998-04-14,Branco,Pós-graduação,2025-05-29,2025-06-12,Inativo,17,10477.22,maria eduarda.camargo@empresa.com,+55 84 9368-9980
+129,Juliana Alves,Juliana,Alves,Feminino,43.9059343908595,1981-10-29,Branco,Pós-graduação,2022-11-02,,Ativo,4,14804.41,juliana.alves@empresa.com,+55 (061) 4455-0229
+130,Maria Liz Azevedo,Maria Liz,Azevedo,Feminino,43.716066934646946,1982-01-06,Branco,Superior Completo,2024-09-06,,Ativo,5,18775.7,maria liz.azevedo@empresa.com,+55 (011) 0183-6675
+131,Emanuel Freitas,Emanuel,Freitas,Masculino,34.175677236160894,1991-07-23,Negro,Pós-graduação,2025-09-02,,Ativo,4,17814.62,emanuel.freitas@empresa.com,(041) 5991 0229
+132,Benicio Rocha,Benicio,Rocha,Masculino,40.94508265553776,1984-10-14,Pardo,Superior Completo,2024-04-24,,Ativo,3,12940.9,benicio.rocha@empresa.com,+55 21 4767 9764
+133,Henrique Sá,Henrique,Sá,Masculino,47.28503120798037,1978-06-12,Branco,Pós-graduação,2025-08-20,,Ativo,4,17264.77,henrique.sá@empresa.com,31 1561-4978
+134,Lorena Aparecida,Lorena,Aparecida,Feminino,37.183510692382086,1988-07-19,Branco,Superior Incompleto,2024-01-28,,Ativo,23,5310.48,lorena.aparecida@empresa.com,+55 21 6900-3432
+135,José Miguel da Rocha,José Miguel,da Rocha,Masculino,24.900619081378608,2000-10-30,Branco,Superior Completo,2025-08-24,,Ativo,10,2664.22,josé miguel.da rocha@empresa.com,(061) 1076 2268
+136,Ian Montenegro,Ian,Montenegro,Masculino,37.17823145407115,1988-07-21,Pardo,Superior Completo,2024-11-01,,Ativo,11,5084.43,ian.montenegro@empresa.com,84 5160-6071
+137,Luara Oliveira,Luara,Oliveira,Feminino,26.77196449207693,1998-12-17,Pardo,Superior Completo,2023-10-31,,Ativo,6,4014.21,luara.oliveira@empresa.com,(011) 9664-1605
+138,Eloá Pinto,Eloá,Pinto,Feminino,34.43481432233163,1991-04-19,Pardo,Ensino Médio,2024-05-02,,Ativo,16,5180.65,eloá.pinto@empresa.com,(051) 5161-3696
+139,Vinicius Barros,Vinicius,Barros,Masculino,45.23905379905014,1980-06-29,Pardo,Superior Completo,2025-07-22,,Ativo,21,13526.24,vinicius.barros@empresa.com,61 4535 2181
+140,Vitória Moraes,Vitória,Moraes,Feminino,26.732257316051054,1998-12-31,Pardo,Superior Completo,2021-10-05,,Ativo,7,5789.99,vitória.moraes@empresa.com,+55 (071) 5523-1243
+141,Erick Pereira,Erick,Pereira,Masculino,25.748151051132265,1999-12-26,Negro,Ensino Médio,2022-06-09,,Ativo,19,3747.0,erick.pereira@empresa.com,+55 (021) 1277-9979
+142,Luna Pires,Luna,Pires,Feminino,36.3098131190539,1989-06-03,Branco,Superior Completo,2025-08-30,,Ativo,23,4601.93,luna.pires@empresa.com,(051) 2717 7449
+143,Ana Laura Fogaça,Ana Laura,Fogaça,Feminino,23.323234458185233,2002-05-29,Pardo,Superior Incompleto,2024-04-24,2024-07-11,Inativo,10,2429.5,ana laura.fogaça@empresa.com,21 1477-0054
+144,Breno Ramos,Breno,Ramos,Masculino,26.131635625193564,1999-08-08,Pardo,Superior Completo,2025-02-06,2025-03-16,Inativo,1,5299.75,breno.ramos@empresa.com,+55 31 9986 7980
+145,Milena Oliveira,Milena,Oliveira,Feminino,27.1062527435727,1998-08-17,Branco,Superior Completo,2025-08-04,,Ativo,7,6309.72,milena.oliveira@empresa.com,+55 (071) 5978-2071
+146,Manuela Silva,Manuela,Silva,Feminino,32.92458211703043,1992-10-22,Branco,Superior Incompleto,2022-05-25,,Ativo,23,5520.19,manuela.silva@empresa.com,+55 21 8203 7788
+147,Eduarda Fonseca,Eduarda,Fonseca,Feminino,40.12257667395121,1985-08-10,Pardo,Superior Completo,2024-06-23,,Ativo,17,9225.9,eduarda.fonseca@empresa.com,31 4665 9051
+148,Lucas Brito,Lucas,Brito,Masculino,36.27228666858316,1989-06-17,Branco,Pós-graduação,2025-07-25,,Ativo,4,14722.16,lucas.brito@empresa.com,84 6449-2519
+149,Cecília Ferreira,Cecília,Ferreira,Feminino,36.552450998190565,1989-03-06,Branco,Superior Completo,2025-06-12,,Ativo,7,5628.51,cecília.ferreira@empresa.com,(041) 6291 4865
+150,Carolina Rios,Carolina,Rios,Feminino,54.006233040026764,1971-09-22,Branco,Pós-graduação,2025-03-01,2025-03-21,Inativo,9,14324.89,carolina.rios@empresa.com,51 1685 0542
+151,Hadassa Fernandes,Hadassa,Fernandes,Feminino,34.09408608986264,1991-08-21,Pardo,Ensino Médio,2023-10-07,2024-05-07,Inativo,11,5003.73,hadassa.fernandes@empresa.com,(084) 3322-1418
+152,Ágatha Sousa,Ágatha,Sousa,Feminino,25.625484215746418,2000-02-09,Branco,Superior Completo,2025-09-17,,Ativo,2,6950.6,ágatha.sousa@empresa.com,51 0592 9622
+153,Fernando Sales,Fernando,Sales,Masculino,34.092564818748905,1991-08-22,Branco,Superior Completo,2025-08-24,,Ativo,23,5649.03,fernando.sales@empresa.com,0900-270-6537
+154,Larissa Sá,Larissa,Sá,Feminino,38.54951443216258,1987-03-08,Negro,Superior Completo,2024-01-04,,Ativo,4,12247.1,larissa.sá@empresa.com,(041) 3834-7359
+155,Maysa Martins,Maysa,Martins,Feminino,35.90341312194914,1989-10-30,Pardo,Superior Completo,2025-05-18,,Ativo,23,5870.4,maysa.martins@empresa.com,(011) 6886 2392
+156,José Aragão,José,Aragão,Masculino,47.618420997203025,1978-02-11,Pardo,Pós-graduação,2024-08-26,,Ativo,13,9190.81,josé.aragão@empresa.com,(081) 5818-1412
+157,João Gabriel Machado,João Gabriel,Machado,Masculino,30.056944904257495,1995-09-04,Pardo,Superior Incompleto,2024-10-31,,Ativo,1,4770.53,joão gabriel.machado@empresa.com,31 2613-7506
+158,Ana Júlia Gonçalves,Ana Júlia,Gonçalves,Feminino,28.158818223224614,1997-07-28,Branco,Superior Completo,2023-09-05,2025-04-20,Inativo,11,4380.58,ana júlia.gonçalves@empresa.com,21 5361-5305
+159,Carlos Eduardo Silva,Carlos Eduardo,Silva,Masculino,22.469880536381858,2003-04-06,Branco,Superior Completo,2025-03-20,,Ativo,10,2664.67,carlos eduardo.silva@empresa.com,(071) 2204 7277
+160,Alana Barros,Alana,Barros,Feminino,34.9322522597627,1990-10-19,Pardo,Pós-graduação,2025-03-12,,Ativo,3,13661.98,alana.barros@empresa.com,+55 (031) 4328 9861
+161,João Pedro da Costa,João Pedro,da Costa,Masculino,40.374286015435445,1985-05-11,Pardo,Superior Completo,2025-09-13,,Ativo,11,4311.93,joão pedro.da costa@empresa.com,(031) 1036 9711
+162,Sara Peixoto,Sara,Peixoto,Feminino,26.2366552067318,1999-06-30,Pardo,Superior Completo,2025-05-25,,Ativo,15,3585.91,sara.peixoto@empresa.com,61 0893-2460
+163,Maria da Costa,Maria,da Costa,Feminino,54.941930818228656,1970-10-16,Branco,Superior Completo,2024-09-24,,Ativo,5,17084.51,maria.da costa@empresa.com,0500 621 8518
+164,Yago Montenegro,Yago,Montenegro,Masculino,20.378743984332893,2005-05-09,Pardo,Ensino Médio,2025-03-19,,Ativo,10,3111.5,yago.montenegro@empresa.com,21 8067-0654
+165,Antony Fogaça,Antony,Fogaça,Masculino,28.141027523929942,1997-08-04,Branco,Superior Incompleto,2025-09-21,,Ativo,15,3934.39,antony.fogaça@empresa.com,+55 (084) 5319 5205
+166,Ísis Fernandes,Ísis,Fernandes,Feminino,43.22842660375386,1982-07-03,Pardo,Superior Completo,2025-02-23,,Ativo,5,16782.4,ísis.fernandes@empresa.com,+55 (051) 7722-1704
+167,Gabriela Aparecida,Gabriela,Aparecida,Feminino,21.110494697557513,2004-08-15,Pardo,Superior Completo,2024-10-20,,Ativo,10,2828.08,gabriela.aparecida@empresa.com,+55 (081) 0548-6874
+168,Ana Carolina Sá,Ana Carolina,Sá,Feminino,20.462213497483553,2005-04-08,Branco,Superior Incompleto,2024-11-30,2025-04-08,Inativo,10,3047.89,ana carolina.sá@empresa.com,+55 (071) 4505-4156
+169,Maria Liz Souza,Maria Liz,Souza,Feminino,23.12838941196964,2002-08-09,Pardo,Superior Incompleto,2025-08-21,,Ativo,1,3785.96,maria liz.souza@empresa.com,(031) 6527-7584
+170,Antonella Siqueira,Antonella,Siqueira,Feminino,27.85304583903396,1997-11-17,Pardo,Superior Incompleto,2025-09-18,,Ativo,11,4181.64,antonella.siqueira@empresa.com,(011) 1692-8451
+171,Bruno Duarte,Bruno,Duarte,Masculino,25.737745100539897,1999-12-30,Pardo,Ensino Médio,2025-08-03,,Ativo,11,3858.38,bruno.duarte@empresa.com,(021) 4796 2757
+172,Ana Cecília Siqueira,Ana Cecília,Siqueira,Feminino,35.45902887290337,1990-04-10,Branco,Pós-graduação,2025-07-24,,Ativo,3,10725.89,ana cecília.siqueira@empresa.com,11 9640 1658
+173,Emanuel Alves,Emanuel,Alves,Masculino,39.102626807738254,1986-08-18,Negro,Pós-graduação,2024-04-08,,Ativo,24,8452.44,emanuel.alves@empresa.com,+55 (011) 9702-1355
+174,Maria Isis Nunes,Maria Isis,Nunes,Feminino,30.66707847838607,1995-01-24,Branco,Superior Completo,2024-08-19,,Ativo,23,5154.37,maria isis.nunes@empresa.com,+55 (051) 9275 5719
+175,Cecilia Moura,Cecilia,Moura,Feminino,38.69016781840723,1987-01-16,Negro,Pós-graduação,2025-08-13,,Ativo,8,8481.64,cecilia.moura@empresa.com,21 6543 1027
+176,Stella Gomes,Stella,Gomes,Feminino,27.969280870137354,1997-10-05,Branco,Superior Completo,2025-05-08,,Ativo,23,5737.8,stella.gomes@empresa.com,84 1447-3947
+177,Gabriela Campos,Gabriela,Campos,Feminino,52.02948316129506,1973-09-13,Pardo,Pós-graduação,2025-04-03,,Ativo,9,12232.8,gabriela.campos@empresa.com,+55 84 1727 1551
+178,Ágatha da Rocha,Ágatha,da Rocha,Feminino,31.085071576690716,1994-08-24,Pardo,Superior Completo,2025-07-19,,Ativo,1,4756.64,ágatha.da rocha@empresa.com,(031) 2258 3132
+179,Isabela Vieira,Isabela,Vieira,Feminino,23.477306530338943,2002-04-03,Pardo,Superior Completo,2025-01-31,,Ativo,23,4788.73,isabela.vieira@empresa.com,11 0589-5782
+180,Aurora Azevedo,Aurora,Azevedo,Feminino,30.683883886272877,1995-01-18,Branco,Superior Completo,2025-03-03,2025-07-23,Inativo,11,5214.09,aurora.azevedo@empresa.com,(041) 6786 6912
+181,Luiza Ramos,Luiza,Ramos,Feminino,22.73810623339997,2002-12-29,Branco,Superior Completo,2025-01-24,,Ativo,1,4062.2,luiza.ramos@empresa.com,+55 11 7785 2892
+182,Davi Lucca Lopes,Davi Lucca,Lopes,Masculino,28.877299692532905,1996-11-08,Branco,Ensino Médio,2024-10-15,,Ativo,11,4889.07,davi lucca.lopes@empresa.com,21 0182-4225
+183,Heloisa Ferreira,Heloisa,Ferreira,Feminino,35.5268775307298,1990-03-16,Branco,Pós-graduação,2024-07-01,,Ativo,3,10113.01,heloisa.ferreira@empresa.com,41 4143-8424
+184,Yasmin Borges,Yasmin,Borges,Feminino,24.66389802032718,2001-01-25,Negro,Superior Completo,2024-12-07,,Ativo,11,3678.14,yasmin.borges@empresa.com,21 2992-2995
+185,Ana Cecília Alves,Ana Cecília,Alves,Feminino,27.19203324877298,1998-07-16,Negro,Superior Incompleto,2024-10-15,,Ativo,20,6268.67,ana cecília.alves@empresa.com,+55 21 0943 9690
+186,Sara Pires,Sara,Pires,Feminino,41.02259449469431,1984-09-16,Pardo,Superior Completo,2025-05-30,,Ativo,5,20322.82,sara.pires@empresa.com,71 4473-6471
+187,Bento Castro,Bento,Castro,Masculino,37.87440948582292,1987-11-10,Branco,Superior Completo,2024-05-25,,Ativo,14,17176.78,bento.castro@empresa.com,(031) 6773-5925
+188,Luiza Siqueira,Luiza,Siqueira,Feminino,25.92946213068108,1999-10-21,Pardo,Superior Incompleto,2024-12-09,,Ativo,15,3392.56,luiza.siqueira@empresa.com,(084) 6258 8153
+189,Ravi Lucca Campos,Ravi Lucca,Campos,Masculino,33.17795259218161,1992-07-21,Indígena,Superior Completo,2025-03-04,,Ativo,24,10870.39,ravi lucca.campos@empresa.com,+55 81 7321-0469
+190,Mariah da Cruz,Mariah,da Cruz,Feminino,36.55646722177627,1989-03-05,Pardo,Superior Completo,2024-11-13,2025-07-02,Inativo,2,6367.65,mariah.da cruz@empresa.com,+55 (031) 5953-2787
+191,Theo das Neves,Theo,das Neves,Masculino,28.48577080644124,1997-03-31,Branco,Superior Completo,2025-02-23,,Ativo,10,3398.24,theo.das neves@empresa.com,11 0168-7339
+192,Maria Aragão,Maria,Aragão,Feminino,20.34540835974947,2005-05-21,Branco,Ensino Médio,2024-08-04,,Ativo,6,3123.16,maria.aragão@empresa.com,+55 (071) 4797 4801
+193,Pedro Carvalho,Pedro,Carvalho,Masculino,24.963165168663046,2000-10-07,Pardo,Superior Completo,2025-04-29,2025-07-14,Inativo,10,3096.57,pedro.carvalho@empresa.com,+55 71 5650-6098
+194,Gael Fonseca,Gael,Fonseca,Masculino,35.56700031636302,1990-03-01,Pardo,Pós-graduação,2025-03-08,2025-07-29,Inativo,3,13544.67,gael.fonseca@empresa.com,81 4168-7849
+195,Dante Cardoso,Dante,Cardoso,Masculino,25.630748941309683,2000-02-07,Pardo,Superior Completo,2020-11-04,,Ativo,23,5854.0,dante.cardoso@empresa.com,+55 41 6558 5239
+196,Thomas Guerra,Thomas,Guerra,Masculino,43.10154930183119,1982-08-18,Pardo,Mestrado,2024-04-28,,Ativo,14,12766.28,thomas.guerra@empresa.com,21 0002-5787
+197,Dom Pereira,Dom,Pereira,Masculino,22.642031618476153,2003-02-02,Branco,Superior Incompleto,2025-08-22,,Ativo,1,5286.52,dom.pereira@empresa.com,31 2595-2694
+198,Maitê Montenegro,Maitê,Montenegro,Feminino,21.006301139326666,2004-09-22,Indígena,Superior Completo,2025-01-03,,Ativo,10,3503.27,maitê.montenegro@empresa.com,31 8794-7055
+199,Brenda Leão,Brenda,Leão,Feminino,38.49097615128539,1987-03-29,Pardo,Pós-graduação,2025-04-02,,Ativo,4,17267.85,brenda.leão@empresa.com,0800 409 7499
+200,Ian Silveira,Ian,Silveira,Masculino,39.50555173404429,1986-03-24,Branco,Doutorado,2025-03-20,,Ativo,8,6955.28,ian.silveira@empresa.com,+55 (071) 9728 9623
+201,Ana Beatriz Oliveira,Ana Beatriz,Oliveira,Feminino,24.924919123764568,2000-10-21,Pardo,Superior Incompleto,2024-10-19,,Ativo,15,4202.51,ana beatriz.oliveira@empresa.com,+55 61 3075 6263
+202,Noah Montenegro,Noah,Montenegro,Masculino,33.271065196801146,1992-06-17,Branco,Superior Completo,2025-08-29,2025-09-01,Inativo,2,5672.27,noah.montenegro@empresa.com,0800-702-8385
+203,Pietra Moura,Pietra,Moura,Feminino,32.90306729265213,1992-10-29,Branco,Superior Incompleto,2025-09-24,,Ativo,2,5649.53,pietra.moura@empresa.com,41 5278 5854
+204,Rodrigo Correia,Rodrigo,Correia,Masculino,32.70521557087713,1993-01-10,Pardo,Superior Completo,2025-06-29,,Ativo,12,6459.96,rodrigo.correia@empresa.com,+55 51 4843 4437
+205,Liam Mendes,Liam,Mendes,Masculino,22.69069336635737,2003-01-15,Branco,Superior Incompleto,2024-07-22,,Ativo,10,3141.66,liam.mendes@empresa.com,(084) 8441 9866
+206,Luiz Felipe Vargas,Luiz Felipe,Vargas,Masculino,34.63726941032036,1991-02-04,Pardo,Pós-graduação,2024-08-31,,Ativo,4,17088.1,luiz felipe.vargas@empresa.com,+55 (011) 4041-5747
+207,Heitor Costa,Heitor,Costa,Masculino,19.1680377115446,2006-07-25,Branco,Ensino Médio,2025-07-15,,Ativo,15,3628.36,heitor.costa@empresa.com,61 4842-1993
+208,Isabelly Aragão,Isabelly,Aragão,Feminino,33.09914242125853,1992-08-19,Pardo,Superior Incompleto,2024-11-10,,Ativo,10,3217.17,isabelly.aragão@empresa.com,51 3301 6571
+209,Cecilia Abreu,Cecilia,Abreu,Feminino,37.26591858415337,1988-06-19,Branco,Superior Completo,2025-06-03,,Ativo,21,12701.23,cecilia.abreu@empresa.com,81 2677-3454
+210,Ana Liz Vargas,Ana Liz,Vargas,Feminino,28.259373608580994,1997-06-22,Pardo,Superior Completo,2025-06-14,,Ativo,2,7424.79,ana liz.vargas@empresa.com,+55 31 9380 2620
+211,Maria Laura Viana,Maria Laura,Viana,Feminino,26.395136383045546,1999-05-03,Negro,Superior Incompleto,2024-01-29,,Ativo,10,2491.7,maria laura.viana@empresa.com,11 2400-4991
+212,Lívia da Paz,Lívia,da Paz,Feminino,25.49995848569054,2000-03-25,Branco,Superior Completo,2025-01-18,,Ativo,19,3818.16,lívia.da paz@empresa.com,(051) 8872-8743
+213,Brenda Farias,Brenda,Farias,Feminino,27.58264371374675,1998-02-24,Pardo,Ensino Médio,2025-09-10,,Ativo,11,4943.17,brenda.farias@empresa.com,+55 (031) 7420-5493
+214,Erick Pimenta,Erick,Pimenta,Masculino,24.77254781254536,2000-12-16,Amarelo,Superior Completo,2025-03-29,,Ativo,1,4431.5,erick.pimenta@empresa.com,71 6851 6122
+215,Rhavi Duarte,Rhavi,Duarte,Masculino,28.732101844404585,1996-12-31,Branco,Superior Completo,2023-12-16,,Ativo,19,3309.94,rhavi.duarte@empresa.com,+55 51 0463 7454
+216,Alexia da Luz,Alexia,da Luz,Feminino,21.187358156696554,2004-07-18,Branco,Superior Incompleto,2025-06-22,,Ativo,23,5951.98,alexia.da luz@empresa.com,21 3017 4268
+217,Leonardo Sales,Leonardo,Sales,Masculino,24.91852469978777,2000-10-24,Branco,Superior Incompleto,2023-06-22,2024-10-21,Inativo,6,3251.1,leonardo.sales@empresa.com,+55 71 4593 3272
+218,Rafael Souza,Rafael,Souza,Masculino,32.29723376335394,1993-06-08,Negro,Superior Incompleto,2024-10-09,2025-07-08,Inativo,23,4313.28,rafael.souza@empresa.com,0500-568-7833
+219,Bruno Moura,Bruno,Moura,Masculino,31.168621389820967,1994-07-25,Branco,Superior Completo,2022-11-13,2024-09-28,Inativo,10,2688.83,bruno.moura@empresa.com,(041) 8519-1088
+220,Guilherme Oliveira,Guilherme,Oliveira,Masculino,25.58716653711327,2000-02-23,Pardo,Superior Incompleto,2023-08-15,,Ativo,16,5420.24,guilherme.oliveira@empresa.com,61 2258-7139
+221,Rebeca Borges,Rebeca,Borges,Feminino,30.23864816499621,1995-06-30,Branco,Pós-graduação,2025-09-04,,Ativo,24,9280.24,rebeca.borges@empresa.com,31 7072-8679
+222,Benjamin Novais,Benjamin,Novais,Masculino,39.404825282679774,1986-04-30,Pardo,Superior Completo,2024-07-29,,Ativo,17,7530.74,benjamin.novais@empresa.com,(061) 4064-0391
+223,Augusto Lima,Augusto,Lima,Masculino,27.410337437096747,1998-04-28,Branco,Superior Completo,2024-10-14,,Ativo,10,2527.12,augusto.lima@empresa.com,(084) 1801 7046
+224,Fernando Vargas,Fernando,Vargas,Masculino,33.40866715300733,1992-04-28,Pardo,Superior Completo,2025-07-22,,Ativo,23,5116.08,fernando.vargas@empresa.com,+55 84 6567 6618
+225,Davi Luiz Rezende,Davi Luiz,Rezende,Masculino,26.016595471155227,1999-09-19,Pardo,Superior Completo,2025-05-11,,Ativo,6,3839.29,davi luiz.rezende@empresa.com,(084) 1286 8230
+226,Antônio da Rosa,Antônio,da Rosa,Masculino,27.450615340061223,1998-04-13,Pardo,Ensino Médio,2024-12-27,,Ativo,10,3417.66,antônio.da rosa@empresa.com,(061) 8686-3375
+227,Daniela da Mota,Daniela,da Mota,Feminino,51.75820116597363,1973-12-22,Branco,Pós-graduação,2023-11-21,,Ativo,18,12845.66,daniela.da mota@empresa.com,+55 (071) 1069-0331
+228,Beatriz Peixoto,Beatriz,Peixoto,Feminino,27.35209954139531,1998-05-19,Branco,Ensino Médio,2025-06-27,,Ativo,15,3249.49,beatriz.peixoto@empresa.com,+55 (051) 7903 0673
+229,Vitor Hugo Cunha,Vitor Hugo,Cunha,Masculino,23.75141799180958,2001-12-24,Pardo,Ensino Médio,2025-03-20,,Ativo,1,5173.67,vitor hugo.cunha@empresa.com,+55 (081) 2843 9599
+230,Luna da Costa,Luna,da Costa,Feminino,30.915307624097963,1994-10-25,Pardo,Superior Completo,2025-09-04,,Ativo,4,14919.59,luna.da costa@empresa.com,(031) 2836 4408
+231,Emanuella Pires,Emanuella,Pires,Feminino,47.73055642145787,1978-01-01,Pardo,Pós-graduação,2024-05-12,,Ativo,9,14313.45,emanuella.pires@empresa.com,(011) 8705-6856
+232,Nicolas Cassiano,Nicolas,Cassiano,Masculino,22.547724471936515,2003-03-09,Branco,Superior Completo,2024-05-27,,Ativo,10,2683.03,nicolas.cassiano@empresa.com,(031) 6287 3342
+233,Nicole Araújo,Nicole,Araújo,Feminino,22.362847344472332,2003-05-15,Pardo,Superior Completo,2024-09-19,,Ativo,19,3993.87,nicole.araújo@empresa.com,84 6688-2634
+234,Gabrielly Farias,Gabrielly,Farias,Feminino,41.760393242766895,1983-12-21,Amarelo,Superior Completo,2022-09-25,,Ativo,18,11455.27,gabrielly.farias@empresa.com,+55 21 7518 3046
+235,Ana Cecília Barbosa,Ana Cecília,Barbosa,Feminino,36.71916674033583,1989-01-05,Branco,Superior Completo,2023-01-30,2024-07-29,Inativo,16,6678.2,ana cecília.barbosa@empresa.com,+55 (071) 9837-3540
+236,Heitor Correia,Heitor,Correia,Masculino,49.409361020846035,1976-04-27,Branco,Superior Completo,2024-02-10,,Ativo,22,15732.4,heitor.correia@empresa.com,+55 71 7393 6385
+237,João Miguel Garcia,João Miguel,Garcia,Masculino,47.96755528728722,1977-10-06,Branco,Pós-graduação,2024-04-13,,Ativo,17,7772.07,joão miguel.garcia@empresa.com,(061) 8544-5877
+238,Beatriz Silveira,Beatriz,Silveira,Feminino,23.628711230241183,2002-02-07,Branco,Superior Incompleto,2025-08-29,,Ativo,15,3126.72,beatriz.silveira@empresa.com,(071) 5355-6093
+239,Diogo Almeida,Diogo,Almeida,Masculino,33.654338504932994,1992-01-29,Pardo,Ensino Médio,2025-02-18,2025-04-03,Inativo,23,5553.42,diogo.almeida@empresa.com,+55 71 8996-4235
+240,Heloísa Garcia,Heloísa,Garcia,Feminino,35.984105246598276,1989-09-30,Branco,Pós-graduação,2025-04-22,,Ativo,13,8334.68,heloísa.garcia@empresa.com,0300 378 5477
+241,Raul Cavalcante,Raul,Cavalcante,Masculino,44.95874747173583,1980-10-09,Amarelo,Superior Completo,2024-03-08,,Ativo,17,9447.93,raul.cavalcante@empresa.com,11 2287 2808
+242,Arthur Gabriel Barbosa,Arthur Gabriel,Barbosa,Masculino,35.738514647516624,1989-12-29,Negro,Superior Completo,2025-04-27,,Ativo,17,8311.32,arthur gabriel.barbosa@empresa.com,+55 (071) 0623 1203
+243,Sofia Marques,Sofia,Marques,Feminino,22.53064581595576,2003-03-15,Branco,Superior Incompleto,2024-07-31,,Ativo,1,4581.19,sofia.marques@empresa.com,31 0997 7008
+244,Maria Sophia Albuquerque,Maria Sophia,Albuquerque,Feminino,29.34328235351798,1996-05-22,Pardo,Superior Incompleto,2024-12-08,,Ativo,11,4703.22,maria sophia.albuquerque@empresa.com,+55 (031) 8484 0862
+245,Bianca Brito,Bianca,Brito,Feminino,29.19659408683752,1996-07-14,Branco,Superior Completo,2023-10-02,,Ativo,2,6888.45,bianca.brito@empresa.com,51 2339 8454
+246,Miguel Barros,Miguel,Barros,Masculino,29.433217295809506,1996-04-19,Branco,Superior Completo,2021-11-30,,Ativo,2,7823.17,miguel.barros@empresa.com,31 6793 3410
+247,Ayla Guerra,Ayla,Guerra,Feminino,31.430497037295577,1994-04-20,Pardo,Superior Completo,2025-07-22,,Ativo,11,4059.89,ayla.guerra@empresa.com,41 6870 0217
+248,Maya Ramos,Maya,Ramos,Feminino,30.81340460334304,1994-12-02,Branco,Pós-graduação,2025-08-19,,Ativo,12,6093.52,maya.ramos@empresa.com,(071) 9180 3397
+249,João Gabriel Aparecida,João Gabriel,Aparecida,Masculino,22.559936056633248,2003-03-04,Branco,Superior Incompleto,2025-02-24,,Ativo,10,2634.73,joão gabriel.aparecida@empresa.com,+55 11 4890 2503
+250,Diego Sá,Diego,Sá,Masculino,24.384159177415064,2001-05-07,Negro,Superior Completo,2025-05-11,,Ativo,19,4228.28,diego.sá@empresa.com,61 1429 3968
+251,Luísa Gomes,Luísa,Gomes,Feminino,26.14023612532532,1999-08-05,Pardo,Superior Completo,2025-04-13,,Ativo,10,3476.62,luísa.gomes@empresa.com,+55 84 1850 1631
+252,Luigi Pereira,Luigi,Pereira,Masculino,21.64414199669932,2004-02-02,Pardo,Superior Completo,2024-05-31,,Ativo,1,5076.68,luigi.pereira@empresa.com,0800-965-0477
+253,Ian Fogaça,Ian,Fogaça,Masculino,26.562638865202757,1999-03-03,Pardo,Ensino Médio,2021-04-11,2023-02-09,Inativo,23,4970.72,ian.fogaça@empresa.com,81 6629-6194
+254,Josué Silva,Josué,Silva,Masculino,34.569540575896504,1991-03-01,Pardo,Superior Completo,2025-07-22,,Ativo,23,4025.22,josué.silva@empresa.com,+55 11 1426 2655
+255,Cauê Borges,Cauê,Borges,Masculino,26.778512691798625,1998-12-14,Pardo,Superior Incompleto,2023-10-12,,Ativo,23,5638.13,cauê.borges@empresa.com,+55 (011) 4754 1212
+256,Marina Machado,Marina,Machado,Feminino,32.38576935824268,1993-05-06,Pardo,Superior Incompleto,2025-02-12,,Ativo,11,4244.04,marina.machado@empresa.com,84 8861-0158
+257,Ayla Peixoto,Ayla,Peixoto,Feminino,32.17357611800459,1993-07-23,Pardo,Pós-graduação,2025-04-21,,Ativo,3,11761.68,ayla.peixoto@empresa.com,0300-560-4661
+258,Isabelly Oliveira,Isabelly,Oliveira,Feminino,23.767874022692748,2001-12-18,Branco,Superior Completo,2025-02-04,,Ativo,10,3574.93,isabelly.oliveira@empresa.com,41 2622-4447
+259,Clara Azevedo,Clara,Azevedo,Feminino,42.58759953289998,1983-02-22,Pardo,Pós-graduação,2023-12-02,,Ativo,9,10940.53,clara.azevedo@empresa.com,+55 (041) 6464-7154
+260,Josué Silveira,Josué,Silveira,Masculino,42.62132338821584,1983-02-10,Negro,Mestrado,2025-09-12,,Ativo,8,7372.63,josué.silveira@empresa.com,11 9937-1240
+261,Maria Laura Farias,Maria Laura,Farias,Feminino,21.363730324185205,2004-05-14,Branco,Superior Incompleto,2023-05-11,,Ativo,19,4273.17,maria laura.farias@empresa.com,0900-657-5692
+262,Letícia Duarte,Letícia,Duarte,Feminino,33.33693066296065,1992-05-24,Branco,Superior Incompleto,2024-12-10,,Ativo,11,4284.72,letícia.duarte@empresa.com,0500-375-2654
+263,Rebeca Oliveira,Rebeca,Oliveira,Feminino,24.33441728861408,2001-05-25,Pardo,Superior Completo,2023-10-12,,Ativo,1,4125.99,rebeca.oliveira@empresa.com,+55 51 5646 5193
+264,Ísis Cirino,Ísis,Cirino,Feminino,26.265053404793335,1999-06-20,Branco,Superior Completo,2024-06-08,,Ativo,1,4148.55,ísis.cirino@empresa.com,81 0737-4167
+265,Cecilia Porto,Cecilia,Porto,Feminino,26.35718470774107,1999-05-17,Branco,Superior Completo,2025-06-15,,Ativo,2,5634.73,cecilia.porto@empresa.com,(031) 3426 6179
+266,Rhavi Pacheco,Rhavi,Pacheco,Masculino,30.367458982593973,1995-05-14,Pardo,Superior Completo,2024-05-16,,Ativo,7,4505.91,rhavi.pacheco@empresa.com,71 8868 0589
+267,Antonella Caldeira,Antonella,Caldeira,Feminino,38.67152337780748,1987-01-22,Pardo,Pós-graduação,2025-09-11,,Ativo,12,6715.3,antonella.caldeira@empresa.com,+55 51 5290 9656
+268,Bianca Albuquerque,Bianca,Albuquerque,Feminino,23.052006064238817,2002-09-06,Pardo,Ensino Médio,2024-10-26,2025-09-14,Inativo,1,3806.88,bianca.albuquerque@empresa.com,+55 41 4388 8993
+269,Pietro Freitas,Pietro,Freitas,Masculino,27.92834939978484,1997-10-20,Negro,Superior Incompleto,2023-04-27,2025-02-13,Inativo,23,4928.87,pietro.freitas@empresa.com,61 7982 5071
+270,Laís Leão,Laís,Leão,Feminino,41.20524238554083,1984-07-11,Pardo,Superior Completo,2024-11-01,,Ativo,13,9729.48,laís.leão@empresa.com,+55 21 1254 5738
+271,Rodrigo Ferreira,Rodrigo,Ferreira,Masculino,26.272702779135695,1999-06-17,Pardo,Ensino Médio,2024-10-24,,Ativo,10,3292.31,rodrigo.ferreira@empresa.com,(071) 1775-1401
+272,Antônio Fernandes,Antônio,Fernandes,Masculino,25.430017502818693,2000-04-20,Pardo,Superior Incompleto,2025-02-03,2025-06-06,Inativo,6,2863.91,antônio.fernandes@empresa.com,+55 51 2382 8258
+273,Mariane Martins,Mariane,Martins,Feminino,19.930267590409883,2005-10-20,Pardo,Ensino Médio,2025-02-02,,Ativo,11,4663.56,mariane.martins@empresa.com,+55 31 6226-6093
+274,Milena Pastor,Milena,Pastor,Feminino,29.300358922902483,1996-06-06,Branco,Pós-graduação,2025-05-25,,Ativo,21,11821.69,milena.pastor@empresa.com,(011) 6033-4191
+275,Vitor Gabriel Cirino,Vitor Gabriel,Cirino,Masculino,23.257666634488086,2002-06-22,Pardo,Ensino Médio,2024-01-11,,Ativo,1,4556.88,vitor gabriel.cirino@empresa.com,21 5371 4785
+276,Mathias Pimenta,Mathias,Pimenta,Masculino,33.41485218273131,1992-04-25,Branco,Superior Completo,2025-02-18,,Ativo,16,7030.62,mathias.pimenta@empresa.com,61 9155 7924
+277,Antonella Rocha,Antonella,Rocha,Feminino,33.36597081788343,1992-05-13,Pardo,Superior Completo,2025-05-19,,Ativo,23,5436.86,antonella.rocha@empresa.com,+55 84 5134 1252
+278,Sophia Gomes,Sophia,Gomes,Feminino,21.503671989339942,2004-03-24,Branco,Superior Completo,2023-12-18,,Ativo,1,3673.01,sophia.gomes@empresa.com,84 9296 6278
+279,Emanuella Novais,Emanuella,Novais,Feminino,30.773583132646962,1994-12-16,Branco,Superior Completo,2024-12-07,,Ativo,20,7540.84,emanuella.novais@empresa.com,+55 (041) 7422-5790
+280,Maria Alice Albuquerque,Maria Alice,Albuquerque,Feminino,22.54414996118627,2003-03-10,Pardo,Ensino Médio,2024-09-10,,Ativo,10,3465.65,maria alice.albuquerque@empresa.com,(084) 2368-8767
+281,Oliver Santos,Oliver,Santos,Masculino,31.806530806598385,1993-12-04,Indígena,Superior Completo,2024-05-19,,Ativo,2,7083.98,oliver.santos@empresa.com,(031) 7219-0340
+282,João Guilherme Câmara,João Guilherme,Câmara,Masculino,25.70040377076352,2000-01-12,Negro,Superior Completo,2025-02-19,,Ativo,16,5002.54,joão guilherme.câmara@empresa.com,61 4279-7881
+283,Danilo da Mata,Danilo,da Mata,Masculino,44.28765237051285,1981-06-11,Pardo,Pós-graduação,2025-03-19,,Ativo,4,12465.69,danilo.da mata@empresa.com,71 5807-8361
+284,Josué da Rosa,Josué,da Rosa,Masculino,35.98762566335724,1989-09-29,Branco,Pós-graduação,2025-02-18,,Ativo,4,15475.6,josué.da rosa@empresa.com,+55 (051) 7451 7133
+285,Luiz Fernando Santos,Luiz Fernando,Santos,Masculino,24.765188008589757,2000-12-19,Pardo,Ensino Médio,2024-12-26,,Ativo,1,4521.03,luiz fernando.santos@empresa.com,0800-629-2330
+286,Marcela Nascimento,Marcela,Nascimento,Feminino,23.963171455909904,2001-10-08,Branco,Superior Incompleto,2025-04-26,,Ativo,19,4027.58,marcela.nascimento@empresa.com,+55 84 9825-4494
+287,Sophie Rocha,Sophie,Rocha,Feminino,34.88849320949222,1990-11-04,Branco,Superior Incompleto,2024-11-11,2025-03-03,Inativo,20,6655.19,sophie.rocha@empresa.com,+55 41 2604 2232
+288,Lorenzo da Cruz,Lorenzo,da Cruz,Masculino,25.33351648086861,2000-05-25,Branco,Ensino Médio,2022-05-30,2023-05-27,Inativo,1,4291.57,lorenzo.da cruz@empresa.com,61 7294 6671
+289,Ayla Guerra,Ayla,Guerra,Feminino,19.588655734665466,2006-02-21,Branco,Superior Completo,2023-06-06,,Ativo,1,3809.05,ayla.guerra@empresa.com,31 4577-5901
+290,Natália Porto,Natália,Porto,Feminino,38.22506357943356,1987-07-05,Branco,Pós-graduação,2021-08-07,,Ativo,13,8238.26,natália.porto@empresa.com,11 1863 6374
+291,Lorenzo da Paz,Lorenzo,da Paz,Masculino,25.54990063631498,2000-03-07,Pardo,Superior Incompleto,2024-12-13,,Ativo,10,3314.28,lorenzo.da paz@empresa.com,(081) 8929 7500
+292,Carlos Eduardo Pires,Carlos Eduardo,Pires,Masculino,21.45912118123032,2004-04-09,Negro,Superior Completo,2025-09-03,,Ativo,6,3279.43,carlos eduardo.pires@empresa.com,(051) 0127-7063
+293,Caroline Rezende,Caroline,Rezende,Feminino,24.484411040610127,2001-03-31,Indígena,Superior Completo,2024-09-30,,Ativo,10,2986.68,caroline.rezende@empresa.com,(031) 2415 4152
+294,Ana Júlia Gonçalves,Ana Júlia,Gonçalves,Feminino,38.35101281285519,1987-05-20,Branco,Pós-graduação,2024-10-05,,Ativo,14,13207.87,ana júlia.gonçalves@empresa.com,(041) 3611 0371
+295,Davi Lucca Pastor,Davi Lucca,Pastor,Masculino,31.06354519223733,1994-09-01,Branco,Superior Completo,2023-09-11,,Ativo,11,3835.17,davi lucca.pastor@empresa.com,+55 21 8700-5162
+296,Pietra Barbosa,Pietra,Barbosa,Feminino,30.30735010078986,1995-06-04,Amarelo,Superior Incompleto,2022-11-07,,Ativo,6,3008.31,pietra.barbosa@empresa.com,+55 31 6111-5542
+297,Maria Helena Vasconcelos,Maria Helena,Vasconcelos,Feminino,24.207774511837243,2001-07-10,Pardo,Superior Incompleto,2025-07-03,,Ativo,23,5523.6,maria helena.vasconcelos@empresa.com,+55 84 2189 0927
+298,Marcela Silveira,Marcela,Silveira,Feminino,30.786287049925292,1994-12-12,Pardo,Pós-graduação,2021-10-14,,Ativo,12,6259.72,marcela.silveira@empresa.com,+55 11 2697-3112
+299,Davi Pastor,Davi,Pastor,Masculino,34.663224076833544,1991-01-26,Pardo,Superior Completo,2023-07-01,,Ativo,23,4124.92,davi.pastor@empresa.com,51 5652 3413
+300,Larissa Vasconcelos,Larissa,Vasconcelos,Feminino,43.77327012188865,1981-12-16,Pardo,Pós-graduação,2025-09-17,,Ativo,14,14861.06,larissa.vasconcelos@empresa.com,+55 (041) 4389 8364
+301,Benjamim Viana,Benjamim,Viana,Masculino,34.581556754189414,1991-02-24,Branco,Superior Completo,2025-05-28,,Ativo,2,6189.97,benjamim.viana@empresa.com,+55 41 7613-7918
+302,Alice Fonseca,Alice,Fonseca,Feminino,27.873772251027773,1997-11-09,Pardo,Superior Completo,2025-05-20,,Ativo,16,4834.36,alice.fonseca@empresa.com,(051) 2696 5827
+303,Ana Sophia Almeida,Ana Sophia,Almeida,Feminino,32.78841142363309,1992-12-10,Branco,Superior Incompleto,2024-04-12,,Ativo,2,7968.58,ana sophia.almeida@empresa.com,0900 104 3006
+304,Thiago da Paz,Thiago,da Paz,Masculino,28.547361479815912,1997-03-08,Branco,Superior Completo,2025-03-17,,Ativo,1,3718.82,thiago.da paz@empresa.com,21 6661-8892
+305,João Lucas Barros,João Lucas,Barros,Masculino,30.12076314884062,1995-08-12,Pardo,Superior Completo,2025-05-17,,Ativo,23,4153.72,joão lucas.barros@empresa.com,(041) 1832 8569
+306,Benício das Neves,Benício,das Neves,Masculino,26.82582232707022,1998-11-27,Branco,Superior Completo,2025-03-20,,Ativo,1,4131.52,benício.das neves@empresa.com,(021) 3031-6179
+307,Benjamin das Neves,Benjamin,das Neves,Masculino,28.886435316756085,1996-11-04,Amarelo,Superior Completo,2025-01-31,,Ativo,23,4452.06,benjamin.das neves@empresa.com,+55 (051) 1020-2758
+308,Stella Viana,Stella,Viana,Feminino,26.90008394453096,1998-10-31,Pardo,Superior Completo,2025-08-07,,Ativo,10,3466.39,stella.viana@empresa.com,+55 71 2524-1056
+309,João Gabriel Moura,João Gabriel,Moura,Masculino,38.36788009468325,1987-05-13,Pardo,Pós-graduação,2024-06-24,,Ativo,14,16935.21,joão gabriel.moura@empresa.com,+55 (084) 4917 7850
+310,Sara Nunes,Sara,Nunes,Feminino,33.128730431823044,1992-08-08,Branco,Superior Completo,2025-06-01,,Ativo,2,6990.75,sara.nunes@empresa.com,+55 (041) 5241-9138
+311,Agatha Aparecida,Agatha,Aparecida,Feminino,23.1214299033353,2002-08-11,Pardo,Superior Incompleto,2025-05-29,2025-07-17,Inativo,1,4872.56,agatha.aparecida@empresa.com,+55 (021) 3075 6220
+312,Yuri Silva,Yuri,Silva,Masculino,30.061515925488422,1995-09-02,Pardo,Superior Incompleto,2023-01-23,2023-06-08,Inativo,23,5653.43,yuri.silva@empresa.com,84 3536 5419
+313,Maria Fernanda Campos,Maria Fernanda,Campos,Feminino,27.552693886503917,1998-03-07,Branco,Superior Completo,2025-04-04,2025-09-07,Inativo,19,4742.53,maria fernanda.campos@empresa.com,21 0238-0617
+314,João Miguel Vasconcelos,João Miguel,Vasconcelos,Masculino,29.450512846402415,1996-04-12,Negro,Superior Completo,2025-07-20,,Ativo,16,6511.31,joão miguel.vasconcelos@empresa.com,(041) 5187 0534
+315,Liz Sousa,Liz,Sousa,Feminino,27.5293924182626,1998-03-15,Pardo,Superior Incompleto,2024-03-18,2024-06-26,Inativo,23,5288.3,liz.sousa@empresa.com,0900-375-9738
+316,Joaquim Cassiano,Joaquim,Cassiano,Masculino,28.735708575891802,1996-12-30,Branco,Superior Completo,2025-08-12,,Ativo,23,5268.85,joaquim.cassiano@empresa.com,+55 (011) 6038 5050
+317,Maria Flor Sousa,Maria Flor,Sousa,Feminino,43.10800049883161,1982-08-16,Pardo,Pós-graduação,2025-04-08,,Ativo,3,13774.86,maria flor.sousa@empresa.com,(041) 1383 6702
+318,João Lucas Borges,João Lucas,Borges,Masculino,23.13511847789229,2002-08-06,Branco,Superior Completo,2025-03-25,2025-03-27,Inativo,19,4689.29,joão lucas.borges@empresa.com,+55 (061) 3865 7191
+319,Sofia Carvalho,Sofia,Carvalho,Feminino,25.57687893442569,2000-02-26,Pardo,Superior Completo,2025-05-24,2025-09-18,Inativo,10,2841.34,sofia.carvalho@empresa.com,61 1990 6234
+320,Joana Dias,Joana,Dias,Feminino,29.40710848963292,1996-04-28,Pardo,Superior Completo,2025-06-15,,Ativo,2,8150.99,joana.dias@empresa.com,61 5574 3132
+321,Bianca Cassiano,Bianca,Cassiano,Feminino,26.97709404661721,1998-10-03,Branco,Superior Incompleto,2025-06-03,,Ativo,1,4904.74,bianca.cassiano@empresa.com,+55 51 2775 6185
+322,Gustavo Henrique Machado,Gustavo Henrique,Machado,Masculino,24.173469128594796,2001-07-23,Branco,Ensino Médio,2025-06-03,2025-08-17,Inativo,19,3551.69,gustavo henrique.machado@empresa.com,(041) 7411 2490
+323,Helena Duarte,Helena,Duarte,Feminino,23.93787786717693,2001-10-17,Pardo,Superior Incompleto,2025-09-18,,Ativo,19,3669.29,helena.duarte@empresa.com,+55 (011) 1356-8044
+324,Erick Alves,Erick,Alves,Masculino,23.279194681309296,2002-06-15,Pardo,Ensino Médio,2025-05-17,,Ativo,10,3175.75,erick.alves@empresa.com,71 7883 1712
+325,Camila Albuquerque,Camila,Albuquerque,Feminino,29.10719098146078,1996-08-16,Branco,Superior Incompleto,2025-03-23,2025-08-26,Inativo,23,4605.83,camila.albuquerque@empresa.com,+55 (081) 3236 5199
+326,José Pedro Barbosa,José Pedro,Barbosa,Masculino,53.939180631612494,1971-10-17,Pardo,Doutorado,2025-09-02,,Ativo,18,15380.51,josé pedro.barbosa@empresa.com,+55 (031) 1372 1510
+327,Nicole Aragão,Nicole,Aragão,Feminino,29.177089636688105,1996-07-21,Pardo,Superior Incompleto,2025-06-23,2025-07-18,Inativo,11,3952.5,nicole.aragão@empresa.com,+55 (041) 9667-0662
+328,Maria Cunha,Maria,Cunha,Feminino,23.04994999398864,2002-09-06,Pardo,Superior Completo,2024-12-25,,Ativo,6,4068.99,maria.cunha@empresa.com,+55 (061) 4472-0999
+329,Joaquim Ramos,Joaquim,Ramos,Masculino,31.204177905097808,1994-07-12,Negro,Superior Incompleto,2025-09-01,,Ativo,23,5380.0,joaquim.ramos@empresa.com,(021) 7687 0146
+330,Davi Miguel Leão,Davi Miguel,Leão,Masculino,55.47009857992673,1970-04-06,Branco,Mestrado,2025-03-12,,Ativo,5,16573.8,davi miguel.leão@empresa.com,+55 (081) 8380-6578
+331,Raquel Ferreira,Raquel,Ferreira,Feminino,24.769702464435994,2000-12-17,Pardo,Superior Completo,2025-02-12,,Ativo,23,5121.75,raquel.ferreira@empresa.com,0300 856 4205
+332,Henry Alves,Henry,Alves,Masculino,30.76664356693913,1994-12-19,Pardo,Ensino Médio,2025-06-09,,Ativo,16,6065.36,henry.alves@empresa.com,+55 84 0785-9321
+333,Josué Ribeiro,Josué,Ribeiro,Masculino,26.640085971297626,1999-02-03,Negro,Ensino Médio,2024-12-28,,Ativo,15,3373.06,josué.ribeiro@empresa.com,+55 41 4803-9652
+334,Felipe da Costa,Felipe,da Costa,Masculino,37.32425702442328,1988-05-29,Branco,Pós-graduação,2025-09-19,,Ativo,4,16976.35,felipe.da costa@empresa.com,0900 559 0599
+335,Cecília Nunes,Cecília,Nunes,Feminino,24.723297386100157,2001-01-03,Branco,Superior Incompleto,2023-10-22,,Ativo,10,3327.71,cecília.nunes@empresa.com,+55 (071) 7842-7010
+336,Isabel Pereira,Isabel,Pereira,Feminino,26.205477562102004,1999-07-12,Pardo,Superior Completo,2024-04-16,,Ativo,19,4568.33,isabel.pereira@empresa.com,+55 21 0870-5932
+337,Manuela Silva,Manuela,Silva,Feminino,23.530149534518397,2002-03-15,Branco,Superior Incompleto,2025-01-03,,Ativo,10,3369.93,manuela.silva@empresa.com,+55 (051) 5002-9218
+338,Luiz Otávio Barbosa,Luiz Otávio,Barbosa,Masculino,31.874423185998367,1993-11-09,Negro,Superior Incompleto,2023-06-02,,Ativo,23,4307.61,luiz otávio.barbosa@empresa.com,31 6915 4522
+339,Pedro Henrique Vieira,Pedro Henrique,Vieira,Masculino,27.075704659795754,1998-08-28,Branco,Superior Completo,2025-09-12,,Ativo,11,3703.87,pedro henrique.vieira@empresa.com,(084) 5289-5392
+340,Marcos Vinicius das Neves,Marcos Vinicius,das Neves,Masculino,51.93549095578857,1973-10-18,Negro,Mestrado,2024-11-17,,Ativo,25,24156.04,marcos vinicius.das neves@empresa.com,(021) 2209 6902
+341,Liam Pimenta,Liam,Pimenta,Masculino,40.92298664132115,1984-10-22,Negro,Pós-graduação,2025-06-21,2025-07-31,Inativo,24,11825.28,liam.pimenta@empresa.com,+55 21 9172-5135
+342,Luiza Cavalcante,Luiza,Cavalcante,Feminino,26.972573240455333,1998-10-05,Branco,Superior Completo,2025-01-02,,Ativo,10,3310.53,luiza.cavalcante@empresa.com,+55 31 5704 3315
+343,Jade Viana,Jade,Viana,Feminino,35.64420360423689,1990-02-01,Pardo,Ensino Médio,2025-01-31,,Ativo,23,4995.08,jade.viana@empresa.com,+55 51 0067 6267
+344,Maria Flor Ferreira,Maria Flor,Ferreira,Feminino,23.783769977158663,2001-12-12,Pardo,Superior Incompleto,2025-07-02,2025-07-16,Inativo,10,2485.39,maria flor.ferreira@empresa.com,71 6179-3271
+345,Ana Beatriz da Rocha,Ana Beatriz,da Rocha,Feminino,27.388168034968757,1998-05-06,Branco,Superior Incompleto,2023-12-29,,Ativo,2,7043.85,ana beatriz.da rocha@empresa.com,+55 (031) 5411 5262
+346,Breno Novaes,Breno,Novaes,Masculino,34.85352559961997,1990-11-17,Branco,Superior Incompleto,2024-12-09,,Ativo,23,5064.04,breno.novaes@empresa.com,+55 31 5997 0629
+347,Pedro Henrique Castro,Pedro Henrique,Castro,Masculino,43.96989001275412,1981-10-05,Pardo,Pós-graduação,2025-09-05,,Ativo,17,7888.03,pedro henrique.castro@empresa.com,+55 (071) 1533 6884
+348,Larissa da Rosa,Larissa,da Rosa,Feminino,24.5124216156103,2001-03-21,Branco,Superior Incompleto,2024-10-16,,Ativo,10,3475.25,larissa.da rosa@empresa.com,+55 41 1069-8720
+349,Luiz Miguel Abreu,Luiz Miguel,Abreu,Masculino,32.8214608409138,1992-11-28,Branco,Superior Completo,2024-12-13,,Ativo,2,6018.88,luiz miguel.abreu@empresa.com,(011) 1497-3103
+350,Enzo Gabriel Porto,Enzo Gabriel,Porto,Masculino,22.746621829220665,2002-12-26,Pardo,Superior Incompleto,2025-01-01,,Ativo,1,4083.92,enzo gabriel.porto@empresa.com,(021) 1714 6774
+351,Ayla Ramos,Ayla,Ramos,Feminino,30.688062796063413,1995-01-16,Amarelo,Superior Incompleto,2024-03-19,,Ativo,23,5416.98,ayla.ramos@empresa.com,71 6256-5270
+352,João Macedo,João,Macedo,Masculino,29.70343689441129,1996-01-11,Branco,Superior Completo,2025-08-18,2025-09-03,Inativo,3,13456.89,joão.macedo@empresa.com,(061) 4349-0211
+353,Luiz Felipe Nogueira,Luiz Felipe,Nogueira,Masculino,26.231736393750534,1999-07-02,Pardo,Superior Completo,2025-08-09,,Ativo,2,7741.21,luiz felipe.nogueira@empresa.com,81 9380 6868
+354,Renan Oliveira,Renan,Oliveira,Masculino,42.27006900858384,1983-06-18,Branco,Mestrado,2025-01-09,,Ativo,8,7639.16,renan.oliveira@empresa.com,+55 41 7416-0898
+355,Clara Campos,Clara,Campos,Feminino,34.301573782584306,1991-06-07,Pardo,Superior Completo,2025-08-18,,Ativo,2,7165.15,clara.campos@empresa.com,(041) 2233-2061
+356,Pedro Henrique Costa,Pedro Henrique,Costa,Masculino,31.45247736668543,1994-04-12,Pardo,Superior Completo,2025-05-12,2025-07-14,Inativo,11,4468.08,pedro henrique.costa@empresa.com,+55 (011) 9451-1686
+357,Lunna da Mota,Lunna,da Mota,Feminino,41.480319490688856,1984-04-02,Pardo,Superior Completo,2024-10-01,,Ativo,4,13899.3,lunna.da mota@empresa.com,41 7099-8616
+358,Clarice Casa Grande,Clarice,Casa Grande,Feminino,45.05538228775539,1980-09-04,Branco,Superior Completo,2023-10-31,,Ativo,8,9542.1,clarice.casa grande@empresa.com,0300 991 1914
+359,Vitor Gabriel Ferreira,Vitor Gabriel,Ferreira,Masculino,28.865622327431055,1996-11-12,Pardo,Pós-graduação,2025-03-15,,Ativo,3,14087.97,vitor gabriel.ferreira@empresa.com,81 4679 9702
+360,João Guilherme Guerra,João Guilherme,Guerra,Masculino,42.39212946125883,1983-05-05,Branco,Pós-graduação,2025-08-23,,Ativo,5,16800.93,joão guilherme.guerra@empresa.com,+55 (011) 9960-6530
+361,Olívia da Mata,Olívia,da Mata,Feminino,27.102777146311308,1998-08-18,Pardo,Superior Completo,2025-08-10,,Ativo,10,3337.2,olívia.da mata@empresa.com,31 0544 4713
+362,Catarina da Rosa,Catarina,da Rosa,Feminino,50.130920192892134,1975-08-08,Amarelo,Superior Completo,2023-04-10,,Ativo,9,9655.11,catarina.da rosa@empresa.com,(031) 5469-1373
+363,Maria Luísa Sousa,Maria Luísa,Sousa,Feminino,24.649162304328804,2001-01-30,Branco,Superior Completo,2024-11-10,,Ativo,11,3967.99,maria luísa.sousa@empresa.com,(084) 8508-2148
+364,Maria Luiza Carvalho,Maria Luiza,Carvalho,Feminino,30.957323201589926,1994-10-10,Branco,Superior Completo,2024-09-26,,Ativo,11,4589.29,maria luiza.carvalho@empresa.com,51 9023 3030
+365,Mirella Aragão,Mirella,Aragão,Feminino,34.41685033799803,1991-04-25,Branco,Superior Completo,2024-07-17,2025-06-03,Inativo,3,11798.51,mirella.aragão@empresa.com,21 3457 8610
+366,Isaque Freitas,Isaque,Freitas,Masculino,27.10764908145655,1998-08-16,Branco,Superior Incompleto,2024-08-09,,Ativo,23,5413.26,isaque.freitas@empresa.com,(084) 9727-9855
+367,Elisa da Luz,Elisa,da Luz,Feminino,37.757381376197614,1987-12-22,Pardo,Pós-graduação,2025-07-04,,Ativo,12,6727.72,elisa.da luz@empresa.com,+55 31 4060 2933
+368,Heloisa Rocha,Heloisa,Rocha,Feminino,26.02176764920149,1999-09-17,Branco,Superior Completo,2025-06-10,,Ativo,1,4410.46,heloisa.rocha@empresa.com,+55 (084) 4680-0722
+369,Alexia Câmara,Alexia,Câmara,Feminino,34.88223924562881,1990-11-07,Pardo,Superior Completo,2025-08-20,,Ativo,3,13192.24,alexia.câmara@empresa.com,+55 61 9446-6574
+370,Helena Martins,Helena,Martins,Feminino,24.476937226291493,2001-04-03,Pardo,Superior Incompleto,2025-09-21,,Ativo,10,3107.34,helena.martins@empresa.com,(031) 8969 1085
+371,João Miguel da Rosa,João Miguel,da Rosa,Masculino,39.765344774080965,1985-12-19,Branco,Superior Completo,2024-05-22,,Ativo,17,7249.48,joão miguel.da rosa@empresa.com,+55 51 7154 5444
+372,Gabriel Cassiano,Gabriel,Cassiano,Masculino,43.59355319810207,1982-02-20,Pardo,Superior Completo,2025-02-12,,Ativo,5,19675.68,gabriel.cassiano@empresa.com,41 3096-5207
+373,Laís da Luz,Laís,da Luz,Feminino,31.998740441211737,1993-09-25,Pardo,Superior Completo,2023-01-13,,Ativo,23,5088.51,laís.da luz@empresa.com,84 6609 9353
+374,Vitor Porto,Vitor,Porto,Masculino,40.83201362551564,1984-11-24,Pardo,Pós-graduação,2025-08-29,,Ativo,17,8536.01,vitor.porto@empresa.com,(071) 5842-8241
+375,Ravy Cardoso,Ravy,Cardoso,Masculino,25.911455786814628,1999-10-27,Branco,Superior Completo,2024-03-08,,Ativo,6,3436.08,ravy.cardoso@empresa.com,+55 71 8251-3534
+376,Otto Viana,Otto,Viana,Masculino,27.164687515378432,1998-07-26,Pardo,Superior Completo,2024-09-07,2025-08-26,Inativo,10,3523.54,otto.viana@empresa.com,(071) 5494 7170
+377,Brayan Melo,Brayan,Melo,Masculino,26.676951324831165,1999-01-20,Branco,Pós-graduação,2025-02-05,,Ativo,12,5273.61,brayan.melo@empresa.com,+55 (071) 8168-4602
+378,Davi Miguel Costa,Davi Miguel,Costa,Masculino,29.878428396349335,1995-11-08,Pardo,Superior Completo,2023-02-27,,Ativo,1,3801.39,davi miguel.costa@empresa.com,(081) 6972 5217
+379,Lívia Pires,Lívia,Pires,Feminino,43.746429078722535,1981-12-26,Pardo,Pós-graduação,2024-02-04,,Ativo,18,10441.41,lívia.pires@empresa.com,+55 (051) 5007-4329
+380,Eduarda Mendonça,Eduarda,Mendonça,Feminino,28.803766399995663,1996-12-05,Branco,Superior Completo,2025-08-26,,Ativo,6,4021.69,eduarda.mendonça@empresa.com,+55 31 2966 6676
+381,Alana Andrade,Alana,Andrade,Feminino,20.76957698505903,2004-12-17,Branco,Superior Completo,2025-06-20,,Ativo,19,3709.77,alana.andrade@empresa.com,61 3505-8300
+382,Josué Câmara,Josué,Câmara,Masculino,22.658379705312022,2003-01-27,Pardo,Superior Incompleto,2024-02-25,,Ativo,10,3461.25,josué.câmara@empresa.com,(084) 4216 8942
+383,Benício Aparecida,Benício,Aparecida,Masculino,18.035108779900256,2007-09-12,Branco,Superior Completo,2024-06-14,,Ativo,1,4292.65,benício.aparecida@empresa.com,(031) 4789 8562
+384,Luigi Mendonça,Luigi,Mendonça,Masculino,25.73720113057823,1999-12-30,Branco,Superior Incompleto,2024-03-05,,Ativo,23,4593.57,luigi.mendonça@empresa.com,11 3260 3323
+385,Alícia Pastor,Alícia,Pastor,Feminino,39.881227803701094,1985-11-07,Branco,Superior Completo,2024-11-10,,Ativo,17,7626.29,alícia.pastor@empresa.com,21 2150-6489
+386,Benicio Peixoto,Benicio,Peixoto,Masculino,39.71139834925155,1986-01-08,Amarelo,Pós-graduação,2025-04-28,,Ativo,5,19795.61,benicio.peixoto@empresa.com,+55 (071) 1001 6761
+387,Isis Melo,Isis,Melo,Feminino,22.45926301504906,2003-04-10,Pardo,Superior Completo,2024-05-01,,Ativo,19,3525.87,isis.melo@empresa.com,+55 (021) 3046-1849
+388,Cecilia Leão,Cecilia,Leão,Feminino,30.159538633307754,1995-07-28,Pardo,Superior Completo,2024-07-16,,Ativo,1,4492.27,cecilia.leão@empresa.com,+55 51 8914 1173
+389,Guilherme Vasconcelos,Guilherme,Vasconcelos,Masculino,32.996359377012276,1992-09-25,Pardo,Superior Completo,2024-04-01,,Ativo,11,5312.6,guilherme.vasconcelos@empresa.com,+55 71 8356-4208
+390,Theo Costela,Theo,Costela,Masculino,34.43515352990146,1991-04-19,Pardo,Superior Completo,2023-07-26,,Ativo,16,5332.56,theo.costela@empresa.com,(081) 5300-1197
+391,Clarice Borges,Clarice,Borges,Feminino,34.25645673333885,1991-06-23,Pardo,Superior Completo,2025-07-03,,Ativo,16,5105.73,clarice.borges@empresa.com,31 1143-7447
+392,Benicio Brito,Benicio,Brito,Masculino,37.40371801924146,1988-04-30,Pardo,Superior Completo,2025-01-26,,Ativo,21,9664.16,benicio.brito@empresa.com,+55 (051) 0455-6110
+393,Anthony Carvalho,Anthony,Carvalho,Masculino,29.893453422219345,1995-11-03,Pardo,Superior Completo,2025-07-13,,Ativo,7,6034.78,anthony.carvalho@empresa.com,+55 (041) 5579-4155
+394,Fernando Camargo,Fernando,Camargo,Masculino,27.64705416164927,1998-01-31,Branco,Superior Incompleto,2021-03-16,,Ativo,11,4016.79,fernando.camargo@empresa.com,71 6746 7621
+395,Caroline Sampaio,Caroline,Sampaio,Feminino,29.63827050470412,1996-02-04,Negro,Superior Incompleto,2025-04-06,2025-07-21,Inativo,1,4265.07,caroline.sampaio@empresa.com,+55 (081) 2169 7972
+396,Maria Helena Vasconcelos,Maria Helena,Vasconcelos,Feminino,42.86685955465947,1982-11-12,Branco,Pós-graduação,2025-04-07,2025-05-24,Inativo,21,12633.55,maria helena.vasconcelos@empresa.com,11 9027 7167
+397,Ana Clara Azevedo,Ana Clara,Azevedo,Feminino,38.755654239029255,1986-12-23,Pardo,Pós-graduação,2025-01-01,,Ativo,12,5564.84,ana clara.azevedo@empresa.com,+55 71 5089-9358
+398,Vicente Sales,Vicente,Sales,Masculino,38.120357075597376,1987-08-12,Pardo,Pós-graduação,2023-07-10,,Ativo,3,13199.89,vicente.sales@empresa.com,0900-163-7562
+399,Ana Júlia Albuquerque,Ana Júlia,Albuquerque,Feminino,30.593875170469236,1995-02-20,Branco,Superior Incompleto,2025-07-24,,Ativo,15,3760.36,ana júlia.albuquerque@empresa.com,+55 (031) 8772-1753
+400,Lucas da Mota,Lucas,da Mota,Masculino,45.54964797940168,1980-03-07,Pardo,Superior Completo,2025-06-28,,Ativo,8,7759.52,lucas.da mota@empresa.com,+55 (071) 8386 6317
+401,Melina Oliveira,Melina,Oliveira,Feminino,28.4676552525781,1997-04-06,Pardo,Superior Incompleto,2024-08-27,,Ativo,1,5033.23,melina.oliveira@empresa.com,(041) 1775-1701
+402,Maria Luiza Jesus,Maria Luiza,Jesus,Feminino,28.316244457230862,1997-06-01,Pardo,Superior Incompleto,2025-05-04,,Ativo,23,4539.02,maria luiza.jesus@empresa.com,+55 (051) 8801 9948
+403,Gustavo Rezende,Gustavo,Rezende,Masculino,40.2225699312173,1985-07-05,Branco,Pós-graduação,2024-03-24,,Ativo,12,7178.21,gustavo.rezende@empresa.com,(051) 5503-7589
+404,Renan Silva,Renan,Silva,Masculino,26.61153528287728,1999-02-13,Pardo,Superior Completo,2025-09-13,2025-09-17,Inativo,10,2711.49,renan.silva@empresa.com,21 7113 0554
+405,Stephany Freitas,Stephany,Freitas,Feminino,23.933528166382164,2001-10-19,Pardo,Superior Completo,2025-07-04,,Ativo,15,3821.59,stephany.freitas@empresa.com,+55 51 0272 6149
+406,Fernanda Correia,Fernanda,Correia,Feminino,35.68208537315459,1990-01-18,Pardo,Superior Completo,2024-01-22,,Ativo,2,7579.15,fernanda.correia@empresa.com,+55 71 6373 5160
+407,Camila Vargas,Camila,Vargas,Feminino,39.7978391958324,1985-12-07,Negro,Superior Completo,2025-05-15,,Ativo,23,4636.21,camila.vargas@empresa.com,(041) 7982-7080
+408,Yuri Lopes,Yuri,Lopes,Masculino,21.471090229230192,2004-04-05,Negro,Superior Completo,2025-08-25,2025-09-07,Inativo,10,2774.64,yuri.lopes@empresa.com,0800 782 9221
+409,Mathias Ribeiro,Mathias,Ribeiro,Masculino,38.97689124367566,1986-10-03,Branco,Superior Completo,2022-12-12,,Ativo,8,7727.41,mathias.ribeiro@empresa.com,0300-958-6693
+410,Kamilly Gonçalves,Kamilly,Gonçalves,Feminino,25.014439922130354,2000-09-19,Pardo,Superior Completo,2024-08-09,,Ativo,15,3250.42,kamilly.gonçalves@empresa.com,(081) 4722 6984
+411,Yan Dias,Yan,Dias,Masculino,29.550840369125936,1996-03-07,Pardo,Superior Incompleto,2025-02-05,,Ativo,10,2931.67,yan.dias@empresa.com,81 3339-4522
+412,Theodoro Nogueira,Theodoro,Nogueira,Masculino,35.40454365304492,1990-04-30,Pardo,Ensino Médio,2022-10-03,,Ativo,23,5665.66,theodoro.nogueira@empresa.com,(061) 1587 9968
+413,Laura Lima,Laura,Lima,Feminino,30.629791699843068,1995-02-07,Pardo,Superior Completo,2022-01-28,,Ativo,23,4139.6,laura.lima@empresa.com,+55 (021) 8106 2003
+414,João Felipe Sá,João Felipe,Sá,Masculino,23.54092931935056,2002-03-11,Negro,Ensino Médio,2025-09-08,,Ativo,10,3095.67,joão felipe.sá@empresa.com,+55 (031) 4420-4380
+415,Luiz Henrique Machado,Luiz Henrique,Machado,Masculino,29.283400969346285,1996-06-12,Pardo,Superior Completo,2025-02-15,,Ativo,16,6445.68,luiz henrique.machado@empresa.com,+55 51 9838 6384
+416,Ana Julia Garcia,Ana Julia,Garcia,Feminino,24.927943170466495,2000-10-20,Pardo,Superior Incompleto,2023-12-09,2025-07-17,Inativo,23,5285.16,ana julia.garcia@empresa.com,51 6580 0439
+417,Pedro Miguel Câmara,Pedro Miguel,Câmara,Masculino,22.577693795591156,2003-02-26,Pardo,Superior Incompleto,2024-10-18,,Ativo,1,5185.75,pedro miguel.câmara@empresa.com,31 9893 3472
+418,Ana Vitória Cirino,Ana Vitória,Cirino,Feminino,29.403979202544537,1996-04-29,Pardo,Superior Completo,2025-07-06,,Ativo,23,5474.85,ana vitória.cirino@empresa.com,+55 (051) 8160-6484
+419,Caroline Castro,Caroline,Castro,Feminino,25.865961792422453,1999-11-13,Branco,Superior Incompleto,2025-02-08,2025-02-27,Inativo,1,5125.3,caroline.castro@empresa.com,0800 405 7202
+420,Luna Peixoto,Luna,Peixoto,Feminino,25.224328803765907,2000-07-04,Pardo,Superior Incompleto,2023-07-05,,Ativo,10,2767.26,luna.peixoto@empresa.com,+55 (071) 9479 8515
+421,Vinicius Câmara,Vinicius,Câmara,Masculino,34.4419883457855,1991-04-16,Branco,Superior Completo,2024-12-23,,Ativo,3,14329.46,vinicius.câmara@empresa.com,+55 (061) 8182-6886
+422,Caleb Ferreira,Caleb,Ferreira,Masculino,31.14491290817375,1994-08-03,Branco,Pós-graduação,2024-09-26,2025-02-10,Inativo,3,10654.59,caleb.ferreira@empresa.com,+55 21 3555-4398
+423,Renan Novais,Renan,Novais,Masculino,32.38011786334226,1993-05-08,Branco,Ensino Médio,2025-07-28,,Ativo,16,5622.35,renan.novais@empresa.com,+55 (021) 1573 9930
+424,Lorenzo Garcia,Lorenzo,Garcia,Masculino,27.770307787566715,1997-12-17,Pardo,Ensino Médio,2024-11-26,2025-08-18,Inativo,11,5046.85,lorenzo.garcia@empresa.com,+55 61 6484 0858
+425,Thomas Machado,Thomas,Machado,Masculino,39.920122506801825,1985-10-23,Branco,Pós-graduação,2025-02-12,,Ativo,14,13838.78,thomas.machado@empresa.com,(084) 0435-8112
+426,Zoe Nascimento,Zoe,Nascimento,Feminino,29.901370877074026,1995-10-31,Pardo,Superior Incompleto,2024-11-17,,Ativo,11,4800.98,zoe.nascimento@empresa.com,+55 (011) 1336 1386
+427,Ana Sophia Souza,Ana Sophia,Souza,Feminino,25.26255931075191,2000-06-20,Pardo,Superior Completo,2025-01-22,,Ativo,11,4934.95,ana sophia.souza@empresa.com,+55 (021) 0750-1102
+428,Isis Novais,Isis,Novais,Feminino,23.501847104225888,2002-03-25,Pardo,Ensino Médio,2025-03-18,,Ativo,10,2793.88,isis.novais@empresa.com,+55 11 9346 6766
+429,Luara Almeida,Luara,Almeida,Feminino,36.30975174670657,1989-06-03,Branco,Pós-graduação,2024-11-12,,Ativo,3,11950.2,luara.almeida@empresa.com,51 1809 1901
+430,Maria Alice Montenegro,Maria Alice,Montenegro,Feminino,21.234676752230094,2004-06-30,Branco,Superior Incompleto,2025-07-31,,Ativo,10,3085.05,maria alice.montenegro@empresa.com,+55 51 4491 4766
+431,Ana Melo,Ana,Melo,Feminino,36.90190724108156,1988-10-30,Branco,Pós-graduação,2022-03-25,2025-08-05,Inativo,3,12342.05,ana.melo@empresa.com,+55 (031) 8326-8424
+432,Marcelo Albuquerque,Marcelo,Albuquerque,Masculino,29.236634725426597,1996-06-30,Amarelo,Ensino Médio,2024-06-04,,Ativo,23,5146.45,marcelo.albuquerque@empresa.com,81 8210-0996
+433,Vitor Gabriel Novaes,Vitor Gabriel,Novaes,Masculino,32.58869351638847,1993-02-21,Branco,Superior Incompleto,2024-05-04,,Ativo,6,3672.87,vitor gabriel.novaes@empresa.com,+55 21 4353 6822
+434,Francisco Câmara,Francisco,Câmara,Masculino,48.746516473539316,1976-12-26,Branco,Mestrado,2024-12-03,,Ativo,5,15836.44,francisco.câmara@empresa.com,0800-431-2908
+435,Nicole Ramos,Nicole,Ramos,Feminino,32.96861121750583,1992-10-05,Pardo,Superior Completo,2024-10-11,,Ativo,23,5520.85,nicole.ramos@empresa.com,81 1414-1397
+436,Luísa Fogaça,Luísa,Fogaça,Feminino,27.996449934334454,1997-09-26,Branco,Superior Completo,2025-02-01,,Ativo,10,3209.28,luísa.fogaça@empresa.com,+55 81 3149 1357
+437,Milena Farias,Milena,Farias,Feminino,47.20618120064613,1978-07-11,Pardo,Pós-graduação,2025-08-07,,Ativo,4,15757.93,milena.farias@empresa.com,0800-492-9955
+438,Mariane Cavalcante,Mariane,Cavalcante,Feminino,48.57890635691701,1977-02-25,Pardo,Mestrado,2024-05-01,,Ativo,25,22155.01,mariane.cavalcante@empresa.com,+55 (011) 5336 4525
+439,Rhavi Martins,Rhavi,Martins,Masculino,30.89939526418255,1994-10-31,Branco,Superior Completo,2024-10-15,2025-01-25,Inativo,23,4399.68,rhavi.martins@empresa.com,(041) 5478-1291
+440,Lara Carvalho,Lara,Carvalho,Feminino,47.91278714788045,1977-10-26,Branco,Superior Completo,2024-11-24,,Ativo,5,21089.84,lara.carvalho@empresa.com,61 3411-0809
+441,Nathan Vargas,Nathan,Vargas,Masculino,33.68700567434762,1992-01-17,Pardo,Pós-graduação,2025-04-23,,Ativo,21,9744.5,nathan.vargas@empresa.com,0900 308 4887
+442,Clarice Fonseca,Clarice,Fonseca,Feminino,27.235015938631843,1998-07-01,Negro,Superior Completo,2024-08-06,,Ativo,6,3244.57,clarice.fonseca@empresa.com,61 3942 7881
+443,Miguel Fonseca,Miguel,Fonseca,Masculino,43.256280755178764,1982-06-23,Branco,Pós-graduação,2021-02-12,,Ativo,17,8322.77,miguel.fonseca@empresa.com,21 0392-8272
+444,Felipe Nunes,Felipe,Nunes,Masculino,29.418012027252946,1996-04-24,Branco,Superior Completo,2023-12-08,,Ativo,6,4109.68,felipe.nunes@empresa.com,0300 275 0373
+445,Benício da Luz,Benício,da Luz,Masculino,25.97217108466468,1999-10-05,Pardo,Superior Incompleto,2025-07-27,,Ativo,1,5342.54,benício.da luz@empresa.com,31 3038 5677
+446,Ana Clara Aparecida,Ana Clara,Aparecida,Feminino,25.40923444073733,2000-04-28,Negro,Superior Completo,2024-05-05,,Ativo,11,4956.96,ana clara.aparecida@empresa.com,(061) 1844 9892
+447,Marcos Vinicius Rezende,Marcos Vinicius,Rezende,Masculino,22.15325043752549,2003-07-31,Negro,Superior Incompleto,2025-03-20,,Ativo,19,4615.34,marcos vinicius.rezende@empresa.com,41 5918 4638
+448,Nathan Fogaça,Nathan,Fogaça,Masculino,36.98945279166223,1988-09-28,Branco,Superior Completo,2025-07-09,,Ativo,16,5243.12,nathan.fogaça@empresa.com,(084) 7790 8272
+449,Heloísa Barbosa,Heloísa,Barbosa,Feminino,22.717586797805932,2003-01-06,Pardo,Ensino Médio,2025-01-19,,Ativo,2,6439.84,heloísa.barbosa@empresa.com,31 4322-2591
+450,Ian Leão,Ian,Leão,Masculino,31.080229433565687,1994-08-26,Pardo,Superior Completo,2023-05-29,,Ativo,2,6563.08,ian.leão@empresa.com,(071) 1777 3926
+451,Alícia da Cruz,Alícia,da Cruz,Feminino,42.394952616678815,1983-05-03,Pardo,Superior Completo,2025-03-22,2025-05-21,Inativo,21,11168.61,alícia.da cruz@empresa.com,+55 (061) 2992 2809
+452,Diogo Araújo,Diogo,Araújo,Masculino,25.86617098847507,1999-11-13,Negro,Superior Completo,2025-08-20,,Ativo,1,4653.14,diogo.araújo@empresa.com,+55 (041) 4286-9904
+453,Antonella Cunha,Antonella,Cunha,Feminino,28.545155803649813,1997-03-09,Pardo,Superior Incompleto,2023-09-02,,Ativo,16,6694.78,antonella.cunha@empresa.com,(041) 9772-3692
+454,Emilly Pinto,Emilly,Pinto,Feminino,26.43205191920942,1999-04-20,Branco,Ensino Médio,2025-09-12,,Ativo,10,3338.46,emilly.pinto@empresa.com,31 4257-9913
+455,Marcos Vinicius Gomes,Marcos Vinicius,Gomes,Masculino,21.770508194771075,2003-12-18,Branco,Superior Completo,2024-07-25,,Ativo,1,5215.94,marcos vinicius.gomes@empresa.com,+55 81 1038 8629
+456,Calebe Cavalcanti,Calebe,Cavalcanti,Masculino,30.88514448692213,1994-11-05,Pardo,Superior Incompleto,2025-09-05,,Ativo,20,6649.01,calebe.cavalcanti@empresa.com,(071) 9908-8117
+457,Caroline Pereira,Caroline,Pereira,Feminino,28.79287445180099,1996-12-09,Branco,Superior Incompleto,2024-11-15,,Ativo,23,5523.77,caroline.pereira@empresa.com,71 0686-5086
+458,Heloísa Mendes,Heloísa,Mendes,Feminino,24.202858487165624,2001-07-12,Negro,Superior Incompleto,2025-08-26,,Ativo,1,4357.37,heloísa.mendes@empresa.com,41 5991 6247
+459,Isabel Barros,Isabel,Barros,Feminino,35.78525838854989,1989-12-12,Branco,Pós-graduação,2023-02-06,,Ativo,5,20483.01,isabel.barros@empresa.com,(011) 9864 3009
+460,Vicente Campos,Vicente,Campos,Masculino,28.27224805597128,1997-06-17,Pardo,Superior Completo,2024-07-20,,Ativo,19,4237.18,vicente.campos@empresa.com,41 0635-6512
+461,Paulo Rezende,Paulo,Rezende,Masculino,27.737450168642244,1997-12-29,Pardo,Superior Completo,2022-06-16,,Ativo,1,4399.41,paulo.rezende@empresa.com,0800 448 6959
+462,João Guilherme Rodrigues,João Guilherme,Rodrigues,Masculino,24.576120810381717,2001-02-26,Branco,Superior Incompleto,2025-05-23,2025-06-07,Inativo,6,3578.86,joão guilherme.rodrigues@empresa.com,61 3688 7258
+463,Rafaela da Cunha,Rafaela,da Cunha,Feminino,27.427648454096165,1998-04-21,Branco,Pós-graduação,2025-01-12,,Ativo,3,13111.13,rafaela.da cunha@empresa.com,(041) 9562 1372
+464,Beatriz Cunha,Beatriz,Cunha,Feminino,31.286372845356954,1994-06-12,Pardo,Superior Completo,2024-09-21,,Ativo,23,5259.64,beatriz.cunha@empresa.com,31 6589-0260
+465,Caleb Casa Grande,Caleb,Casa Grande,Masculino,33.10062197613913,1992-08-18,Pardo,Superior Incompleto,2025-07-28,,Ativo,16,6799.03,caleb.casa grande@empresa.com,(071) 9611-4351
+466,Ana Carolina Silveira,Ana Carolina,Silveira,Feminino,26.659120257557074,1999-01-27,Pardo,Superior Incompleto,2025-06-11,,Ativo,10,3413.05,ana carolina.silveira@empresa.com,51 6984 9027
+467,Pedro Lucas Albuquerque,Pedro Lucas,Albuquerque,Masculino,34.52770642778999,1991-03-16,Pardo,Pós-graduação,2024-06-06,,Ativo,12,6099.1,pedro lucas.albuquerque@empresa.com,+55 (081) 8430-9883
+468,Eloá Rocha,Eloá,Rocha,Feminino,26.258829916072354,1999-06-22,Branco,Superior Incompleto,2025-06-03,2025-08-01,Inativo,10,3588.4,eloá.rocha@empresa.com,+55 (051) 5302 1465
+469,Miguel Guerra,Miguel,Guerra,Masculino,24.410433641717848,2001-04-27,Branco,Superior Completo,2025-01-17,,Ativo,10,3500.33,miguel.guerra@empresa.com,0900 380 1184
+470,Marcela Ferreira,Marcela,Ferreira,Feminino,27.847521119283016,1997-11-19,Pardo,Ensino Médio,2024-06-11,,Ativo,10,3228.49,marcela.ferreira@empresa.com,+55 84 3937-6904
+471,Erick Jesus,Erick,Jesus,Masculino,34.8041381469689,1990-12-05,Branco,Superior Completo,2023-12-17,,Ativo,3,14151.61,erick.jesus@empresa.com,21 1818-4518
+472,José Miguel Nascimento,José Miguel,Nascimento,Masculino,24.812334742034878,2000-12-02,Branco,Superior Completo,2023-02-12,,Ativo,6,3099.18,josé miguel.nascimento@empresa.com,0500 476 9735
+473,Natália Rodrigues,Natália,Rodrigues,Feminino,33.85175301551639,1991-11-18,Pardo,Superior Completo,2025-06-12,,Ativo,17,9711.78,natália.rodrigues@empresa.com,(051) 9071-4163
+474,Ian Dias,Ian,Dias,Masculino,28.135403645152806,1997-08-06,Branco,Superior Incompleto,2024-11-24,2025-01-25,Inativo,1,4952.62,ian.dias@empresa.com,81 5880 4341
+475,Maria Liz Rocha,Maria Liz,Rocha,Feminino,33.75424463106784,1991-12-24,Pardo,Superior Completo,2024-01-13,2024-07-05,Inativo,21,14065.91,maria liz.rocha@empresa.com,(081) 1827 5539
+476,Juliana Cirino,Juliana,Cirino,Feminino,33.72695681494374,1992-01-02,Branco,Pós-graduação,2025-09-05,,Ativo,4,14955.21,juliana.cirino@empresa.com,+55 (071) 7333-4333
+477,Josué Pinto,Josué,Pinto,Masculino,35.314563312992924,1990-06-02,Branco,Ensino Médio,2024-04-21,2024-10-01,Inativo,11,3877.02,josué.pinto@empresa.com,11 2111 7908
+478,Ana Cecília Mendes,Ana Cecília,Mendes,Feminino,36.5659223693249,1989-03-02,Branco,Pós-graduação,2024-11-07,,Ativo,3,11220.16,ana cecília.mendes@empresa.com,31 9579 4728
+479,João Lucas Gonçalves,João Lucas,Gonçalves,Masculino,22.789594884035864,2002-12-10,Pardo,Ensino Médio,2025-08-12,,Ativo,10,3177.73,joão lucas.gonçalves@empresa.com,+55 21 9208-6780
+480,Theodoro Ferreira,Theodoro,Ferreira,Masculino,28.533073807843923,1997-03-14,Branco,Ensino Médio,2025-09-07,,Ativo,11,4781.49,theodoro.ferreira@empresa.com,61 2718 7500
+481,Gustavo Henrique Garcia,Gustavo Henrique,Garcia,Masculino,39.47538096147743,1986-04-04,Pardo,Pós-graduação,2025-08-10,,Ativo,24,8676.25,gustavo henrique.garcia@empresa.com,0800 155 9428
+482,Julia da Costa,Julia,da Costa,Feminino,16.14077469804619,2009-08-04,Pardo,Superior Completo,2024-04-09,,Ativo,15,3700.23,julia.da costa@empresa.com,+55 81 7955-2763
+483,Mariah Sampaio,Mariah,Sampaio,Feminino,29.773880466481277,1995-12-16,Branco,Superior Completo,2025-05-28,2025-08-06,Inativo,11,3832.51,mariah.sampaio@empresa.com,31 5647 2929
+484,Heloísa Brito,Heloísa,Brito,Feminino,23.851843623524328,2001-11-17,Pardo,Superior Incompleto,2020-11-29,,Ativo,1,4129.32,heloísa.brito@empresa.com,+55 81 3866-3227
+485,Anthony Cavalcanti,Anthony,Cavalcanti,Masculino,33.60159435358025,1992-02-17,Pardo,Superior Completo,2025-05-04,,Ativo,23,5352.97,anthony.cavalcanti@empresa.com,84 7288 5744
+486,Benicio Gonçalves,Benicio,Gonçalves,Masculino,37.25612659659254,1988-06-22,Pardo,Superior Completo,2025-05-29,,Ativo,12,7198.31,benicio.gonçalves@empresa.com,+55 41 2034 7175
+487,Joana Fonseca,Joana,Fonseca,Feminino,46.70250614196901,1979-01-11,Branco,Pós-graduação,2023-11-03,,Ativo,14,12269.98,joana.fonseca@empresa.com,21 8845 0615
+488,Gael Henrique Oliveira,Gael Henrique,Oliveira,Masculino,26.048506636397004,1999-09-07,Pardo,Superior Incompleto,2025-02-08,2025-09-21,Inativo,23,4027.36,gael henrique.oliveira@empresa.com,0500 824 5587
+489,Melissa Barros,Melissa,Barros,Feminino,24.82284375322048,2000-11-28,Pardo,Superior Completo,2024-09-23,,Ativo,19,4488.84,melissa.barros@empresa.com,41 9472 2569
+490,Nathan Barbosa,Nathan,Barbosa,Masculino,43.946565429320835,1981-10-14,Branco,Pós-graduação,2025-04-13,,Ativo,3,12224.14,nathan.barbosa@empresa.com,+55 21 2535 5449
+491,Miguel da Mata,Miguel,da Mata,Masculino,33.5244925571181,1992-03-16,Pardo,Superior Completo,2025-07-18,,Ativo,23,5210.96,miguel.da mata@empresa.com,(031) 5987-6220
+492,Davi Lucas Siqueira,Davi Lucas,Siqueira,Masculino,38.509378906539595,1987-03-23,Branco,Superior Completo,2024-04-27,,Ativo,12,5412.33,davi lucas.siqueira@empresa.com,+55 41 4132-6111
+493,Renan Novaes,Renan,Novaes,Masculino,26.897327399103542,1998-11-01,Branco,Superior Completo,2023-12-02,2025-05-11,Inativo,10,2552.84,renan.novaes@empresa.com,+55 (071) 0681 1492
+494,Antonella Rezende,Antonella,Rezende,Feminino,31.159809762999394,1994-07-28,Pardo,Ensino Médio,2025-08-15,,Ativo,23,4804.05,antonella.rezende@empresa.com,51 4334 7228
+495,Eloá Alves,Eloá,Alves,Feminino,21.10747108005331,2004-08-16,Negro,Superior Completo,2025-09-20,,Ativo,1,4572.54,eloá.alves@empresa.com,+55 (051) 5577 8487
+496,Davi Luiz Sampaio,Davi Luiz,Sampaio,Masculino,26.968575215976497,1998-10-06,Branco,Superior Incompleto,2024-12-08,,Ativo,11,4283.96,davi luiz.sampaio@empresa.com,71 2997-9688
+497,Leonardo Ferreira,Leonardo,Ferreira,Masculino,29.87395070230791,1995-11-10,Pardo,Superior Completo,2024-12-21,,Ativo,2,8046.13,leonardo.ferreira@empresa.com,(081) 8317-4564
+498,Eduardo da Rosa,Eduardo,da Rosa,Masculino,46.64845141647807,1979-01-31,Branco,Superior Completo,2025-03-20,,Ativo,9,12828.03,eduardo.da rosa@empresa.com,+55 (021) 0825 4780
+499,Samuel Sá,Samuel,Sá,Masculino,30.196147874104245,1995-07-15,Pardo,Superior Completo,2024-07-11,,Ativo,15,4185.28,samuel.sá@empresa.com,(081) 4064-9308
+500,Marcelo Correia,Marcelo,Correia,Masculino,43.51440899297561,1982-03-21,Pardo,Mestrado,2025-09-15,,Ativo,13,8224.35,marcelo.correia@empresa.com,81 8663 2663
